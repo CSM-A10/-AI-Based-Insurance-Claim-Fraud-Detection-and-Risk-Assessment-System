@@ -7,7 +7,9 @@
 - Existing local branch: work; intended destination: existing main branch through a normal fast-forward push.
 - Source/base commit: 3f93213399d8b04792323134d382c88aaf0376f7.
 - Requested author: Vishnuvardhan4238 <eaglekpbh2323@gmail.com>.
-- Replacement commit hash and remote verification: pending publication; this section will be updated from actual Git evidence.
+- Verified replacement commit: `024be358ae4f78e3a34b58f30c18683cb09e5df4`. Normal push to main succeeded; git ls-remote and a fresh fetch both matched this hash. GitHub returned200 for the commit tree, rendered the new README, and served a byte-identical raw README.
+- This report records that verified replacement in a subsequent documentation-only commit. The current branch-tip hash is available through `git log -1 --format=fuller` and the final delivery report; a document cannot contain the hash of its own commit.
+- Git author and committer metadata were verified as Vishnuvardhan4238 <eaglekpbh2323@gmail.com>; GitHub account/email association is not asserted.
 - Repository visibility: GitHub anonymous HTML returned200 and identifies the exact repository as Public (isPrivate=false). No visibility change was performed.
 
 ## Research deliverables
@@ -56,3 +58,11 @@ Dataset licensing/provenance is incomplete. Historical 1994–1996 data needs co
 ## Changed-file review
 
 [Exact changed paths](CHANGED_FILES.tsv) list new files, removals and moves against the preserved base commit. [Old content disposition](OLD_CONTENT_DISPOSITION.csv) records why earlier scaffold files were replaced or excluded. The working-tree move preserved .git, the work branch and every historical commit. All application suites were rerun from the final repository root after replacement and passed with the same counts. A clean Git-index export also passed repository checks, preventing ignored local files from concealing missing public artifacts.
+
+## Publication result
+
+**Replacement successfully published and remotely verified.** The target remains public, main contains the consolidated tree, and the preserved base is an ancestor. No force push, history rewrite, repository recreation or visibility change occurred. [Machine-readable publication evidence](PUBLICATION_VERIFICATION.json) records the verified replacement commit and checks. A following documentation-only commit records these results; the application/research content is unchanged.
+
+The local sanitized research archive contains400 files and is14,815,764 bytes; [its manifest](SANITIZED_ARCHIVE_MANIFEST.json) gives SHA256. ZIP integrity and every archived source byte were checked against the repository. It was not uploaded as a GitHub Release asset. Source is available through the public repository and the archive builder; the raw original training ZIP remains private because redistribution permission is unresolved.
+
+Final checks: backend50 +14 subtests; frontend15 unit; Chromium17; lint/type/build/pip check passed. The public-tree audit passed3,962 checks before the replacement commit, and a clean index-only export passed independently. Fresh migration roundtrip and all13 deployment hashes passed. No GitHub-hosted workflow execution or Docker image build success is claimed.

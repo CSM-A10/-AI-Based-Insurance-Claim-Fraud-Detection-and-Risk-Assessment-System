@@ -1,0 +1,20 @@
+{
+  "verified_at_utc": "2026-12-19T13:14:07.672518+00:00",
+  "repository": "CSM-A10/-AI-Based-Insurance-Claim-Fraud-Detection-and-Risk-Assessment-System",
+  "url": "https://github.com/CSM-A10/-AI-Based-Insurance-Claim-Fraud-Detection-and-Risk-Assessment-System",
+  "local_branch": "work",
+  "remote_branch": "main",
+  "replacement_commit": "024be358ae4f78e3a34b58f30c18683cb09e5df4",
+  "author_name": "Vishnuvardhan4238",
+  "author_email": "eaglekpbh2323@gmail.com",
+  "push": "successful normal fast-forward",
+  "ls_remote_matches": true,
+  "fetched_tree_matches": true,
+  "public_visibility_verified": true,
+  "github_html_status": 200,
+  "readme_rendered": true,
+  "raw_readme_matches": true,
+  "replacement_tree_files": 554,
+  "history_base_preserved": "3f93213399d8b04792323134d382c88aaf0376f7",
+  "note": "This record is committed after the verified replacement commit. It does not claim a self-referential hash for its own documentation commit. No GitHub account email-verification status was established."
+}
