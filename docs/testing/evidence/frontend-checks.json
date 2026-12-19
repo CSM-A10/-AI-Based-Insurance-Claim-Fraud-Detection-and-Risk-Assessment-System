@@ -1,0 +1,12 @@
+{
+  "commands": {
+    "npm run lint": 0,
+    "npm run typecheck": 0,
+    "npm test": 0,
+    "npm run build": 0
+  },
+  "unit_tests_passed": 15,
+  "unit_test_files": 3,
+  "build": "Next.js16.5.3 production build completed; catch-all app and BFF dynamic routes",
+  "verification": "Executed from final repository/frontend after restructuring; dependency lock unchanged"
+}

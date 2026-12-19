@@ -1,0 +1,18 @@
+{
+  "preview_frontend_http": 200,
+  "non_loopback_listener": 200,
+  "private_backend_proxy_health": "ready",
+  "https_origin_cookie_configuration": {
+    "secure": true,
+    "http_only": true,
+    "same_site": "Strict",
+    "tokens_in_json": false
+  },
+  "transport_for_this_probe": "internal HTTP, not external HTTPS",
+  "external_verification": "blocked: managed outbound CONNECT 403",
+  "api_pagination_and_search": {
+    "different_offsets_return_distinct_predictions": true,
+    "claim_id_search_exact_match": true,
+    "negative_offset_http": 422
+  }
+}

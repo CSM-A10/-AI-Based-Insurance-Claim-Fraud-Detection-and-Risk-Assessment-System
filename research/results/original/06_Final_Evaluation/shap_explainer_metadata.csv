@@ -1,0 +1,8 @@
+model,explainer,background_rows,explained_test_rows,max_evaluations,output_scale
+logistic_regression,LinearExplainer,60,40,,model output for permutation; explainer-dependent for linear/tree
+random_forest,TreeExplainer,60,40,,model output for permutation; explainer-dependent for linear/tree
+xgboost_standard,TreeExplainer,60,40,,model output for permutation; explainer-dependent for linear/tree
+xgboost_class_weighted,TreeExplainer,60,40,,model output for permutation; explainer-dependent for linear/tree
+ann_baseline,PermutationExplainer,60,40,315.0,model output for permutation; explainer-dependent for linear/tree
+ann_smotenc,PermutationExplainer,60,40,315.0,model output for permutation; explainer-dependent for linear/tree
+ann_cost_sensitive,PermutationExplainer,60,40,315.0,model output for permutation; explainer-dependent for linear/tree

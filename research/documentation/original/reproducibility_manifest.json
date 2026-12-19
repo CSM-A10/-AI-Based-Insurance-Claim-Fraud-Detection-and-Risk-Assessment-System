@@ -1,0 +1,42 @@
+{
+  "python": "3.13.18",
+  "dataset": {
+    "rows": 15420,
+    "columns": 33,
+    "target_counts": {
+      "0": 14497,
+      "1": 923
+    },
+    "sha256": "8b6aa59764ef4f8b058598d3e8f325ef3623f52f4b1cd4ef946baebb5ccfa9a6",
+    "historical_period": "Approximately 1994\u20131996 per project context; verify against original dataset provenance."
+  },
+  "selection": {
+    "status": "validation_selected",
+    "model_id": "xgboost_standard",
+    "calibration_method": "original",
+    "threshold_strategy": "recall_with_20pct_workload_cap",
+    "threshold": 0.11645477,
+    "validation_average_precision": 0.3603324892611989,
+    "validation_brier_score": 0.047080201922412,
+    "criterion": "Highest calibration-selection validation average precision; lower Brier breaks a tie.",
+    "test_metrics_used_for_selection": false,
+    "trade_off": "A 20% investigation workload cap bounds the recall-oriented decision rule."
+  },
+  "package_version": "1.0.0",
+  "seed": 42,
+  "split_source_hash": "8b6aa59764ef4f8b058598d3e8f325ef3623f52f4b1cd4ef946baebb5ccfa9a6",
+  "artifact_inventory": "/content/drive/MyDrive/Insurance_Fraud_Detection/07_Results_Reports/final_packaging_artifact_inventory.json",
+  "bitwise_reproducibility": "Not guaranteed across hardware or software versions.",
+  "package_files_sha256": {
+    "xgboost_standard.joblib": "6eeff89596b4f3528235525a60a2121c4ba720b3a8a26087695c775e340b66ac",
+    "preprocessor.joblib": "8f7f2b7f0b682af013ec8adafc480e27e3a0d0fb6203141ee2ec925dfbf72ba5",
+    "model_feature_names.json": "8321eedd6ef51a792f169a0bb5d891b05fda03428a9cf81c3f0aef3fab3b1ae9",
+    "feature_groups.json": "d2bb4cc959ff3ee0dc7c0d2cf78bdd7af76b807f31250163463a7898237c9ff8",
+    "split_metadata.json": "bb90ef86f3d548f9664a68c66b114f1f7d998cb4030bfe8041e406b32160691a",
+    "inference_pipeline.py": "62a7bd2490e0233316b5a06940040abcfdd72b49944029037337cb3b16d38732",
+    "package_metadata.json": "09f2679eb7a95c5d948aa177bb50b237a4063a2858f59c9aa462670fc61d4684",
+    "file_hashes.json": "c12b087ce20abdf9367a6659fd3bcf3fd43e88c94f8fd41a875d803659331c46",
+    "INFERENCE_INSTRUCTIONS.txt": "7502a9bcb52c6fd85d4ac08351197050e1d462c419dd514803ac24fb8b0cf871",
+    "dependencies.txt": "f31e9108c7d93c98cca8dc47937481763873e4faae551311a2f0f3d49175b601"
+  }
+}

@@ -1,0 +1,93 @@
+PRE-CLOUD PROJECT READINESS AUDIT
+Generated: 2026-12-17T12:17:30.339163+00:00
+Overall status: NOT READY FOR CODEX CLOUD
+Checks: {'PASS': 48, 'WARNING': 3, 'FAIL': 1}
+
+PROJECT DIRECTORY READINESS
+---------------------------
+[PASS] Expected folder — /content/drive/MyDrive/Insurance_Fraud_Detection/01_Dataset
+[PASS] Expected folder — /content/drive/MyDrive/Insurance_Fraud_Detection/02_Notebooks
+[PASS] Expected folder — /content/drive/MyDrive/Insurance_Fraud_Detection/03_Preprocessing
+[PASS] Expected folder — /content/drive/MyDrive/Insurance_Fraud_Detection/04_Models
+[PASS] Expected folder — /content/drive/MyDrive/Insurance_Fraud_Detection/05_Calibration_Risk
+[PASS] Expected folder — /content/drive/MyDrive/Insurance_Fraud_Detection/06_SHAP_Explainability
+[PASS] Expected folder — /content/drive/MyDrive/Insurance_Fraud_Detection/07_Results_Reports
+[PASS] Expected folder — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package
+[PASS] Expected folder — /content/drive/MyDrive/Insurance_Fraud_Detection/09_Research_Documentation
+[PASS] Expected folder — /content/drive/MyDrive/Insurance_Fraud_Detection/10_Final_Packaging_Scripts
+[PASS] Recursive inventory — /content/drive/MyDrive/Insurance_Fraud_Detection
+[PASS] Canonical dataset — /content/drive/MyDrive/Insurance_Fraud_Detection/01_Dataset/fraud_oracle.csv
+[PASS] Temporary Colab artifacts — /content
+
+FINAL MODEL PACKAGE READINESS
+-----------------------------
+[PASS] Package file integrity — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/file_hashes.json
+[PASS] Conflicting serialized artifacts — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package
+[PASS] Package metadata fields — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/package_metadata.json
+[PASS] Selected model — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/xgboost_standard.joblib
+[PASS] Preprocessing pipeline — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/preprocessor.joblib
+[PASS] Inference pipeline — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/inference_pipeline.py
+[PASS] Dependency information — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/dependencies.txt
+[PASS] Package instructions — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/INFERENCE_INSTRUCTIONS.txt
+[PASS] Feature names — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/model_feature_names.json
+[PASS] Feature groups — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/feature_groups.json
+[PASS] Selected threshold — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/package_metadata.json
+[PASS] Trusted artifact provenance — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package
+
+INFERENCE PIPELINE READINESS
+----------------------------
+[PASS] Module and model loading — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/inference_pipeline.py
+[PASS] required_output_columns — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/inference_pipeline.py
+[PASS] probability_range — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/inference_pipeline.py
+[PASS] calibration_output — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/inference_pipeline.py
+[PASS] risk_score_range — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/inference_pipeline.py
+[PASS] risk_category — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/inference_pipeline.py
+[PASS] investigation_priority — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/inference_pipeline.py
+[PASS] Missing feature rejection — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/inference_pipeline.py
+[PASS] Extra field isolation — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/inference_pipeline.py
+
+MODEL AND PREPROCESSING COMPATIBILITY
+-------------------------------------
+[PASS] Target and identifier exclusion — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/package_metadata.json
+[PASS] Transformed feature order — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/preprocessor.joblib
+[PASS] Raw-to-trained schema — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/package_metadata.json
+[PASS] Model input dimension — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/xgboost_standard.joblib
+[WARNING] Uncalibrated package — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/package_metadata.json
+  Problem: The selected method is original probabilities.
+  Why it matters: Risk score may be less reliable as an estimated probability.
+  Recommended correction: Report this limitation and verify calibration before deployment.
+  Can be automated: False
+
+DOCUMENTATION READINESS
+-----------------------
+[PASS] Research report — /content/drive/MyDrive/Insurance_Fraud_Detection/09_Research_Documentation/academic_research_report.md
+[PASS] Model card — /content/drive/MyDrive/Insurance_Fraud_Detection/09_Research_Documentation/model_card.json
+[PASS] Dataset card — /content/drive/MyDrive/Insurance_Fraud_Detection/09_Research_Documentation/dataset_card.json
+[PASS] Reproducibility manifest — /content/drive/MyDrive/Insurance_Fraud_Detection/09_Research_Documentation/reproducibility_manifest.json
+[PASS] Final project summary — /content/drive/MyDrive/Insurance_Fraud_Detection/09_Research_Documentation/final_project_summary.json
+
+SECURITY READINESS
+------------------
+[PASS] Suspicious filenames — /content/drive/MyDrive/Insurance_Fraud_Detection
+[WARNING] Dataset handover boundary — /content/drive/MyDrive/Insurance_Fraud_Detection/01_Dataset/fraud_oracle.csv
+  Problem: The project includes the source claims dataset.
+  Why it matters: A repository or Cloud handover could expose data unnecessarily.
+  Recommended correction: Keep the dataset out of application source control unless sharing is authorized.
+  Can be automated: False
+
+CODEX CLOUD HANDOVER READINESS
+------------------------------
+[PASS] Inference module — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/inference_pipeline.py
+[PASS] Dependencies — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/dependencies.txt
+[PASS] Model metadata — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/package_metadata.json
+[PASS] Model loading instructions — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/INFERENCE_INSTRUCTIONS.txt
+[FAIL] Synthetic example — /content/drive/MyDrive/Insurance_Fraud_Detection/07_Results_Reports/final_package_validation_report.json
+  Problem: Handover artifact is missing.
+  Why it matters: Codex Cloud lacks a required integration reference.
+  Recommended correction: Generate it from the validated package.
+  Can be automated: True
+[WARNING] API integration guidance — /content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/API_INTEGRATION_GUIDANCE.md
+  Problem: Dedicated API integration guidance is unavailable.
+  Why it matters: Application development needs a clear request/response contract.
+  Recommended correction: Generate API guidance from the inference module and package metadata.
+  Can be automated: True

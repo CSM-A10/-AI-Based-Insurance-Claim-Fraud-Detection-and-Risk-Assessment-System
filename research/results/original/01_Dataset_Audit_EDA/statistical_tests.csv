@@ -1,0 +1,30 @@
+feature,test,status,reason,statistic,degrees_of_freedom,p_value,effect_size,effect_size_name,category_count,minimum_expected_count,fraction_expected_below_5,genuine_n,fraud_n,genuine_median,fraud_median,p_value_adjusted_bh
+Month,chi_square,tested,Expected-count check passed,29.796429273515734,11.0,0.0017054796492372846,0.043958202404031005,Cramer's V,12.0,67.45920881971466,0.0,,,,,0.0030698633686271123
+DayOfWeek,chi_square,tested,Expected-count check passed,10.150635452564263,6.0,0.11845009460632426,0.025656914598276615,Cramer's V,7.0,104.45103761348898,0.0,,,,,0.15229297877955975
+Make,chi_square,skipped,"Sparse expected counts: min=0.0599, fraction below 5=34.21%",,,,,,19.0,,,,,,,
+AccidentArea,chi_square,tested,Expected-count check passed,17.304540695583583,1.0,3.184250525070156e-05,0.033499463471692845,Cramer's V,2.0,95.6520103761349,0.0,,,,,9.552751575210467e-05
+DayOfWeekClaimed,chi_square,skipped,"Sparse expected counts: min=0.0599, fraction below 5=18.75%",,,,,,8.0,,,,,,,
+MonthClaimed,chi_square,skipped,"Sparse expected counts: min=0.0599, fraction below 5=7.69%",,,,,,13.0,,,,,,,
+Sex,chi_square,tested,Expected-count check passed,13.834848099309436,1.0,0.00019959971700877718,0.02995332306874371,Cramer's V,2.0,144.85473411154345,0.0,,,,,0.000513256415165427
+MaritalStatus,chi_square,skipped,"Sparse expected counts: min=2.1, fraction below 5=25.00%",,,,,,4.0,,,,,,,
+Fault,chi_square,tested,Expected-count check passed,266.19743196786897,1.0,7.650393977334646e-60,0.1313892228600915,Cramer's V,2.0,250.80220492866408,0.0,,,,,4.590236386400788e-59
+PolicyType,chi_square,skipped,"Sparse expected counts: min=0.0599, fraction below 5=27.78%",,,,,,9.0,,,,,,,
+VehicleCategory,chi_square,tested,Expected-count check passed,290.94213990737524,2.0,6.648398495576821e-64,0.1373602673809024,Cramer's V,3.0,23.404215304798964,0.0,,,,,5.983558646019139e-63
+VehiclePrice,chi_square,tested,Expected-count check passed,67.76829520364902,5.0,2.9835975136646997e-13,0.06629352213271397,Cramer's V,6.0,5.2075875486381324,0.0,,,,,1.3426188811491148e-12
+Days_Policy_Accident,chi_square,skipped,"Sparse expected counts: min=0.838, fraction below 5=40.00%",,,,,,5.0,,,,,,,
+Days_Policy_Claim,chi_square,skipped,"Sparse expected counts: min=0.0599, fraction below 5=50.00%",,,,,,4.0,,,,,,,
+PastNumberOfClaims,chi_square,tested,Expected-count check passed,53.500831251899115,3.0,1.4337179439711136e-11,0.058903089996602064,Cramer's V,4.0,120.31322957198444,0.0,,,,,5.161384598296009e-11
+AgeOfVehicle,chi_square,tested,Expected-count check passed,21.929004727649268,7.0,0.0026129967669177635,0.03771093268636866,Cramer's V,8.0,4.369584954604409,0.0625,,,,,0.0042758128913199765
+AgeOfPolicyHolder,chi_square,skipped,"Sparse expected counts: min=0.898, fraction below 5=5.56%",,,,,,9.0,,,,,,,
+PoliceReportFiled,chi_square,tested,Expected-count check passed,3.95115483868984,1.0,0.046839213128258665,0.016007364628614754,Cramer's V,2.0,25.6189364461738,0.0,,,,,0.06485429510066584
+WitnessPresent,chi_square,tested,Expected-count check passed,1.0010661228962092,1.0,0.3170526747741752,0.008057293716229139,Cramer's V,2.0,5.2075875486381324,0.0,,,,,0.3804632097290102
+AgentType,chi_square,tested,Expected-count check passed,8.1417269663566,1.0,0.004325806523310948,0.02297820397116311,Cramer's V,2.0,14.425616083009078,0.0,,,,,0.006488709784966423
+NumberOfSuppliments,chi_square,tested,Expected-count check passed,18.14057151499124,3.0,0.00041144062129271693,0.03429914512571435,Cramer's V,4.0,120.7322308690013,0.0,,,,,0.0009257413979086131
+AddressChange_Claim,chi_square,skipped,"Sparse expected counts: min=0.239, fraction below 5=20.00%",,,,,,5.0,,,,,,,
+NumberOfCars,chi_square,skipped,"Sparse expected counts: min=0.12, fraction below 5=30.00%",,,,,,5.0,,,,,,,
+BasePolicy,chi_square,tested,Expected-count check passed,402.8519212497997,2.0,3.325192471427785e-88,0.16163318570694848,Cramer's V,3.0,266.3052529182879,0.0,,,,,5.985346448570013e-87
+WeekOfMonth,chi_square,tested,Expected-count check passed,2.447433187717958,4.0,0.654072775358356,0.012598337412487485,Cramer's V,5.0,97.98644617380026,0.0,,,,,0.654072775358356
+WeekOfMonthClaimed,chi_square,tested,Expected-count check passed,3.372319308874903,4.0,0.4975560235240035,0.014788432988362585,Cramer's V,5.0,73.86394293125811,0.0,,,,,0.559750526464504
+Deductible,chi_square,skipped,"Sparse expected counts: min=0.479, fraction below 5=12.50%",,,,,,4.0,,,,,,,
+DriverRating,chi_square,tested,Expected-count check passed,1.6494090105281305,3.0,0.6482392622898272,0.010342415814745256,Cramer's V,4.0,226.919130998703,0.0,,,,,0.654072775358356
+Age,mann_whitney_u,tested,Independent observed groups; asymptotic method handles large samples,6255523.0,,0.0009088657416184542,-0.06499532798320207,rank-biserial correlation (fraud versus genuine),,,,14497.0,923.0,38.0,36.0,0.0018177314832369083

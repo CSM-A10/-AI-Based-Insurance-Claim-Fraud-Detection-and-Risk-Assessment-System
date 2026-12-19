@@ -1,0 +1,10 @@
+feature,count,min,max,negative_count,zero_count
+WeekOfMonth,15420,1,5,0,0
+WeekOfMonthClaimed,15420,1,5,0,0
+Age,15420,0,80,0,320
+FraudFound_P,15420,0,1,0,14497
+PolicyNumber,15420,1,15420,0,0
+RepNumber,15420,1,16,0,0
+Deductible,15420,300,700,0,0
+DriverRating,15420,1,4,0,0
+Year,15420,1994,1996,0,0

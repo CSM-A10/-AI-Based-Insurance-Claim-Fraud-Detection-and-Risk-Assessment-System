@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software and the original methods when using this project."
+title: "AI-Based Insurance Claim Fraud Detection and Risk Assessment System"
+type: software
+authors:
+  - name: "CSM-A10 project contributors"
+repository-code: "https://github.com/CSM-A10/-AI-Based-Insurance-Claim-Fraud-Detection-and-Risk-Assessment-System"
+license: MIT
+abstract: "Research comparison of seven fraud classifiers with calibration, risk assessment and SHAP, integrated into a FastAPI/PostgreSQL and Next.js decision-support application."

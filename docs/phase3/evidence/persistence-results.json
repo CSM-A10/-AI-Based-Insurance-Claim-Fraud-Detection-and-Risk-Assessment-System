@@ -1,0 +1,14 @@
+{
+  "database_outage_http_status": 503,
+  "database_restart": "passed",
+  "claims_preserved": 3,
+  "ownership_preserved": true,
+  "migration": "002",
+  "health": {
+    "database": "ready",
+    "models": {
+      "overall_selected": "ready",
+      "research_ann": "ready"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "random_seed": 42,
+  "method": "stratified 70/30 followed by stratified 50/50 of the 30%",
+  "intended_fractions": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "source_hash": "8b6aa59764ef4f8b058598d3e8f325ef3623f52f4b1cd4ef946baebb5ccfa9a6",
+  "row_identity": "zero-based position in the original CSV"
+}

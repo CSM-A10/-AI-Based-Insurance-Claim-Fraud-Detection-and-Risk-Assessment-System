@@ -1,0 +1,15 @@
+{
+  "training_class_counts": [
+    10148,
+    646
+  ],
+  "class_weights": {
+    "0": 0.5318289318092235,
+    "1": 8.354489164086687
+  },
+  "weight_calculation": "n_train / (2 × training_count_of_class)",
+  "applied_only_to": "ann_cost_sensitive",
+  "smotenc_and_class_weighting_combined": false,
+  "selected_positive_class_penalty": 2,
+  "negative_class_penalty": 1.0
+}

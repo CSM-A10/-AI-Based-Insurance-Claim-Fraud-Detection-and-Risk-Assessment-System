@@ -1,0 +1,13 @@
+experiment,evaluation_split,budget_fraction,claims_to_investigate,fraud_captured,fraud_capture_fraction,genuine_claims_investigated
+ann_baseline,test,0.01,24,7,0.050724637681159424,17
+ann_baseline,test,0.05,116,28,0.2028985507246377,88
+ann_baseline,test,0.1,232,53,0.38405797101449274,179
+ann_baseline,test,0.2,463,79,0.572463768115942,384
+ann_smotenc,test,0.01,24,7,0.050724637681159424,17
+ann_smotenc,test,0.05,116,31,0.2246376811594203,85
+ann_smotenc,test,0.1,232,47,0.34057971014492755,185
+ann_smotenc,test,0.2,463,78,0.5652173913043478,385
+ann_cost_sensitive,test,0.01,24,5,0.036231884057971016,19
+ann_cost_sensitive,test,0.05,116,27,0.1956521739130435,89
+ann_cost_sensitive,test,0.1,232,47,0.34057971014492755,185
+ann_cost_sensitive,test,0.2,463,80,0.5797101449275363,383

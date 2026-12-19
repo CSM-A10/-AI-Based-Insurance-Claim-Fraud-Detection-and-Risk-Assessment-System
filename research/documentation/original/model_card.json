@@ -1,0 +1,23 @@
+{
+  "model_identifier": "xgboost_standard",
+  "intended_use": "Prioritizing claims for human investigation.",
+  "out_of_scope": "Automatic claim rejection or proof of fraud.",
+  "dataset": "/content/drive/MyDrive/Insurance_Fraud_Detection/01_Dataset/fraud_oracle.csv",
+  "feature_count": 157,
+  "calibration_method": "original",
+  "validation_selection": {
+    "model_id": "xgboost_standard",
+    "calibration_method": "original",
+    "threshold_strategy": "recall_with_20pct_workload_cap",
+    "threshold": 0.11645477,
+    "selection_source": "Notebook 05 calibration-selection validation partition",
+    "criterion": "Highest validation average precision; lower validation Brier score breaks a tie.",
+    "test_results_used_for_selection": false
+  },
+  "package_validation": "PASSED",
+  "limitations": [
+    "The historical dataset may not represent modern claims.",
+    "A risk score supports human investigation, not automatic denial.",
+    "Earlier notebook runs have already exposed test results."
+  ]
+}

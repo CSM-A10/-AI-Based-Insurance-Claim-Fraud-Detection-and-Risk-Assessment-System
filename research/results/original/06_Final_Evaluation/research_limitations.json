@@ -1,0 +1,10 @@
+[
+  "Records represent historical automobile claims from approximately 1994\u20131996; temporal coverage should be verified against source documentation.",
+  "Historical performance may not generalize to contemporary claims.",
+  "Fraud prevalence may differ in deployment.",
+  "SMOTENC does not create genuine new fraud evidence.",
+  "SHAP values describe model predictions, not causal effects.",
+  "Historical features may contain outdated relationships.",
+  "Independent validation on a modern dataset would strengthen the research.",
+  "Local SHAP explanations use a bounded sample; they do not characterize every claim."
+]

@@ -1,0 +1,11 @@
+Package role: research_cost_sensitive_ann
+Model: ann_cost_sensitive
+
+Install requirements.txt.
+Import FraudInference from inference_pipeline.py.
+Initialize FraudInference with this package folder.
+Call predict(record_dict_or_dataframe).
+Supply the columns listed in package_metadata.json.
+Do not refit the saved preprocessor.
+Risk scores prioritize human review.
+They do not prove fraud or automatically reject claims.

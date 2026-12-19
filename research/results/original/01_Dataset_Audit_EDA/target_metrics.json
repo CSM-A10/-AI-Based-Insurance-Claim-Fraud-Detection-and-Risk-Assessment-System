@@ -1,0 +1,7 @@
+{
+  "total_records": 15420,
+  "genuine_count": 14497,
+  "fraud_count": 923,
+  "genuine_to_fraud_ratio": 15.706392199349946,
+  "imbalance_ratio_majority_to_minority": 15.706392199349946
+}

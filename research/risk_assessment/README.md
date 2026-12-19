@@ -1,0 +1,3 @@
+# Saved risk policy
+
+[Risk policy](../calibration/risk_model_policy.json), [threshold configurations](../calibration/threshold_configurations.json), [validation threshold comparison](../results/original/05_Calibration_Risk/validation_threshold_strategies.csv) and [test threshold comparison](../results/original/05_Calibration_Risk/final_test_threshold_comparison.csv) preserve the research evidence. The application uses each final package's own metadata. Risk score is100×decision probability; categories use30/60/80, while Review uses the separate saved threshold. A Low category can still require Review. These outputs support human investigation and do not prove fraud.

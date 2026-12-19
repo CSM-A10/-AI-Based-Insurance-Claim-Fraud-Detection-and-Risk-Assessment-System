@@ -1,0 +1,34 @@
+feature,decision,reason,prediction_time_review
+FraudFound_P,exclude,Outcome label; never a predictor.,resolved by exclusion
+PolicyNumber,exclude,Policy identifier; never a predictor.,resolved by exclusion
+RepNumber,exclude,Representative identifier/code; excluded to avoid identity-based shortcuts.,resolved by exclusion
+NumberOfSuppliments,exclude,Potentially accumulated after initial claim submission; excluded pending timing verification.,resolved by exclusion
+Month,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Review domain meaning
+WeekOfMonth,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Review domain meaning
+DayOfWeek,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Review domain meaning
+Make,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Review domain meaning
+AccidentArea,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Review domain meaning
+DayOfWeekClaimed,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Verify availability at initial claim submission
+MonthClaimed,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Verify availability at initial claim submission
+WeekOfMonthClaimed,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Verify availability at initial claim submission
+Sex,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Review domain meaning
+MaritalStatus,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Review domain meaning
+Age,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Review domain meaning
+Fault,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Review domain meaning
+PolicyType,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Review domain meaning
+VehicleCategory,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Review domain meaning
+VehiclePrice,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Review domain meaning
+Deductible,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Review domain meaning
+DriverRating,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Review domain meaning
+Days_Policy_Accident,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Review domain meaning
+Days_Policy_Claim,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Verify availability at initial claim submission
+PastNumberOfClaims,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Review domain meaning
+AgeOfVehicle,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Review domain meaning
+AgeOfPolicyHolder,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Review domain meaning
+PoliceReportFiled,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Verify availability at initial claim submission
+WitnessPresent,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Verify availability at initial claim submission
+AgentType,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Review domain meaning
+AddressChange_Claim,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Verify availability at initial claim submission
+NumberOfCars,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Review domain meaning
+Year,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Verify availability at initial claim submission
+BasePolicy,retain provisionally,Present in the source dataset; no automatic exclusion justified here.,Review domain meaning

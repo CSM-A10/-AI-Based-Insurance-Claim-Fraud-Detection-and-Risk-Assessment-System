@@ -1,0 +1,15 @@
+{
+  "source": "validated Notebook 02 training-only artifact",
+  "applied_to": "training split only",
+  "original_training_class_counts": [
+    10148,
+    646
+  ],
+  "resampled_training_class_counts": [
+    10148,
+    10148
+  ],
+  "validation_rows_unchanged": 2313,
+  "test_rows_unchanged": 2313,
+  "feature_count": 157
+}

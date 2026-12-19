@@ -1,0 +1,11 @@
+{
+  "dataset_path": "/content/drive/MyDrive/Insurance_Fraud_Detection/01_Dataset/fraud_oracle.csv",
+  "dataset_sha256": "8b6aa59764ef4f8b058598d3e8f325ef3623f52f4b1cd4ef946baebb5ccfa9a6",
+  "feature_count": 157,
+  "train_rows": 10794,
+  "validation_rows": 2313,
+  "test_rows": 2313,
+  "preprocessor_reference": "/content/drive/MyDrive/Insurance_Fraud_Detection/03_Preprocessing/preprocessor.joblib",
+  "split_reference": "/content/drive/MyDrive/Insurance_Fraud_Detection/03_Preprocessing/model_ready_splits.npz",
+  "feature_names_reference": "/content/drive/MyDrive/Insurance_Fraud_Detection/03_Preprocessing/model_feature_names.json"
+}

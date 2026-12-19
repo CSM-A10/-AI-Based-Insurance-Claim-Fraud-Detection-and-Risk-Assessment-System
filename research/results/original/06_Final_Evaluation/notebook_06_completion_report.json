@@ -1,0 +1,1140 @@
+{
+  "status": "COMPLETED_AND_VALIDATED",
+  "created_utc": "2026-12-17T16:12:44.948960+00:00",
+  "models_explained": [
+    "logistic_regression",
+    "random_forest",
+    "xgboost_standard",
+    "xgboost_class_weighted",
+    "ann_baseline",
+    "ann_smotenc",
+    "ann_cost_sensitive"
+  ],
+  "explainers": [
+    {
+      "model": "logistic_regression",
+      "explainer": "LinearExplainer",
+      "background_rows": 60,
+      "explained_test_rows": 40,
+      "max_evaluations": null,
+      "output_scale": "model output for permutation; explainer-dependent for linear/tree"
+    },
+    {
+      "model": "random_forest",
+      "explainer": "TreeExplainer",
+      "background_rows": 60,
+      "explained_test_rows": 40,
+      "max_evaluations": null,
+      "output_scale": "model output for permutation; explainer-dependent for linear/tree"
+    },
+    {
+      "model": "xgboost_standard",
+      "explainer": "TreeExplainer",
+      "background_rows": 60,
+      "explained_test_rows": 40,
+      "max_evaluations": null,
+      "output_scale": "model output for permutation; explainer-dependent for linear/tree"
+    },
+    {
+      "model": "xgboost_class_weighted",
+      "explainer": "TreeExplainer",
+      "background_rows": 60,
+      "explained_test_rows": 40,
+      "max_evaluations": null,
+      "output_scale": "model output for permutation; explainer-dependent for linear/tree"
+    },
+    {
+      "model": "ann_baseline",
+      "explainer": "PermutationExplainer",
+      "background_rows": 60,
+      "explained_test_rows": 40,
+      "max_evaluations": 315,
+      "output_scale": "model output for permutation; explainer-dependent for linear/tree"
+    },
+    {
+      "model": "ann_smotenc",
+      "explainer": "PermutationExplainer",
+      "background_rows": 60,
+      "explained_test_rows": 40,
+      "max_evaluations": 315,
+      "output_scale": "model output for permutation; explainer-dependent for linear/tree"
+    },
+    {
+      "model": "ann_cost_sensitive",
+      "explainer": "PermutationExplainer",
+      "background_rows": 60,
+      "explained_test_rows": 40,
+      "max_evaluations": 315,
+      "output_scale": "model output for permutation; explainer-dependent for linear/tree"
+    }
+  ],
+  "global_top_features": [
+    {
+      "model": "ann_baseline",
+      "feature": "categorical__Fault_Third Party",
+      "mean_absolute_shap": 0.01265389952285306,
+      "rank_within_model": 1
+    },
+    {
+      "model": "ann_baseline",
+      "feature": "categorical__Fault_Policy Holder",
+      "mean_absolute_shap": 0.011149449098541122,
+      "rank_within_model": 2
+    },
+    {
+      "model": "ann_baseline",
+      "feature": "categorical__PolicyType_Sedan - Liability",
+      "mean_absolute_shap": 0.010178830446324698,
+      "rank_within_model": 3
+    },
+    {
+      "model": "ann_baseline",
+      "feature": "categorical__BasePolicy_Liability",
+      "mean_absolute_shap": 0.010139496439189865,
+      "rank_within_model": 4
+    },
+    {
+      "model": "ann_baseline",
+      "feature": "categorical__PolicyType_Sedan - All Perils",
+      "mean_absolute_shap": 0.008136755416022748,
+      "rank_within_model": 5
+    },
+    {
+      "model": "ann_baseline",
+      "feature": "categorical__BasePolicy_Collision",
+      "mean_absolute_shap": 0.007256595632639506,
+      "rank_within_model": 6
+    },
+    {
+      "model": "ann_baseline",
+      "feature": "categorical__BasePolicy_All Perils",
+      "mean_absolute_shap": 0.005678875229446517,
+      "rank_within_model": 7
+    },
+    {
+      "model": "ann_baseline",
+      "feature": "categorical__AgeOfVehicle_more than 7",
+      "mean_absolute_shap": 0.0050092771125573405,
+      "rank_within_model": 8
+    },
+    {
+      "model": "ann_baseline",
+      "feature": "categorical__AgeOfPolicyHolder_31 to 35",
+      "mean_absolute_shap": 0.004179798762680919,
+      "rank_within_model": 9
+    },
+    {
+      "model": "ann_baseline",
+      "feature": "categorical__AgeOfVehicle_7 years",
+      "mean_absolute_shap": 0.0038566925980786475,
+      "rank_within_model": 10
+    },
+    {
+      "model": "ann_cost_sensitive",
+      "feature": "categorical__Fault_Third Party",
+      "mean_absolute_shap": 0.0256630491834904,
+      "rank_within_model": 1
+    },
+    {
+      "model": "ann_cost_sensitive",
+      "feature": "categorical__BasePolicy_Liability",
+      "mean_absolute_shap": 0.016593979596717053,
+      "rank_within_model": 2
+    },
+    {
+      "model": "ann_cost_sensitive",
+      "feature": "categorical__PolicyType_Sedan - Liability",
+      "mean_absolute_shap": 0.015792949348403296,
+      "rank_within_model": 3
+    },
+    {
+      "model": "ann_cost_sensitive",
+      "feature": "categorical__Fault_Policy Holder",
+      "mean_absolute_shap": 0.012973575865931033,
+      "rank_within_model": 4
+    },
+    {
+      "model": "ann_cost_sensitive",
+      "feature": "categorical__MaritalStatus_Single",
+      "mean_absolute_shap": 0.009401165739617457,
+      "rank_within_model": 5
+    },
+    {
+      "model": "ann_cost_sensitive",
+      "feature": "categorical__BasePolicy_All Perils",
+      "mean_absolute_shap": 0.008926710837319263,
+      "rank_within_model": 6
+    },
+    {
+      "model": "ann_cost_sensitive",
+      "feature": "categorical__AgeOfPolicyHolder_31 to 35",
+      "mean_absolute_shap": 0.00788458431401495,
+      "rank_within_model": 7
+    },
+    {
+      "model": "ann_cost_sensitive",
+      "feature": "categorical__PolicyType_Sedan - All Perils",
+      "mean_absolute_shap": 0.00751323365494064,
+      "rank_within_model": 8
+    },
+    {
+      "model": "ann_cost_sensitive",
+      "feature": "categorical__AgeOfVehicle_more than 7",
+      "mean_absolute_shap": 0.006115461663218724,
+      "rank_within_model": 9
+    },
+    {
+      "model": "ann_cost_sensitive",
+      "feature": "categorical__DayOfWeekClaimed_Monday",
+      "mean_absolute_shap": 0.006061535734926098,
+      "rank_within_model": 10
+    },
+    {
+      "model": "ann_smotenc",
+      "feature": "categorical__Fault_Third Party",
+      "mean_absolute_shap": 0.04384809308116984,
+      "rank_within_model": 1
+    },
+    {
+      "model": "ann_smotenc",
+      "feature": "categorical__Fault_Policy Holder",
+      "mean_absolute_shap": 0.02970851600048789,
+      "rank_within_model": 2
+    },
+    {
+      "model": "ann_smotenc",
+      "feature": "categorical__BasePolicy_Liability",
+      "mean_absolute_shap": 0.025474425333342543,
+      "rank_within_model": 3
+    },
+    {
+      "model": "ann_smotenc",
+      "feature": "categorical__BasePolicy_All Perils",
+      "mean_absolute_shap": 0.022321030479959984,
+      "rank_within_model": 4
+    },
+    {
+      "model": "ann_smotenc",
+      "feature": "categorical__VehicleCategory_Sedan",
+      "mean_absolute_shap": 0.019572177467858408,
+      "rank_within_model": 5
+    },
+    {
+      "model": "ann_smotenc",
+      "feature": "categorical__Year_1995",
+      "mean_absolute_shap": 0.017952691082587336,
+      "rank_within_model": 6
+    },
+    {
+      "model": "ann_smotenc",
+      "feature": "categorical__VehicleCategory_Sport",
+      "mean_absolute_shap": 0.01707294419750353,
+      "rank_within_model": 7
+    },
+    {
+      "model": "ann_smotenc",
+      "feature": "categorical__PolicyType_Sedan - Liability",
+      "mean_absolute_shap": 0.015250239197555474,
+      "rank_within_model": 8
+    },
+    {
+      "model": "ann_smotenc",
+      "feature": "categorical__WeekOfMonth_1",
+      "mean_absolute_shap": 0.014402130507233126,
+      "rank_within_model": 9
+    },
+    {
+      "model": "ann_smotenc",
+      "feature": "categorical__BasePolicy_Collision",
+      "mean_absolute_shap": 0.014087085895400258,
+      "rank_within_model": 10
+    },
+    {
+      "model": "logistic_regression",
+      "feature": "categorical__Fault_Third Party",
+      "mean_absolute_shap": 0.7400264808857241,
+      "rank_within_model": 1
+    },
+    {
+      "model": "logistic_regression",
+      "feature": "categorical__Fault_Policy Holder",
+      "mean_absolute_shap": 0.6678467932578551,
+      "rank_within_model": 2
+    },
+    {
+      "model": "logistic_regression",
+      "feature": "categorical__BasePolicy_Liability",
+      "mean_absolute_shap": 0.5467410189225441,
+      "rank_within_model": 3
+    },
+    {
+      "model": "logistic_regression",
+      "feature": "categorical__BasePolicy_Collision",
+      "mean_absolute_shap": 0.425413428684708,
+      "rank_within_model": 4
+    },
+    {
+      "model": "logistic_regression",
+      "feature": "categorical__PolicyType_Sedan - All Perils",
+      "mean_absolute_shap": 0.2461446774131161,
+      "rank_within_model": 5
+    },
+    {
+      "model": "logistic_regression",
+      "feature": "categorical__PolicyType_Sedan - Collision",
+      "mean_absolute_shap": 0.24453710101500134,
+      "rank_within_model": 6
+    },
+    {
+      "model": "logistic_regression",
+      "feature": "categorical__AddressChange_Claim_no change",
+      "mean_absolute_shap": 0.18807821939886424,
+      "rank_within_model": 7
+    },
+    {
+      "model": "logistic_regression",
+      "feature": "categorical__PolicyType_Sedan - Liability",
+      "mean_absolute_shap": 0.18454104433758273,
+      "rank_within_model": 8
+    },
+    {
+      "model": "logistic_regression",
+      "feature": "categorical__VehicleCategory_Sport",
+      "mean_absolute_shap": 0.18011912446919875,
+      "rank_within_model": 9
+    },
+    {
+      "model": "logistic_regression",
+      "feature": "categorical__AgeOfPolicyHolder_31 to 35",
+      "mean_absolute_shap": 0.1472372619460557,
+      "rank_within_model": 10
+    },
+    {
+      "model": "random_forest",
+      "feature": "categorical__Fault_Third Party",
+      "mean_absolute_shap": 0.06465954238096086,
+      "rank_within_model": 1
+    },
+    {
+      "model": "random_forest",
+      "feature": "categorical__BasePolicy_Liability",
+      "mean_absolute_shap": 0.0485952533860263,
+      "rank_within_model": 2
+    },
+    {
+      "model": "random_forest",
+      "feature": "categorical__Fault_Policy Holder",
+      "mean_absolute_shap": 0.04727674236759481,
+      "rank_within_model": 3
+    },
+    {
+      "model": "random_forest",
+      "feature": "categorical__PolicyType_Sedan - Liability",
+      "mean_absolute_shap": 0.04625290611151266,
+      "rank_within_model": 4
+    },
+    {
+      "model": "random_forest",
+      "feature": "categorical__VehicleCategory_Sedan",
+      "mean_absolute_shap": 0.027708187096036573,
+      "rank_within_model": 5
+    },
+    {
+      "model": "random_forest",
+      "feature": "categorical__VehicleCategory_Sport",
+      "mean_absolute_shap": 0.025393442879388422,
+      "rank_within_model": 6
+    },
+    {
+      "model": "random_forest",
+      "feature": "categorical__BasePolicy_All Perils",
+      "mean_absolute_shap": 0.019460612196346958,
+      "rank_within_model": 7
+    },
+    {
+      "model": "random_forest",
+      "feature": "categorical__PolicyType_Sedan - All Perils",
+      "mean_absolute_shap": 0.015125319786273825,
+      "rank_within_model": 8
+    },
+    {
+      "model": "random_forest",
+      "feature": "categorical__BasePolicy_Collision",
+      "mean_absolute_shap": 0.01100575065432653,
+      "rank_within_model": 9
+    },
+    {
+      "model": "random_forest",
+      "feature": "numeric__Age",
+      "mean_absolute_shap": 0.006759575438287769,
+      "rank_within_model": 10
+    },
+    {
+      "model": "xgboost_class_weighted",
+      "feature": "categorical__Fault_Policy Holder",
+      "mean_absolute_shap": 0.9799436330795288,
+      "rank_within_model": 1
+    },
+    {
+      "model": "xgboost_class_weighted",
+      "feature": "categorical__BasePolicy_Liability",
+      "mean_absolute_shap": 0.8483943939208984,
+      "rank_within_model": 2
+    },
+    {
+      "model": "xgboost_class_weighted",
+      "feature": "categorical__PolicyType_Sedan - Liability",
+      "mean_absolute_shap": 0.18952544033527374,
+      "rank_within_model": 3
+    },
+    {
+      "model": "xgboost_class_weighted",
+      "feature": "categorical__Fault_Third Party",
+      "mean_absolute_shap": 0.18788209557533264,
+      "rank_within_model": 4
+    },
+    {
+      "model": "xgboost_class_weighted",
+      "feature": "numeric__Age",
+      "mean_absolute_shap": 0.14873163402080536,
+      "rank_within_model": 5
+    },
+    {
+      "model": "xgboost_class_weighted",
+      "feature": "categorical__AddressChange_Claim_2 to 3 years",
+      "mean_absolute_shap": 0.1442224383354187,
+      "rank_within_model": 6
+    },
+    {
+      "model": "xgboost_class_weighted",
+      "feature": "categorical__PolicyType_Sedan - Collision",
+      "mean_absolute_shap": 0.13293257355690002,
+      "rank_within_model": 7
+    },
+    {
+      "model": "xgboost_class_weighted",
+      "feature": "categorical__Year_1995",
+      "mean_absolute_shap": 0.10212714970111847,
+      "rank_within_model": 8
+    },
+    {
+      "model": "xgboost_class_weighted",
+      "feature": "categorical__Month_Jul",
+      "mean_absolute_shap": 0.09356413036584854,
+      "rank_within_model": 9
+    },
+    {
+      "model": "xgboost_class_weighted",
+      "feature": "categorical__Year_1996",
+      "mean_absolute_shap": 0.07098381966352463,
+      "rank_within_model": 10
+    },
+    {
+      "model": "xgboost_standard",
+      "feature": "categorical__Fault_Policy Holder",
+      "mean_absolute_shap": 0.8124265670776367,
+      "rank_within_model": 1
+    },
+    {
+      "model": "xgboost_standard",
+      "feature": "categorical__BasePolicy_Liability",
+      "mean_absolute_shap": 0.7556174993515015,
+      "rank_within_model": 2
+    },
+    {
+      "model": "xgboost_standard",
+      "feature": "categorical__PolicyType_Sedan - Liability",
+      "mean_absolute_shap": 0.17610350251197815,
+      "rank_within_model": 3
+    },
+    {
+      "model": "xgboost_standard",
+      "feature": "categorical__Fault_Third Party",
+      "mean_absolute_shap": 0.1472071409225464,
+      "rank_within_model": 4
+    },
+    {
+      "model": "xgboost_standard",
+      "feature": "numeric__Age",
+      "mean_absolute_shap": 0.14016157388687134,
+      "rank_within_model": 5
+    },
+    {
+      "model": "xgboost_standard",
+      "feature": "categorical__AddressChange_Claim_2 to 3 years",
+      "mean_absolute_shap": 0.12654255330562592,
+      "rank_within_model": 6
+    },
+    {
+      "model": "xgboost_standard",
+      "feature": "categorical__PolicyType_Sedan - Collision",
+      "mean_absolute_shap": 0.11509561538696289,
+      "rank_within_model": 7
+    },
+    {
+      "model": "xgboost_standard",
+      "feature": "categorical__Year_1995",
+      "mean_absolute_shap": 0.08514612168073654,
+      "rank_within_model": 8
+    },
+    {
+      "model": "xgboost_standard",
+      "feature": "numeric__Deductible",
+      "mean_absolute_shap": 0.06480251252651215,
+      "rank_within_model": 9
+    },
+    {
+      "model": "xgboost_standard",
+      "feature": "categorical__DriverRating_3",
+      "mean_absolute_shap": 0.05966952443122864,
+      "rank_within_model": 10
+    }
+  ],
+  "local_explanations": [
+    {
+      "model": "logistic_regression",
+      "case_type": "correct_fraud",
+      "source_row_position": 14335,
+      "true_class": 1,
+      "predicted_probability": 0.1369728631827844,
+      "selected_threshold": 0.11167780040322774,
+      "predicted_class": 1,
+      "risk_score": 13.69728631827844,
+      "top_positive_features": "[\"categorical__Make_Accura\", \"categorical__PolicyType_Utility - All Perils\", \"categorical__Fault_Third Party\", \"categorical__Fault_Policy Holder\", \"categorical__BasePolicy_Liability\"]",
+      "top_negative_features": "[\"categorical__BasePolicy_Collision\", \"categorical__Month_Aug\", \"categorical__WeekOfMonth_5\", \"categorical__DayOfWeek_Wednesday\", \"categorical__VehicleCategory_Sedan\"]"
+    },
+    {
+      "model": "logistic_regression",
+      "case_type": "missed_fraud",
+      "source_row_position": 646,
+      "true_class": 1,
+      "predicted_probability": 0.1010731738305438,
+      "selected_threshold": 0.11167780040322774,
+      "predicted_class": 0,
+      "risk_score": 10.10731738305438,
+      "top_positive_features": "[\"categorical__Fault_Third Party\", \"categorical__Fault_Policy Holder\", \"categorical__BasePolicy_Collision\", \"categorical__BasePolicy_Liability\", \"categorical__Month_Jan\"]",
+      "top_negative_features": "[\"categorical__PolicyType_Sedan - Collision\", \"categorical__MonthClaimed_Jan\", \"categorical__AgeOfPolicyHolder_31 to 35\", \"categorical__PolicyType_Sedan - All Perils\", \"categorical__DriverRating_2\"]"
+    },
+    {
+      "model": "logistic_regression",
+      "case_type": "false_alarm",
+      "source_row_position": 12795,
+      "true_class": 0,
+      "predicted_probability": 0.1491229888348121,
+      "selected_threshold": 0.11167780040322774,
+      "predicted_class": 1,
+      "risk_score": 14.91229888348121,
+      "top_positive_features": "[\"categorical__PolicyType_Sedan - All Perils\", \"categorical__Fault_Third Party\", \"categorical__Fault_Policy Holder\", \"categorical__BasePolicy_Liability\", \"categorical__Make_Toyota\"]",
+      "top_negative_features": "[\"categorical__BasePolicy_Collision\", \"categorical__VehiclePrice_less than 20000\", \"categorical__DayOfWeek_Wednesday\", \"categorical__WeekOfMonthClaimed_1\", \"categorical__AddressChange_Claim_no change\"]"
+    },
+    {
+      "model": "logistic_regression",
+      "case_type": "correct_genuine",
+      "source_row_position": 6404,
+      "true_class": 0,
+      "predicted_probability": 0.013277862432221,
+      "selected_threshold": 0.11167780040322774,
+      "predicted_class": 0,
+      "risk_score": 1.3277862432221,
+      "top_positive_features": "[\"categorical__BasePolicy_Collision\", \"categorical__BasePolicy_Liability\", \"categorical__Make_Toyota\", \"categorical__DayOfWeek_Sunday\", \"categorical__MonthClaimed_Jul\"]",
+      "top_negative_features": "[\"categorical__Fault_Third Party\", \"categorical__Fault_Policy Holder\", \"categorical__Month_Jul\", \"categorical__PolicyType_Sedan - Collision\", \"categorical__AgeOfPolicyHolder_31 to 35\"]"
+    },
+    {
+      "model": "random_forest",
+      "case_type": "correct_fraud",
+      "source_row_position": 646,
+      "true_class": 1,
+      "predicted_probability": 0.1669267689750548,
+      "selected_threshold": 0.13771504216514868,
+      "predicted_class": 1,
+      "risk_score": 16.69267689750548,
+      "top_positive_features": "[\"categorical__Fault_Third Party\", \"categorical__BasePolicy_Liability\", \"categorical__Fault_Policy Holder\", \"categorical__PolicyType_Sedan - Liability\", \"categorical__VehicleCategory_Sedan\"]",
+      "top_negative_features": "[\"categorical__BasePolicy_All Perils\", \"categorical__PolicyType_Sedan - All Perils\", \"categorical__DayOfWeek_Monday\", \"categorical__MonthClaimed_Jan\", \"categorical__Make_Mazda\"]"
+    },
+    {
+      "model": "random_forest",
+      "case_type": "missed_fraud",
+      "source_row_position": 14335,
+      "true_class": 1,
+      "predicted_probability": 0.1186811842410477,
+      "selected_threshold": 0.13771504216514868,
+      "predicted_class": 0,
+      "risk_score": 11.86811842410477,
+      "top_positive_features": "[\"categorical__Fault_Third Party\", \"categorical__BasePolicy_Liability\", \"categorical__PolicyType_Sedan - Liability\", \"categorical__BasePolicy_All Perils\", \"categorical__Fault_Policy Holder\"]",
+      "top_negative_features": "[\"categorical__VehicleCategory_Sedan\", \"categorical__Year_1996\", \"categorical__DayOfWeekClaimed_Friday\", \"categorical__PolicyType_Sedan - All Perils\", \"categorical__WeekOfMonth_5\"]"
+    },
+    {
+      "model": "random_forest",
+      "case_type": "false_alarm",
+      "source_row_position": 12795,
+      "true_class": 0,
+      "predicted_probability": 0.1565437511911805,
+      "selected_threshold": 0.13771504216514868,
+      "predicted_class": 1,
+      "risk_score": 15.65437511911805,
+      "top_positive_features": "[\"categorical__Fault_Third Party\", \"categorical__Fault_Policy Holder\", \"categorical__PolicyType_Sedan - Liability\", \"categorical__BasePolicy_Liability\", \"categorical__BasePolicy_All Perils\"]",
+      "top_negative_features": "[\"categorical__Year_1996\", \"categorical__DayOfWeek_Wednesday\", \"categorical__AgeOfVehicle_more than 7\", \"categorical__Year_1994\", \"categorical__Month_Apr\"]"
+    },
+    {
+      "model": "random_forest",
+      "case_type": "correct_genuine",
+      "source_row_position": 6404,
+      "true_class": 0,
+      "predicted_probability": 0.0027680141330099,
+      "selected_threshold": 0.13771504216514868,
+      "predicted_class": 0,
+      "risk_score": 0.27680141330099,
+      "top_positive_features": "[\"categorical__BasePolicy_Liability\", \"categorical__PolicyType_Sedan - Liability\", \"categorical__VehicleCategory_Sport\", \"categorical__VehicleCategory_Sedan\", \"categorical__BasePolicy_Collision\"]",
+      "top_negative_features": "[\"categorical__Fault_Third Party\", \"categorical__Fault_Policy Holder\", \"categorical__Month_Jul\", \"categorical__BasePolicy_All Perils\", \"categorical__MonthClaimed_Jul\"]"
+    },
+    {
+      "model": "xgboost_standard",
+      "case_type": "correct_fraud",
+      "source_row_position": 14335,
+      "true_class": 1,
+      "predicted_probability": 0.2259778827428817,
+      "selected_threshold": 0.11645477,
+      "predicted_class": 1,
+      "risk_score": 22.59778827428817,
+      "top_positive_features": "[\"categorical__Make_Accura\", \"categorical__Fault_Policy Holder\", \"categorical__BasePolicy_Liability\", \"categorical__PolicyType_Sedan - Collision\", \"categorical__AgeOfVehicle_6 years\"]",
+      "top_negative_features": "[\"categorical__WeekOfMonth_5\", \"categorical__Year_1996\", \"categorical__DayOfWeek_Wednesday\", \"categorical__VehicleCategory_Utility\", \"categorical__DriverRating_4\"]"
+    },
+    {
+      "model": "xgboost_standard",
+      "case_type": "missed_fraud",
+      "source_row_position": 646,
+      "true_class": 1,
+      "predicted_probability": 0.1028234660625457,
+      "selected_threshold": 0.11645477,
+      "predicted_class": 0,
+      "risk_score": 10.282346606254569,
+      "top_positive_features": "[\"categorical__Fault_Policy Holder\", \"categorical__BasePolicy_Liability\", \"categorical__WeekOfMonthClaimed_4\", \"categorical__PolicyType_Sedan - Liability\", \"categorical__Fault_Third Party\"]",
+      "top_negative_features": "[\"categorical__PolicyType_Sedan - Collision\", \"numeric__Age\", \"categorical__PolicyType_Sedan - All Perils\", \"categorical__WeekOfMonth_2\", \"categorical__Year_1995\"]"
+    },
+    {
+      "model": "xgboost_standard",
+      "case_type": "false_alarm",
+      "source_row_position": 12795,
+      "true_class": 0,
+      "predicted_probability": 0.2164268493652343,
+      "selected_threshold": 0.11645477,
+      "predicted_class": 1,
+      "risk_score": 21.64268493652343,
+      "top_positive_features": "[\"categorical__Fault_Policy Holder\", \"categorical__BasePolicy_Liability\", \"categorical__MonthClaimed_May\", \"numeric__Age\", \"categorical__PolicyType_Sedan - Collision\"]",
+      "top_negative_features": "[\"categorical__DayOfWeek_Wednesday\", \"categorical__Year_1994\", \"categorical__DriverRating_3\", \"categorical__WeekOfMonth_2\", \"categorical__PastNumberOfClaims_none\"]"
+    },
+    {
+      "model": "xgboost_standard",
+      "case_type": "correct_genuine",
+      "source_row_position": 6404,
+      "true_class": 0,
+      "predicted_probability": 0.0010768653592094,
+      "selected_threshold": 0.11645477,
+      "predicted_class": 0,
+      "risk_score": 0.10768653592094,
+      "top_positive_features": "[\"categorical__DayOfWeek_Sunday\", \"categorical__BasePolicy_Liability\", \"categorical__DriverRating_3\", \"categorical__AccidentArea_Rural\", \"categorical__AgeOfPolicyHolder_31 to 35\"]",
+      "top_negative_features": "[\"categorical__Fault_Policy Holder\", \"categorical__Fault_Third Party\", \"categorical__AddressChange_Claim_2 to 3 years\", \"categorical__Month_Jul\", \"categorical__MonthClaimed_Jul\"]"
+    },
+    {
+      "model": "xgboost_class_weighted",
+      "case_type": "correct_fraud",
+      "source_row_position": 14335,
+      "true_class": 1,
+      "predicted_probability": 0.1706458706803906,
+      "selected_threshold": 0.1337736810669284,
+      "predicted_class": 1,
+      "risk_score": 17.06458706803906,
+      "top_positive_features": "[\"categorical__BasePolicy_Liability\", \"categorical__Fault_Policy Holder\", \"categorical__Make_Accura\", \"categorical__PolicyType_Sedan - Collision\", \"categorical__PolicyType_Sedan - Liability\"]",
+      "top_negative_features": "[\"categorical__Year_1996\", \"categorical__WeekOfMonth_5\", \"categorical__Month_Aug\", \"categorical__DayOfWeek_Wednesday\", \"categorical__MonthClaimed_Sep\"]"
+    },
+    {
+      "model": "xgboost_class_weighted",
+      "case_type": "false_alarm",
+      "source_row_position": 12795,
+      "true_class": 0,
+      "predicted_probability": 0.1657249975821179,
+      "selected_threshold": 0.1337736810669284,
+      "predicted_class": 1,
+      "risk_score": 16.57249975821179,
+      "top_positive_features": "[\"categorical__Fault_Policy Holder\", \"categorical__BasePolicy_Liability\", \"categorical__MonthClaimed_May\", \"numeric__Age\", \"categorical__PolicyType_Sedan - Collision\"]",
+      "top_negative_features": "[\"categorical__DayOfWeek_Wednesday\", \"categorical__VehiclePrice_less than 20000\", \"categorical__Year_1996\", \"categorical__Month_Apr\", \"categorical__Year_1994\"]"
+    },
+    {
+      "model": "xgboost_class_weighted",
+      "case_type": "correct_genuine",
+      "source_row_position": 6404,
+      "true_class": 0,
+      "predicted_probability": 0.0004473391000212,
+      "selected_threshold": 0.1337736810669284,
+      "predicted_class": 0,
+      "risk_score": 0.04473391000212,
+      "top_positive_features": "[\"categorical__BasePolicy_Liability\", \"categorical__DayOfWeek_Sunday\", \"categorical__DriverRating_3\", \"categorical__DayOfWeekClaimed_Monday\", \"categorical__AgeOfVehicle_more than 7\"]",
+      "top_negative_features": "[\"categorical__Fault_Policy Holder\", \"categorical__Month_Jul\", \"categorical__Fault_Third Party\", \"categorical__AddressChange_Claim_2 to 3 years\", \"categorical__Year_1995\"]"
+    },
+    {
+      "model": "ann_baseline",
+      "case_type": "correct_fraud",
+      "source_row_position": 14335,
+      "true_class": 1,
+      "predicted_probability": 0.1373661905527115,
+      "selected_threshold": 0.11145204305648804,
+      "predicted_class": 1,
+      "risk_score": 13.736619055271149,
+      "top_positive_features": "[\"categorical__Make_Accura\", \"categorical__Fault_Policy Holder\", \"categorical__Fault_Third Party\", \"categorical__PolicyType_Sedan - Liability\", \"categorical__BasePolicy_Liability\"]",
+      "top_negative_features": "[\"categorical__Month_Aug\", \"categorical__WeekOfMonth_5\", \"categorical__BasePolicy_Collision\", \"categorical__VehicleCategory_Utility\", \"categorical__DayOfWeek_Wednesday\"]"
+    },
+    {
+      "model": "ann_baseline",
+      "case_type": "false_alarm",
+      "source_row_position": 12795,
+      "true_class": 0,
+      "predicted_probability": 0.1259589195251464,
+      "selected_threshold": 0.11145204305648804,
+      "predicted_class": 1,
+      "risk_score": 12.59589195251464,
+      "top_positive_features": "[\"categorical__PolicyType_Sedan - All Perils\", \"categorical__BasePolicy_All Perils\", \"categorical__Fault_Policy Holder\", \"categorical__PolicyType_Sedan - Liability\", \"categorical__BasePolicy_Liability\"]",
+      "top_negative_features": "[\"categorical__BasePolicy_Collision\", \"categorical__AgeOfVehicle_more than 7\", \"categorical__DayOfWeek_Wednesday\", \"categorical__Year_1996\", \"categorical__DayOfWeekClaimed_Thursday\"]"
+    },
+    {
+      "model": "ann_baseline",
+      "case_type": "correct_genuine",
+      "source_row_position": 6404,
+      "true_class": 0,
+      "predicted_probability": 0.0007931869477033,
+      "selected_threshold": 0.11145204305648804,
+      "predicted_class": 0,
+      "risk_score": 0.07931869477033,
+      "top_positive_features": "[\"categorical__AccidentArea_Urban\", \"categorical__DayOfWeek_Sunday\", \"categorical__BasePolicy_Collision\", \"categorical__BasePolicy_Liability\", \"categorical__DriverRating_4\"]",
+      "top_negative_features": "[\"categorical__Fault_Third Party\", \"categorical__Fault_Policy Holder\", \"categorical__Month_Jul\", \"categorical__PolicyType_Sedan - All Perils\", \"categorical__BasePolicy_All Perils\"]"
+    },
+    {
+      "model": "ann_smotenc",
+      "case_type": "correct_fraud",
+      "source_row_position": 14335,
+      "true_class": 1,
+      "predicted_probability": 0.1165122418001177,
+      "selected_threshold": 0.10627641660940343,
+      "predicted_class": 1,
+      "risk_score": 11.65122418001177,
+      "top_positive_features": "[\"categorical__Fault_Third Party\", \"categorical__AgeOfPolicyHolder_36 to 40\", \"categorical__PastNumberOfClaims_1\", \"categorical__Fault_Policy Holder\", \"categorical__PolicyType_Sedan - Collision\"]",
+      "top_negative_features": "[\"categorical__VehicleCategory_Sedan\", \"categorical__ClaimReportedSameNamedMonth_No\", \"categorical__DriverRating_4\", \"categorical__BasePolicy_Collision\", \"categorical__WeekOfMonth_5\"]"
+    },
+    {
+      "model": "ann_smotenc",
+      "case_type": "false_alarm",
+      "source_row_position": 12795,
+      "true_class": 0,
+      "predicted_probability": 0.2679346005544527,
+      "selected_threshold": 0.10627641660940343,
+      "predicted_class": 1,
+      "risk_score": 26.793460055445266,
+      "top_positive_features": "[\"categorical__Year_1995\", \"categorical__Fault_Policy Holder\", \"categorical__Month_Apr\", \"categorical__Fault_Third Party\", \"categorical__BasePolicy_Liability\"]",
+      "top_negative_features": "[\"categorical__ClaimReportedSameNamedMonth_No\", \"categorical__VehiclePrice_20000 to 29000\", \"categorical__WeekOfMonth_3\", \"categorical__BasePolicy_Collision\", \"categorical__DriverRating_1\"]"
+    },
+    {
+      "model": "ann_smotenc",
+      "case_type": "correct_genuine",
+      "source_row_position": 6404,
+      "true_class": 0,
+      "predicted_probability": 0.0052224742971624,
+      "selected_threshold": 0.10627641660940343,
+      "predicted_class": 0,
+      "risk_score": 0.52224742971624,
+      "top_positive_features": "[\"categorical__Year_1994\", \"categorical__VehiclePrice_20000 to 29000\", \"categorical__DriverRating_3\", \"categorical__AgeOfVehicle_7 years\", \"categorical__MonthClaimed_Mar\"]",
+      "top_negative_features": "[\"categorical__Fault_Third Party\", \"categorical__AccidentArea_Rural\", \"categorical__Fault_Policy Holder\", \"categorical__MonthClaimed_Jul\", \"categorical__Month_Jul\"]"
+    },
+    {
+      "model": "ann_cost_sensitive",
+      "case_type": "correct_fraud",
+      "source_row_position": 14335,
+      "true_class": 1,
+      "predicted_probability": 0.2016796513396829,
+      "selected_threshold": 0.12340949170261721,
+      "predicted_class": 1,
+      "risk_score": 20.16796513396829,
+      "top_positive_features": "[\"categorical__Make_Accura\", \"categorical__BasePolicy_All Perils\", \"categorical__Fault_Third Party\", \"categorical__BasePolicy_Liability\", \"categorical__WeekOfMonthClaimed_4\"]",
+      "top_negative_features": "[\"categorical__MonthClaimed_Sep\", \"categorical__WeekOfMonth_5\", \"categorical__PastNumberOfClaims_1\", \"categorical__DriverRating_4\", \"categorical__Month_Aug\"]"
+    },
+    {
+      "model": "ann_cost_sensitive",
+      "case_type": "missed_fraud",
+      "source_row_position": 646,
+      "true_class": 1,
+      "predicted_probability": 0.1174572212419046,
+      "selected_threshold": 0.12340949170261721,
+      "predicted_class": 0,
+      "risk_score": 11.74572212419046,
+      "top_positive_features": "[\"categorical__Fault_Third Party\", \"categorical__BasePolicy_Liability\", \"categorical__Fault_Policy Holder\", \"categorical__PolicyType_Sedan - Liability\", \"categorical__VehiclePrice_20000 to 29000\"]",
+      "top_negative_features": "[\"categorical__AgeOfPolicyHolder_31 to 35\", \"categorical__Year_1994\", \"categorical__WeekOfMonth_3\", \"categorical__BasePolicy_All Perils\", \"categorical__PastNumberOfClaims_2 to 4\"]"
+    },
+    {
+      "model": "ann_cost_sensitive",
+      "case_type": "false_alarm",
+      "source_row_position": 5262,
+      "true_class": 0,
+      "predicted_probability": 0.1548582525263783,
+      "selected_threshold": 0.12340949170261721,
+      "predicted_class": 1,
+      "risk_score": 15.48582525263783,
+      "top_positive_features": "[\"categorical__BasePolicy_All Perils\", \"categorical__Fault_Third Party\", \"categorical__PolicyType_Sedan - All Perils\", \"categorical__PolicyType_Sedan - Liability\", \"categorical__BasePolicy_Liability\"]",
+      "top_negative_features": "[\"categorical__AgeOfVehicle_7 years\", \"categorical__DriverRating_4\", \"categorical__VehiclePrice_20000 to 29000\", \"categorical__AgeOfPolicyHolder_36 to 40\", \"categorical__DayOfWeekClaimed_Tuesday\"]"
+    },
+    {
+      "model": "ann_cost_sensitive",
+      "case_type": "correct_genuine",
+      "source_row_position": 6404,
+      "true_class": 0,
+      "predicted_probability": 0.0035345389754025,
+      "selected_threshold": 0.12340949170261721,
+      "predicted_class": 0,
+      "risk_score": 0.35345389754025,
+      "top_positive_features": "[\"categorical__DayOfWeek_Sunday\", \"categorical__AccidentArea_Rural\", \"categorical__MaritalStatus_Single\", \"categorical__BasePolicy_Liability\", \"categorical__AgeOfVehicle_more than 7\"]",
+      "top_negative_features": "[\"categorical__Fault_Third Party\", \"categorical__Fault_Policy Holder\", \"categorical__Month_Jul\", \"categorical__MonthClaimed_Jul\", \"categorical__WeekOfMonth_3\"]"
+    }
+  ],
+  "selected_model": "xgboost_standard",
+  "selection_rationale": {
+    "selected_model": "xgboost_standard",
+    "selection_source": "Notebook 05 validation-selection partition",
+    "selection_criteria": "Highest validation average precision among chosen calibration methods; lower Brier score breaks a tie.",
+    "final_test_role": "Performance reporting only; no model reselection.",
+    "considerations": [
+      "Fraud recall and false-negative burden",
+      "Precision and genuine-claim investigation burden",
+      "Average precision under class imbalance",
+      "Brier score and calibration error",
+      "Operational investigation capacity",
+      "SHAP explanation stability and model complexity"
+    ],
+    "interpretation": "Different models may suit different investigation budgets. No test-set result is used to retune thresholds or select a model."
+  },
+  "calibration_methods": {
+    "logistic_regression": "platt",
+    "random_forest": "platt",
+    "xgboost_standard": "original",
+    "xgboost_class_weighted": "platt",
+    "ann_baseline": "original",
+    "ann_smotenc": "platt",
+    "ann_cost_sensitive": "platt"
+  },
+  "seven_model_results": [
+    {
+      "model": "logistic_regression",
+      "family": "Traditional ML",
+      "probability_method": "platt",
+      "threshold_strategy": "recall_with_20pct_workload_cap",
+      "selected_threshold": 0.11167780040322774,
+      "accuracy": 0.8063121487246001,
+      "precision": 0.13443396226415094,
+      "recall": 0.41304347826086957,
+      "f1": 0.20284697508896798,
+      "roc_auc": 0.7729068798933867,
+      "average_precision": 0.12888085208046476,
+      "mcc": 0.149557322477888,
+      "brier_score": 0.05574399637571582,
+      "log_loss": 0.20070535273697576,
+      "false_positive_rate": 0.16873563218390805,
+      "fraud_capture_rate": 0.41304347826086957,
+      "investigation_workload": 0.18331171638564633,
+      "claims_flagged": 424,
+      "false_positive": 367,
+      "false_negative": 81
+    },
+    {
+      "model": "random_forest",
+      "family": "Traditional ML",
+      "probability_method": "platt",
+      "threshold_strategy": "recall_with_20pct_workload_cap",
+      "selected_threshold": 0.13771504216514868,
+      "accuracy": 0.8357111975789019,
+      "precision": 0.17819148936170212,
+      "recall": 0.4855072463768116,
+      "f1": 0.2607003891050584,
+      "roc_auc": 0.8079227053140096,
+      "average_precision": 0.21989241345048105,
+      "mcc": 0.22047489404439244,
+      "brier_score": 0.05118048173115217,
+      "log_loss": 0.18706620919395653,
+      "false_positive_rate": 0.14206896551724138,
+      "fraud_capture_rate": 0.4855072463768116,
+      "investigation_workload": 0.16255944660613922,
+      "claims_flagged": 376,
+      "false_positive": 309,
+      "false_negative": 71
+    },
+    {
+      "model": "xgboost_standard",
+      "family": "Traditional ML",
+      "probability_method": "original",
+      "threshold_strategy": "recall_with_20pct_workload_cap",
+      "selected_threshold": 0.11645477,
+      "accuracy": 0.8361435365326416,
+      "precision": 0.20393120393120392,
+      "recall": 0.6014492753623188,
+      "f1": 0.30458715596330277,
+      "roc_auc": 0.8490521405963686,
+      "average_precision": 0.2632234402430661,
+      "mcc": 0.28145794725879975,
+      "brier_score": 0.0494122853773174,
+      "log_loss": 0.17562715054392983,
+      "false_positive_rate": 0.1489655172413793,
+      "fraud_capture_rate": 0.6014492753623188,
+      "investigation_workload": 0.17596195417207092,
+      "claims_flagged": 407,
+      "false_positive": 324,
+      "false_negative": 55
+    },
+    {
+      "model": "xgboost_class_weighted",
+      "family": "Traditional ML",
+      "probability_method": "platt",
+      "threshold_strategy": "recall_with_20pct_workload_cap",
+      "selected_threshold": 0.1337736810669284,
+      "accuracy": 0.8352788586251622,
+      "precision": 0.19851116625310175,
+      "recall": 0.5797101449275363,
+      "f1": 0.2957486136783734,
+      "roc_auc": 0.8441412627019824,
+      "average_precision": 0.26231596098319854,
+      "mcc": 0.2692670104961942,
+      "brier_score": 0.049651049013585385,
+      "log_loss": 0.17711880723304138,
+      "false_positive_rate": 0.14850574712643677,
+      "fraud_capture_rate": 0.5797101449275363,
+      "investigation_workload": 0.17423259835711197,
+      "claims_flagged": 403,
+      "false_positive": 323,
+      "false_negative": 58
+    },
+    {
+      "model": "ann_baseline",
+      "family": "ANN",
+      "probability_method": "original",
+      "threshold_strategy": "recall_with_20pct_workload_cap",
+      "selected_threshold": 0.11145204305648804,
+      "accuracy": 0.8370082144401211,
+      "precision": 0.19121447028423771,
+      "recall": 0.5362318840579711,
+      "f1": 0.2819047619047619,
+      "roc_auc": 0.8179743461602533,
+      "average_precision": 0.21228836934986792,
+      "mcc": 0.24896038512963792,
+      "brier_score": 0.05164303408028602,
+      "log_loss": 0.18965732151959847,
+      "false_positive_rate": 0.14390804597701148,
+      "fraud_capture_rate": 0.5362318840579711,
+      "investigation_workload": 0.16731517509727625,
+      "claims_flagged": 387,
+      "false_positive": 313,
+      "false_negative": 64
+    },
+    {
+      "model": "ann_smotenc",
+      "family": "ANN",
+      "probability_method": "platt",
+      "threshold_strategy": "recall_with_20pct_workload_cap",
+      "selected_threshold": 0.10627641660940343,
+      "accuracy": 0.8261997405966277,
+      "precision": 0.17804878048780487,
+      "recall": 0.5289855072463768,
+      "f1": 0.2664233576642336,
+      "roc_auc": 0.7998534066300182,
+      "average_precision": 0.2041896778789148,
+      "mcc": 0.2319953915496967,
+      "brier_score": 0.05231334357103263,
+      "log_loss": 0.19286416546238042,
+      "false_positive_rate": 0.1549425287356322,
+      "fraud_capture_rate": 0.5289855072463768,
+      "investigation_workload": 0.1772589710332901,
+      "claims_flagged": 410,
+      "false_positive": 337,
+      "false_negative": 65
+    },
+    {
+      "model": "ann_cost_sensitive",
+      "family": "ANN",
+      "probability_method": "platt",
+      "threshold_strategy": "recall_with_20pct_workload_cap",
+      "selected_threshold": 0.12340949170261721,
+      "accuracy": 0.8223086900129701,
+      "precision": 0.1678832116788321,
+      "recall": 0.5,
+      "f1": 0.25136612021857924,
+      "roc_auc": 0.8050108279193737,
+      "average_precision": 0.17289392898503433,
+      "mcc": 0.21238869336442767,
+      "brier_score": 0.05236357956402322,
+      "log_loss": 0.19081804388193255,
+      "false_positive_rate": 0.15724137931034482,
+      "fraud_capture_rate": 0.5,
+      "investigation_workload": 0.17769130998702984,
+      "claims_flagged": 411,
+      "false_positive": 342,
+      "false_negative": 69
+    }
+  ],
+  "ann_ablation": [
+    {
+      "model": "ann_baseline",
+      "family": "ANN",
+      "probability_method": "original",
+      "threshold_strategy": "recall_with_20pct_workload_cap",
+      "selected_threshold": 0.11145204305648804,
+      "accuracy": 0.8370082144401211,
+      "precision": 0.19121447028423771,
+      "recall": 0.5362318840579711,
+      "f1": 0.2819047619047619,
+      "roc_auc": 0.8179743461602533,
+      "average_precision": 0.21228836934986792,
+      "mcc": 0.24896038512963792,
+      "brier_score": 0.05164303408028602,
+      "log_loss": 0.18965732151959847,
+      "false_positive_rate": 0.14390804597701148,
+      "fraud_capture_rate": 0.5362318840579711,
+      "investigation_workload": 0.16731517509727625,
+      "claims_flagged": 387,
+      "false_positive": 313,
+      "false_negative": 64
+    },
+    {
+      "model": "ann_smotenc",
+      "family": "ANN",
+      "probability_method": "platt",
+      "threshold_strategy": "recall_with_20pct_workload_cap",
+      "selected_threshold": 0.10627641660940343,
+      "accuracy": 0.8261997405966277,
+      "precision": 0.17804878048780487,
+      "recall": 0.5289855072463768,
+      "f1": 0.2664233576642336,
+      "roc_auc": 0.7998534066300182,
+      "average_precision": 0.2041896778789148,
+      "mcc": 0.2319953915496967,
+      "brier_score": 0.05231334357103263,
+      "log_loss": 0.19286416546238042,
+      "false_positive_rate": 0.1549425287356322,
+      "fraud_capture_rate": 0.5289855072463768,
+      "investigation_workload": 0.1772589710332901,
+      "claims_flagged": 410,
+      "false_positive": 337,
+      "false_negative": 65
+    },
+    {
+      "model": "ann_cost_sensitive",
+      "family": "ANN",
+      "probability_method": "platt",
+      "threshold_strategy": "recall_with_20pct_workload_cap",
+      "selected_threshold": 0.12340949170261721,
+      "accuracy": 0.8223086900129701,
+      "precision": 0.1678832116788321,
+      "recall": 0.5,
+      "f1": 0.25136612021857924,
+      "roc_auc": 0.8050108279193737,
+      "average_precision": 0.17289392898503433,
+      "mcc": 0.21238869336442767,
+      "brier_score": 0.05236357956402322,
+      "log_loss": 0.19081804388193255,
+      "false_positive_rate": 0.15724137931034482,
+      "fraud_capture_rate": 0.5,
+      "investigation_workload": 0.17769130998702984,
+      "claims_flagged": 411,
+      "false_positive": 342,
+      "false_negative": 69
+    }
+  ],
+  "error_summary": [
+    {
+      "model": "logistic_regression",
+      "error_type": "false_positive",
+      "count": 367
+    },
+    {
+      "model": "logistic_regression",
+      "error_type": "false_negative",
+      "count": 81
+    },
+    {
+      "model": "random_forest",
+      "error_type": "false_positive",
+      "count": 309
+    },
+    {
+      "model": "random_forest",
+      "error_type": "false_negative",
+      "count": 71
+    },
+    {
+      "model": "xgboost_standard",
+      "error_type": "false_positive",
+      "count": 324
+    },
+    {
+      "model": "xgboost_standard",
+      "error_type": "false_negative",
+      "count": 55
+    },
+    {
+      "model": "xgboost_class_weighted",
+      "error_type": "false_positive",
+      "count": 323
+    },
+    {
+      "model": "xgboost_class_weighted",
+      "error_type": "false_negative",
+      "count": 58
+    },
+    {
+      "model": "ann_baseline",
+      "error_type": "false_positive",
+      "count": 313
+    },
+    {
+      "model": "ann_baseline",
+      "error_type": "false_negative",
+      "count": 64
+    },
+    {
+      "model": "ann_smotenc",
+      "error_type": "false_positive",
+      "count": 337
+    },
+    {
+      "model": "ann_smotenc",
+      "error_type": "false_negative",
+      "count": 65
+    },
+    {
+      "model": "ann_cost_sensitive",
+      "error_type": "false_positive",
+      "count": 342
+    },
+    {
+      "model": "ann_cost_sensitive",
+      "error_type": "false_negative",
+      "count": 69
+    }
+  ],
+  "limitations": [
+    "Records represent historical automobile claims from approximately 1994\u20131996; temporal coverage should be verified against source documentation.",
+    "Historical performance may not generalize to contemporary claims.",
+    "Fraud prevalence may differ in deployment.",
+    "SMOTENC does not create genuine new fraud evidence.",
+    "SHAP values describe model predictions, not causal effects.",
+    "Historical features may contain outdated relationships.",
+    "Independent validation on a modern dataset would strengthen the research.",
+    "Local SHAP explanations use a bounded sample; they do not characterize every claim."
+  ],
+  "checks": {
+    "seven_models_loaded": true,
+    "seven_models_explained": true,
+    "same_test_rows": true,
+    "selected_model_from_validation_policy": true,
+    "source_unchanged": true,
+    "reports_saved": true,
+    "shap_outputs_saved": true
+  },
+  "missing_reports": [],
+  "missing_shap_outputs": [],
+  "shap_directory": "/content/drive/MyDrive/Insurance_Fraud_Detection/06_SHAP_Explainability",
+  "report_directory": "/content/drive/MyDrive/Insurance_Fraud_Detection/07_Results_Reports/06_Final_Evaluation",
+  "readiness_for_next_research_stage": "Structured experimental results and limitations are saved."
+}

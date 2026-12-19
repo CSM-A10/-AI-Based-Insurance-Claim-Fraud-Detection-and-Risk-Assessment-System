@@ -1,0 +1,132 @@
+{
+  "stats": {
+    "startTime": "2026-12-18T16:21:52.535Z",
+    "duration": 110970.46,
+    "expected": 12,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "tests": [
+    {
+      "name": "authentication validation, cookie security and responsive login",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 13204
+        }
+      ]
+    },
+    {
+      "name": "all ten screens render against the real backend",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 9131
+        }
+      ]
+    },
+    {
+      "name": "guided claim form creates a real assessment",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 14766
+        }
+      ]
+    },
+    {
+      "name": "real SHAP values, ANN unsupported state and model comparison",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 12050
+        }
+      ]
+    },
+    {
+      "name": "mobile navigation, fallback and actual screenshots",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 5704
+        }
+      ]
+    },
+    {
+      "name": "network error is explicit",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 1348
+        }
+      ]
+    },
+    {
+      "name": "interactive 3D scene and desktop evidence",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 23292
+        }
+      ]
+    },
+    {
+      "name": "investigator queue and review dialog use documented contracts",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 2734
+        }
+      ]
+    },
+    {
+      "name": "responsive authenticated screens at mobile and tablet widths",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 14175
+        }
+      ]
+    },
+    {
+      "name": "history filters and all risk labels preserve response values",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 3938
+        }
+      ]
+    },
+    {
+      "name": "proxy rejects cross-origin mutation and refreshes expired access privately",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 96
+        }
+      ]
+    },
+    {
+      "name": "loading, empty records, and unavailable model states are explicit",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 4418
+        }
+      ]
+    }
+  ]
+}

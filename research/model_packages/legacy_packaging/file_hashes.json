@@ -1,0 +1,13 @@
+{
+  "split_metadata.json": "bb90ef86f3d548f9664a68c66b114f1f7d998cb4030bfe8041e406b32160691a",
+  "feature_groups.json": "d2bb4cc959ff3ee0dc7c0d2cf78bdd7af76b807f31250163463a7898237c9ff8",
+  "model_feature_names.json": "8321eedd6ef51a792f169a0bb5d891b05fda03428a9cf81c3f0aef3fab3b1ae9",
+  "preprocessor.joblib": "8f7f2b7f0b682af013ec8adafc480e27e3a0d0fb6203141ee2ec925dfbf72ba5",
+  "xgboost_standard.joblib": "6eeff89596b4f3528235525a60a2121c4ba720b3a8a26087695c775e340b66ac",
+  "INFERENCE_INSTRUCTIONS.txt": "c99ea6e30dee150f4fde843277f59a24bcf036b752e324daf4fa8b350fdb1f7e",
+  "dependencies.txt": "f31e9108c7d93c98cca8dc47937481763873e4faae551311a2f0f3d49175b601",
+  "inference_pipeline.py": "d696fdc2afb2d764a04366b1749964554832d5b2d9797cb83086748fc3f08118",
+  "package_metadata.json": "199ccd5c65f1c0fff0c299250639bae42a90c300d5022a15e9de1e8068a2a92c",
+  "API_INTEGRATION_GUIDANCE.md": "38ece884e8f4adb0775f9bdd18ff68b0a96e1cf998a1ef98ac0a43b0db8491cb",
+  "requirements.txt": "f31e9108c7d93c98cca8dc47937481763873e4faae551311a2f0f3d49175b601"
+}

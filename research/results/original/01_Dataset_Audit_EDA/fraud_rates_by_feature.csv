@@ -1,0 +1,74 @@
+feature,category,claim_count,fraud_count,fraud_percent,grouping_method
+Fault,Policy Holder,11230,886,7.8895814781834375,original categories or values
+Fault,Third Party,4190,37,0.883054892601432,original categories or values
+PolicyType,Sedan - Collision,5584,384,6.876790830945558,original categories or values
+PolicyType,Sedan - Liability,4987,36,0.721876879887708,original categories or values
+PolicyType,Sedan - All Perils,4087,411,10.05627599706386,original categories or values
+PolicyType,Sport - Collision,348,48,13.793103448275861,original categories or values
+PolicyType,Utility - All Perils,340,41,12.058823529411764,original categories or values
+PolicyType,Utility - Collision,30,3,10.0,original categories or values
+PolicyType,Sport - All Perils,22,0,0.0,original categories or values
+PolicyType,Utility - Liability,21,0,0.0,original categories or values
+PolicyType,Sport - Liability,1,0,0.0,original categories or values
+VehicleCategory,Sedan,9671,795,8.220452900423949,original categories or values
+VehicleCategory,Sport,5358,84,1.5677491601343785,original categories or values
+VehicleCategory,Utility,391,44,11.253196930946292,original categories or values
+AccidentArea,Urban,13822,790,5.715525973086384,original categories or values
+AccidentArea,Rural,1598,133,8.32290362953692,original categories or values
+VehiclePrice,20000 to 29000,8079,421,5.211040970417131,original categories or values
+VehiclePrice,30000 to 39000,3533,175,4.953297480894424,original categories or values
+VehiclePrice,more than 69000,2164,189,8.733826247689464,original categories or values
+VehiclePrice,less than 20000,1096,103,9.397810218978103,original categories or values
+VehiclePrice,40000 to 59000,461,31,6.724511930585683,original categories or values
+VehiclePrice,60000 to 69000,87,4,4.597701149425287,original categories or values
+Sex,Male,13000,818,6.292307692307692,original categories or values
+Sex,Female,2420,105,4.338842975206612,original categories or values
+MaritalStatus,Married,10625,639,6.014117647058823,original categories or values
+MaritalStatus,Single,4684,278,5.935098206660974,original categories or values
+MaritalStatus,Divorced,76,3,3.9473684210526314,original categories or values
+MaritalStatus,Widow,35,3,8.571428571428571,original categories or values
+AgeOfVehicle,7 years,5807,325,5.596693645600138,original categories or values
+AgeOfVehicle,more than 7,3981,206,5.174579251444361,original categories or values
+AgeOfVehicle,6 years,3448,228,6.612529002320185,original categories or values
+AgeOfVehicle,5 years,1357,95,7.000736919675755,original categories or values
+AgeOfVehicle,new,373,32,8.579088471849866,original categories or values
+AgeOfVehicle,4 years,229,21,9.170305676855895,original categories or values
+AgeOfVehicle,3 years,152,13,8.552631578947368,original categories or values
+AgeOfVehicle,2 years,73,3,4.109589041095891,original categories or values
+AgeOfPolicyHolder,31 to 35,5593,360,6.436617200071518,original categories or values
+AgeOfPolicyHolder,36 to 40,4043,237,5.861983675488498,original categories or values
+AgeOfPolicyHolder,41 to 50,2828,144,5.091937765205092,original categories or values
+AgeOfPolicyHolder,51 to 65,1392,70,5.028735632183908,original categories or values
+AgeOfPolicyHolder,26 to 30,613,33,5.383360522022839,original categories or values
+AgeOfPolicyHolder,over 65,508,30,5.905511811023622,original categories or values
+AgeOfPolicyHolder,16 to 17,320,31,9.6875,original categories or values
+AgeOfPolicyHolder,21 to 25,108,16,14.814814814814815,original categories or values
+AgeOfPolicyHolder,18 to 20,15,2,13.333333333333334,original categories or values
+PoliceReportFiled,No,14992,907,6.049893276414087,original categories or values
+PoliceReportFiled,Yes,428,16,3.7383177570093458,original categories or values
+WitnessPresent,No,15333,920,6.000130437618209,original categories or values
+WitnessPresent,Yes,87,3,3.4482758620689653,original categories or values
+AgentType,External,15179,919,6.054417287041307,original categories or values
+AgentType,Internal,241,4,1.6597510373443984,original categories or values
+PastNumberOfClaims,2 to 4,5485,294,5.36007292616226,original categories or values
+PastNumberOfClaims,none,4352,339,7.789522058823529,original categories or values
+PastNumberOfClaims,1,3573,222,6.2132661628883294,original categories or values
+PastNumberOfClaims,more than 4,2010,68,3.383084577114428,original categories or values
+NumberOfSuppliments,none,7047,472,6.6978856250886905,original categories or values
+NumberOfSuppliments,more than 5,3867,195,5.04266873545384,original categories or values
+NumberOfSuppliments,1 to 2,2489,159,6.388107673764564,original categories or values
+NumberOfSuppliments,3 to 5,2017,97,4.8091224590976696,original categories or values
+AddressChange_Claim,no change,14324,825,5.759564367495113,original categories or values
+AddressChange_Claim,4 to 8 years,631,33,5.229793977812995,original categories or values
+AddressChange_Claim,2 to 3 years,291,51,17.52577319587629,original categories or values
+AddressChange_Claim,1 year,170,11,6.470588235294118,original categories or values
+AddressChange_Claim,under 6 months,4,3,75.0,original categories or values
+Days_Policy_Accident,more than 30,15247,905,5.935593887322097,original categories or values
+Days_Policy_Accident,8 to 15,55,5,9.090909090909092,original categories or values
+Days_Policy_Accident,none,55,9,16.363636363636363,original categories or values
+Days_Policy_Accident,15 to 30,49,3,6.122448979591836,original categories or values
+Days_Policy_Accident,1 to 7,14,1,7.142857142857143,original categories or values
+Days_Policy_Claim,more than 30,15342,914,5.957502281319254,original categories or values
+Days_Policy_Claim,15 to 30,56,6,10.714285714285714,original categories or values
+Days_Policy_Claim,8 to 15,21,3,14.285714285714286,original categories or values
+Days_Policy_Claim,none,1,0,0.0,original categories or values

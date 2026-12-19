@@ -1,0 +1,40 @@
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 15420 entries, 0 to 15419
+Data columns (total 33 columns):
+ #   Column                Non-Null Count  Dtype 
+---  ------                --------------  ----- 
+ 0   Month                 15420 non-null  object
+ 1   WeekOfMonth           15420 non-null  int64 
+ 2   DayOfWeek             15420 non-null  object
+ 3   Make                  15420 non-null  object
+ 4   AccidentArea          15420 non-null  object
+ 5   DayOfWeekClaimed      15420 non-null  object
+ 6   MonthClaimed          15420 non-null  object
+ 7   WeekOfMonthClaimed    15420 non-null  int64 
+ 8   Sex                   15420 non-null  object
+ 9   MaritalStatus         15420 non-null  object
+ 10  Age                   15420 non-null  int64 
+ 11  Fault                 15420 non-null  object
+ 12  PolicyType            15420 non-null  object
+ 13  VehicleCategory       15420 non-null  object
+ 14  VehiclePrice          15420 non-null  object
+ 15  FraudFound_P          15420 non-null  int8  
+ 16  PolicyNumber          15420 non-null  int64 
+ 17  RepNumber             15420 non-null  int64 
+ 18  Deductible            15420 non-null  int64 
+ 19  DriverRating          15420 non-null  int64 
+ 20  Days_Policy_Accident  15420 non-null  object
+ 21  Days_Policy_Claim     15420 non-null  object
+ 22  PastNumberOfClaims    15420 non-null  object
+ 23  AgeOfVehicle          15420 non-null  object
+ 24  AgeOfPolicyHolder     15420 non-null  object
+ 25  PoliceReportFiled     15420 non-null  object
+ 26  WitnessPresent        15420 non-null  object
+ 27  AgentType             15420 non-null  object
+ 28  NumberOfSuppliments   15420 non-null  object
+ 29  AddressChange_Claim   15420 non-null  object
+ 30  NumberOfCars          15420 non-null  object
+ 31  Year                  15420 non-null  int64 
+ 32  BasePolicy            15420 non-null  object
+dtypes: int64(8), int8(1), object(24)
+memory usage: 20.9 MB

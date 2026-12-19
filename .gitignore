@@ -1,22 +1,30 @@
-# Python virtual environment
-venv/
-.venv/
-
-# Python cache
-__pycache__/
-*.pyc
-
-# Environment variables and secrets
+node_modules/
+.next/
 .env
 .env.*
-
-# IDE files
-.idea/
-.vscode/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Jupyter checkpoints
-.ipynb_checkpoints/
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.tsbuildinfo
+test-results/
+playwright-report/
+*.log
+*.sql
+*.dump
+*.pem
+*.key
+private/
+local-data/
+checkpoints/
+release-build/
+fraud_oracle*.csv
+*_raw_split.csv
+*_predictions_anonymous.csv
+*_errors_anonymous.csv
+all_test_probabilities.csv
+*.npz
+USER_PREVIEW_ACCESS.md
+review-account.json
+AGENTS.md

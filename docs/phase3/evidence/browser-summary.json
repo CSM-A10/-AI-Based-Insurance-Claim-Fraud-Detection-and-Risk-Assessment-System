@@ -1,0 +1,192 @@
+{
+  "stats": {
+    "startTime": "2026-12-19T08:00:07.667Z",
+    "duration": 77308.751,
+    "expected": 17,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "tests": [
+    {
+      "name": "authentication validation, cookie security and responsive login",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 3085
+        }
+      ]
+    },
+    {
+      "name": "all ten screens render against the real backend",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 5089
+        }
+      ]
+    },
+    {
+      "name": "guided claim form creates a real assessment",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 6973
+        }
+      ]
+    },
+    {
+      "name": "real SHAP values, ANN unsupported state and model comparison",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 5743
+        }
+      ]
+    },
+    {
+      "name": "mobile navigation, fallback and actual screenshots",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 3508
+        }
+      ]
+    },
+    {
+      "name": "network error is explicit",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 568
+        }
+      ]
+    },
+    {
+      "name": "interactive 3D scene and desktop evidence",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 10632
+        }
+      ]
+    },
+    {
+      "name": "investigator queue and review dialog use documented contracts",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 1097
+        }
+      ]
+    },
+    {
+      "name": "responsive authenticated screens at mobile and tablet widths",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 7858
+        }
+      ]
+    },
+    {
+      "name": "history filters and all risk labels preserve response values",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 953
+        }
+      ]
+    },
+    {
+      "name": "proxy rejects cross-origin mutation and refreshes expired access privately",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 53
+        }
+      ]
+    },
+    {
+      "name": "loading, empty records, and unavailable model states are explicit",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 3269
+        }
+      ]
+    },
+    {
+      "name": "actual model workflow preserves identities, calibration, risk and SHAP",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 337
+        }
+      ]
+    },
+    {
+      "name": "real investigator creates and updates a review with persisted history",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 6259
+        }
+      ]
+    },
+    {
+      "name": "live role restrictions, analytics, invalid login and metadata",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 293
+        }
+      ]
+    },
+    {
+      "name": "parallel expired sessions refresh once and logout revokes access",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 204
+        }
+      ]
+    },
+    {
+      "name": "six widths, reduced motion, keyboard navigation and scene fallback",
+      "status": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "duration_ms": 18687
+        }
+      ]
+    }
+  ],
+  "performance_observations": [
+    {
+      "navigation": [
+        {
+          "duration": 28.699999999254942
+        }
+      ],
+      "memory": 52864911
+    }
+  ]
+}

@@ -1,0 +1,612 @@
+{
+  "generated_utc": "2026-12-17T12:17:30.339163+00:00",
+  "project_root": "/content/drive/MyDrive/Insurance_Fraud_Detection",
+  "overall_status": "NOT READY FOR CODEX CLOUD",
+  "status_counts": {
+    "PASS": 48,
+    "WARNING": 3,
+    "FAIL": 1
+  },
+  "checks": [
+    {
+      "section": "Project directory readiness",
+      "status": "PASS",
+      "check": "Expected folder",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/01_Dataset",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": false,
+      "evidence": null
+    },
+    {
+      "section": "Project directory readiness",
+      "status": "PASS",
+      "check": "Expected folder",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/02_Notebooks",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": false,
+      "evidence": null
+    },
+    {
+      "section": "Project directory readiness",
+      "status": "PASS",
+      "check": "Expected folder",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/03_Preprocessing",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": false,
+      "evidence": null
+    },
+    {
+      "section": "Project directory readiness",
+      "status": "PASS",
+      "check": "Expected folder",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/04_Models",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": false,
+      "evidence": null
+    },
+    {
+      "section": "Project directory readiness",
+      "status": "PASS",
+      "check": "Expected folder",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/05_Calibration_Risk",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": false,
+      "evidence": null
+    },
+    {
+      "section": "Project directory readiness",
+      "status": "PASS",
+      "check": "Expected folder",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/06_SHAP_Explainability",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": false,
+      "evidence": null
+    },
+    {
+      "section": "Project directory readiness",
+      "status": "PASS",
+      "check": "Expected folder",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/07_Results_Reports",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": false,
+      "evidence": null
+    },
+    {
+      "section": "Project directory readiness",
+      "status": "PASS",
+      "check": "Expected folder",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": false,
+      "evidence": null
+    },
+    {
+      "section": "Project directory readiness",
+      "status": "PASS",
+      "check": "Expected folder",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/09_Research_Documentation",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": false,
+      "evidence": null
+    },
+    {
+      "section": "Project directory readiness",
+      "status": "PASS",
+      "check": "Expected folder",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/10_Final_Packaging_Scripts",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": false,
+      "evidence": null
+    },
+    {
+      "section": "Project directory readiness",
+      "status": "PASS",
+      "check": "Recursive inventory",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": true,
+      "evidence": {
+        "files_found": 330
+      }
+    },
+    {
+      "section": "Project directory readiness",
+      "status": "PASS",
+      "check": "Canonical dataset",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/01_Dataset/fraud_oracle.csv",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": false,
+      "evidence": {
+        "column_count": 33,
+        "sha256": "8b6aa59764ef4f8b058598d3e8f325ef3623f52f4b1cd4ef946baebb5ccfa9a6"
+      }
+    },
+    {
+      "section": "Final model package readiness",
+      "status": "PASS",
+      "check": "Package file integrity",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/file_hashes.json",
+      "problem": "",
+      "why_it_matters": "A mismatch can indicate a stale, corrupted or changed artifact.",
+      "recommended_correction": "Rebuild the package from verified project artifacts.",
+      "can_be_automated": true,
+      "evidence": {
+        "hashed_files": 7
+      }
+    },
+    {
+      "section": "Final model package readiness",
+      "status": "PASS",
+      "check": "Conflicting serialized artifacts",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package",
+      "problem": "",
+      "why_it_matters": "Multiple candidates can cause accidental loading of the wrong model.",
+      "recommended_correction": "Keep one clearly declared selected model and document any auxiliary artifacts.",
+      "can_be_automated": false,
+      "evidence": null
+    },
+    {
+      "section": "Project directory readiness",
+      "status": "PASS",
+      "check": "Temporary Colab artifacts",
+      "path": "/content",
+      "problem": "",
+      "why_it_matters": "Files in temporary runtime storage disappear when the runtime resets.",
+      "recommended_correction": "Save required outputs to the existing Drive project folders.",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Final model package readiness",
+      "status": "PASS",
+      "check": "Package metadata fields",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/package_metadata.json",
+      "problem": "",
+      "why_it_matters": "Inference needs an exact model, threshold and feature schema.",
+      "recommended_correction": "Rebuild package metadata from the selected experiment.",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Final model package readiness",
+      "status": "PASS",
+      "check": "Selected model",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/xgboost_standard.joblib",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Final model package readiness",
+      "status": "PASS",
+      "check": "Preprocessing pipeline",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/preprocessor.joblib",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Final model package readiness",
+      "status": "PASS",
+      "check": "Inference pipeline",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/inference_pipeline.py",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Final model package readiness",
+      "status": "PASS",
+      "check": "Dependency information",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/dependencies.txt",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Final model package readiness",
+      "status": "PASS",
+      "check": "Package instructions",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/INFERENCE_INSTRUCTIONS.txt",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Final model package readiness",
+      "status": "PASS",
+      "check": "Feature names",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/model_feature_names.json",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Final model package readiness",
+      "status": "PASS",
+      "check": "Feature groups",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/feature_groups.json",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Final model package readiness",
+      "status": "PASS",
+      "check": "Selected threshold",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/package_metadata.json",
+      "problem": "",
+      "why_it_matters": "Decision output would be invalid.",
+      "recommended_correction": "Restore the validation-selected threshold.",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Model and preprocessing compatibility",
+      "status": "PASS",
+      "check": "Target and identifier exclusion",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/package_metadata.json",
+      "problem": "",
+      "why_it_matters": "Target or identifier leakage invalidates inference.",
+      "recommended_correction": "Rebuild package schema from Notebook 02's validated feature list.",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Final model package readiness",
+      "status": "PASS",
+      "check": "Trusted artifact provenance",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package",
+      "problem": "",
+      "why_it_matters": "Serialized Python files must be verified before they are loaded.",
+      "recommended_correction": "Rebuild the package from the corresponding trusted project artifacts.",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Model and preprocessing compatibility",
+      "status": "PASS",
+      "check": "Transformed feature order",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/preprocessor.joblib",
+      "problem": "",
+      "why_it_matters": "A mismatched order changes the meaning of model inputs.",
+      "recommended_correction": "Rebuild the package from the exact training preprocessor.",
+      "can_be_automated": true,
+      "evidence": {
+        "feature_count": 157
+      }
+    },
+    {
+      "section": "Model and preprocessing compatibility",
+      "status": "PASS",
+      "check": "Raw-to-trained schema",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/package_metadata.json",
+      "problem": "",
+      "why_it_matters": "Inference cannot reproduce training preprocessing.",
+      "recommended_correction": "Correct the package metadata or inference feature engineering.",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Model and preprocessing compatibility",
+      "status": "PASS",
+      "check": "Model input dimension",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/xgboost_standard.joblib",
+      "problem": "",
+      "why_it_matters": "Prediction may fail or use the wrong feature schema.",
+      "recommended_correction": "Package the model with its original preprocessing object.",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Model and preprocessing compatibility",
+      "status": "WARNING",
+      "check": "Uncalibrated package",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/package_metadata.json",
+      "problem": "The selected method is original probabilities.",
+      "why_it_matters": "Risk score may be less reliable as an estimated probability.",
+      "recommended_correction": "Report this limitation and verify calibration before deployment.",
+      "can_be_automated": false,
+      "evidence": null
+    },
+    {
+      "section": "Inference pipeline readiness",
+      "status": "PASS",
+      "check": "Module and model loading",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/inference_pipeline.py",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": false,
+      "evidence": null
+    },
+    {
+      "section": "Inference pipeline readiness",
+      "status": "PASS",
+      "check": "required_output_columns",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/inference_pipeline.py",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Inference pipeline readiness",
+      "status": "PASS",
+      "check": "probability_range",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/inference_pipeline.py",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Inference pipeline readiness",
+      "status": "PASS",
+      "check": "calibration_output",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/inference_pipeline.py",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Inference pipeline readiness",
+      "status": "PASS",
+      "check": "risk_score_range",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/inference_pipeline.py",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Inference pipeline readiness",
+      "status": "PASS",
+      "check": "risk_category",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/inference_pipeline.py",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Inference pipeline readiness",
+      "status": "PASS",
+      "check": "investigation_priority",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/inference_pipeline.py",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Inference pipeline readiness",
+      "status": "PASS",
+      "check": "Missing feature rejection",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/inference_pipeline.py",
+      "problem": "",
+      "why_it_matters": "Malformed records may reach the model.",
+      "recommended_correction": "Require all trained raw input fields.",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Inference pipeline readiness",
+      "status": "PASS",
+      "check": "Extra field isolation",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/inference_pipeline.py",
+      "problem": "",
+      "why_it_matters": "Target or identifiers might enter inference.",
+      "recommended_correction": "Restrict inference to the declared raw schema.",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Documentation readiness",
+      "status": "PASS",
+      "check": "Research report",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/09_Research_Documentation/academic_research_report.md",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": true,
+      "evidence": {
+        "size_bytes": 13954,
+        "scientific_claims_independently_verified": false
+      }
+    },
+    {
+      "section": "Documentation readiness",
+      "status": "PASS",
+      "check": "Model card",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/09_Research_Documentation/model_card.json",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": true,
+      "evidence": {
+        "size_bytes": 725,
+        "scientific_claims_independently_verified": false
+      }
+    },
+    {
+      "section": "Documentation readiness",
+      "status": "PASS",
+      "check": "Dataset card",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/09_Research_Documentation/dataset_card.json",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": true,
+      "evidence": {
+        "size_bytes": 639,
+        "scientific_claims_independently_verified": false
+      }
+    },
+    {
+      "section": "Documentation readiness",
+      "status": "PASS",
+      "check": "Reproducibility manifest",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/09_Research_Documentation/reproducibility_manifest.json",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": true,
+      "evidence": {
+        "size_bytes": 2273,
+        "scientific_claims_independently_verified": false
+      }
+    },
+    {
+      "section": "Documentation readiness",
+      "status": "PASS",
+      "check": "Final project summary",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/09_Research_Documentation/final_project_summary.json",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": true,
+      "evidence": {
+        "size_bytes": 2014,
+        "scientific_claims_independently_verified": false
+      }
+    },
+    {
+      "section": "Codex Cloud handover readiness",
+      "status": "PASS",
+      "check": "Inference module",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/inference_pipeline.py",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Codex Cloud handover readiness",
+      "status": "PASS",
+      "check": "Dependencies",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/dependencies.txt",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Codex Cloud handover readiness",
+      "status": "PASS",
+      "check": "Model metadata",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/package_metadata.json",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Codex Cloud handover readiness",
+      "status": "PASS",
+      "check": "Model loading instructions",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/INFERENCE_INSTRUCTIONS.txt",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Codex Cloud handover readiness",
+      "status": "FAIL",
+      "check": "Synthetic example",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/07_Results_Reports/final_package_validation_report.json",
+      "problem": "Handover artifact is missing.",
+      "why_it_matters": "Codex Cloud lacks a required integration reference.",
+      "recommended_correction": "Generate it from the validated package.",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Codex Cloud handover readiness",
+      "status": "WARNING",
+      "check": "API integration guidance",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/API_INTEGRATION_GUIDANCE.md",
+      "problem": "Dedicated API integration guidance is unavailable.",
+      "why_it_matters": "Application development needs a clear request/response contract.",
+      "recommended_correction": "Generate API guidance from the inference module and package metadata.",
+      "can_be_automated": true,
+      "evidence": null
+    },
+    {
+      "section": "Security readiness",
+      "status": "PASS",
+      "check": "Suspicious filenames",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection",
+      "problem": "",
+      "why_it_matters": "",
+      "recommended_correction": "",
+      "can_be_automated": false,
+      "evidence": {
+        "filenames_and_safe_metadata_only": []
+      }
+    },
+    {
+      "section": "Security readiness",
+      "status": "WARNING",
+      "check": "Dataset handover boundary",
+      "path": "/content/drive/MyDrive/Insurance_Fraud_Detection/01_Dataset/fraud_oracle.csv",
+      "problem": "The project includes the source claims dataset.",
+      "why_it_matters": "A repository or Cloud handover could expose data unnecessarily.",
+      "recommended_correction": "Keep the dataset out of application source control unless sharing is authorized.",
+      "can_be_automated": false,
+      "evidence": null
+    }
+  ],
+  "verified_scope": "PASS means this audit executed the stated check successfully. WARNING and FAIL include exact unresolved issues. Document text presence does not independently verify scientific claims.",
+  "serialized_artifact_policy": "Model and preprocessing files were loaded only when package hashes and trusted project-source provenance matched."
+}

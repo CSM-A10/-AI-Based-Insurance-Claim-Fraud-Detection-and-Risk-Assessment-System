@@ -1,0 +1,22 @@
+{
+  "project_title": "AI-Based Insurance Claim Fraud Detection and Risk Assessment System",
+  "research_question": "How do synthetic oversampling and cost-sensitive learning affect the performance, calibration and explainability of ANN-based automobile insurance fraud detection, compared with conventional machine-learning models?",
+  "dataset_rows": 15420,
+  "dataset_columns": 33,
+  "target_counts": {
+    "0": 14497,
+    "1": 923
+  },
+  "experiments_registered": 7,
+  "selected_model": "xgboost_standard",
+  "selection_reason": "Highest validation average precision; lower validation Brier score breaks a tie.",
+  "calibration_method": "original",
+  "threshold": 0.11645477,
+  "package_validation": "PASSED",
+  "package_location": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package",
+  "limitations": [
+    "The historical dataset may not represent modern claims.",
+    "A risk score supports human investigation, not automatic denial.",
+    "Earlier notebook runs have already exposed test results."
+  ]
+}

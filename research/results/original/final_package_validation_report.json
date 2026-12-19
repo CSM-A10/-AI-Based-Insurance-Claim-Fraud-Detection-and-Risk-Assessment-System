@@ -1,0 +1,19 @@
+{
+  "executed_utc": "2026-12-17T14:17:09.296777+00:00",
+  "model_id": "xgboost_standard",
+  "checks": {
+    "model_loaded": true,
+    "preprocessor_loaded": true,
+    "feature_order_matches": true,
+    "prediction_has_one_row": true,
+    "fraud_probability_valid": true,
+    "decision_probability_valid": true,
+    "risk_score_valid": true,
+    "risk_category_valid": true,
+    "target_excluded": true,
+    "identifier_excluded": true,
+    "missing_input_rejected": true
+  },
+  "status": "PASSED",
+  "synthetic_test_only": true
+}

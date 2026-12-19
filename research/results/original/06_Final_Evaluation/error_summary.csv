@@ -1,0 +1,15 @@
+model,error_type,count
+logistic_regression,false_positive,367
+logistic_regression,false_negative,81
+random_forest,false_positive,309
+random_forest,false_negative,71
+xgboost_standard,false_positive,324
+xgboost_standard,false_negative,55
+xgboost_class_weighted,false_positive,323
+xgboost_class_weighted,false_negative,58
+ann_baseline,false_positive,313
+ann_baseline,false_negative,64
+ann_smotenc,false_positive,337
+ann_smotenc,false_negative,65
+ann_cost_sensitive,false_positive,342
+ann_cost_sensitive,false_negative,69

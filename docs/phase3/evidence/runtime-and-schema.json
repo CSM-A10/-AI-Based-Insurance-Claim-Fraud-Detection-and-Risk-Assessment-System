@@ -1,0 +1,62 @@
+{
+  "postgresql": "17.12 (Debian 17.12-1.pgdg13+1)",
+  "migration": "002",
+  "tables": [
+    "alembic_version",
+    "roles",
+    "users",
+    "audit_logs",
+    "claims",
+    "sessions",
+    "investigations",
+    "predictions",
+    "model_metadata",
+    "explanations",
+    "investigation_history",
+    "risk_assessments",
+    "idempotency_keys"
+  ],
+  "indexes": {
+    "alembic_version": 0,
+    "roles": 0,
+    "users": 2,
+    "audit_logs": 3,
+    "claims": 2,
+    "sessions": 2,
+    "investigations": 2,
+    "predictions": 2,
+    "model_metadata": 2,
+    "explanations": 2,
+    "investigation_history": 2,
+    "risk_assessments": 2,
+    "idempotency_keys": 0
+  },
+  "foreign_keys": {
+    "alembic_version": 0,
+    "roles": 0,
+    "users": 1,
+    "audit_logs": 1,
+    "claims": 1,
+    "sessions": 1,
+    "investigations": 2,
+    "predictions": 2,
+    "model_metadata": 0,
+    "explanations": 1,
+    "investigation_history": 2,
+    "risk_assessments": 1,
+    "idempotency_keys": 1
+  },
+  "versions": {
+    "fastapi": "0.168.3",
+    "uvicorn": "0.58.0",
+    "psycopg": "3.3.10",
+    "sqlalchemy": "2.1.10",
+    "alembic": "1.20.1",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.4.1",
+    "tensorflow": "2.22.0",
+    "keras": "3.16.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2"
+  }
+}

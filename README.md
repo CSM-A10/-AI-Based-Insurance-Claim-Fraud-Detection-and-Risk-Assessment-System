@@ -1,320 +1,119 @@
 # AI-Based Insurance Claim Fraud Detection and Risk Assessment System
 
-##  Project Overview
+A research-oriented automobile-insurance decision-support project with **two complete components**: seven-model machine-learning research, and an integrated FastAPI/PostgreSQL + Next.js application. Predictions prioritize human investigation; they do not establish fraud or automatically reject claims.
 
-The **AI-Based Insurance Claim Fraud Detection and Risk Assessment System** is a web-based platform designed to support insurance companies in identifying potentially fraudulent insurance claims and prioritizing them for further investigation.
+## Contents
 
-The system uses **Machine Learning and Deep Learning** techniques to analyze insurance claim and policy-related information. Multiple models, including **Logistic Regression, Random Forest, XGBoost, and Artificial Neural Network (ANN)**, are trained and evaluated to identify an effective approach for fraud detection.
+- [Research](#research)
+- [Results](#results)
+- [Calibration and deployment models](#calibration-and-deployment-models)
+- [Application](#application)
+- [Architecture](#architecture)
+- [Repository layout](#repository-layout)
+- [Run locally](#run-locally)
+- [Training and testing](#training-and-testing)
+- [Limitations and deployment](#limitations-and-deployment)
+- [Citation and licence](#citation-and-licence)
 
-For each submitted claim, the system generates a **fraud probability**, converts it into a **risk score**, and classifies the claim into **Low, Medium, High, or Critical** risk levels.
+## Research
 
-The system also integrates **Explainable Artificial Intelligence (XAI)** using **SHAP** to identify the important features contributing to an individual prediction. High-risk claims are prioritized for investigation, where authorized investigators can review claim details, examine AI predictions and explanations, add investigation notes, update investigation status, and record the final decision.
+The study compares Logistic Regression, Random Forest, Standard XGBoost, class-weighted XGBoost, baseline ANN, ANN + SMOTENC and cost-sensitive ANN. It examines minority-class capture, false-positive workload, probability quality and explanation. The contribution is comparative evaluation and a reproducible ML-to-application handover, not a newly invented learning algorithm.
 
-The platform combines **claim management, AI-based fraud detection, risk assessment, explainable AI, investigation management, dashboards, analytics, notifications, reporting, and audit logging** into a unified application.
+The privately audited historical dataset contains **15,420 rows, 33 columns, 14,497 genuine and 923 reported-fraud labels**, spanning **1994–1996**. Raw dataset redistribution rights are unverified, so raw records and row-level derivatives are excluded. [Dataset access policy](research/dataset/README.md).
 
----
+Read the [28-section research report](research/documentation/academic_research_report.md), [methodology](research/documentation/research_methodology.md), [metric reconciliation](research/documentation/METRIC_RECONCILIATION.md), [original notebooks](research/notebooks), and [verified references](research/documentation/references.md).
 
-##  Problem Statement
+## Results
 
-Insurance fraud is a major challenge for insurance companies because fraudulent claims can result in financial losses and increase the time and effort required for claim verification.
+**Held-out test set: 2,313 records (138 reported fraud), using each model's validation-selected probability method and operating threshold.** Values were independently reconciled against the original saved test probabilities, without retraining. AP means average precision, not trapezoidal PR-AUC.
 
-Manual claim verification can make it difficult to efficiently identify suspicious claims, particularly when a large number of claims need to be processed. There is a need for an intelligent system that can analyze claim information, identify potentially fraudulent claims, assess their risk level, and provide useful explanations to support investigation.
+| Model | Accuracy | Fraud precision | Fraud recall | F1 | ROC-AUC | AP | Threshold |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Logistic Regression | 80.63% | 13.44% | 41.30% | 20.28% | 0.7729 | 0.1289 | 0.111677800 |
+| Random Forest | 83.57% | 17.82% | 48.55% | 26.07% | 0.8079 | 0.2199 | 0.137715042 |
+| Standard XGBoost | 83.61% | 20.39% | 60.14% | 30.46% | 0.8491 | 0.2632 | 0.116454770 |
+| Class-weighted XGBoost | 83.53% | 19.85% | 57.97% | 29.57% | 0.8441 | 0.2623 | 0.133773681 |
+| ANN baseline | 83.70% | 19.12% | 53.62% | 28.19% | 0.8180 | 0.2123 | 0.111452043 |
+| ANN + SMOTENC | 82.62% | 17.80% | 52.90% | 26.64% | 0.7999 | 0.2042 | 0.106276417 |
+| Cost-Sensitive ANN | 82.23% | 16.79% | 50.00% | 25.14% | 0.8050 | 0.1729 | 0.123409492 |
 
-The proposed system addresses these requirements by combining **Machine Learning, Deep Learning, Risk Assessment, Explainable AI, and Investigation Management** into a single web-based platform.
+![Held-out fraud recall](research/results/verified/comparison_recall.png)
 
----
+Different operating thresholds make these decision-system comparisons, not identical-threshold comparisons. High accuracy alone can conceal near-zero fraud recall. The cost-sensitive ANN is the central research comparator; Standard XGBoost is the validation-selected overall model. Older ANN reports contain other run results and are explicitly separated in the reconciliation document.
 
-##  Proposed Solution
+[19 figures with source captions and interpretations](research/results/verified/README.md) cover class balance, missingness, Age distribution, model comparisons, confusion matrices, PR/ROC curves, ANN histories, calibration, SHAP importance and risk distribution. [Exact metrics and error counts](research/results/verified/final_test_metrics.csv).
 
-The proposed system provides a centralized platform for managing insurance claims and supporting fraud investigation.
+## Calibration and deployment models
 
-The system processes claim and policy-related information through data preprocessing, missing-value handling, feature engineering, categorical encoding, feature scaling, and class-imbalance handling.
+XGBoost validation-selection results: original **Brier .047080 / log loss .166004 / ECE .020070**; Platt **.047200 / .165616 / .016925**; isotonic **.047380 / .174688 / .014338**. Each method wins a different metric; none is universally best.
 
-Multiple Machine Learning and Deep Learning models are trained and evaluated. The selected model generates a fraud probability for a new claim. The probability is then converted into a risk score and risk level.
+| Role | Package | Probability | Exact threshold |
+|---|---|---|---:|
+| Overall selected | Standard XGBoost 2.0.0 | Original, uncalibrated | 0.11645477 |
+| Research comparator | Cost-Sensitive ANN 2.0.0 | Platt scaling | 0.12340949170261721 |
 
-SHAP-based Explainable AI provides information about the important features contributing to the prediction. Claims with higher risk levels can be prioritized for investigation.
+Both self-contained [packages](research/model_packages/README.md) use 29 ordered raw fields and 157 transformed columns. The API's validated wrapper rejects extra/missing fields and unseen categories; fitted imputers handle explicit nulls. ClaimReportedSameNamedMonth is derived internally. Risk score = 100 × decision probability. Low/Medium/High/Critical bands use 30/60/80 boundaries; Review/Routine uses the separate saved model threshold.
 
-Authorized investigators can review the claim, examine the AI prediction and explanation, add investigation notes, update the investigation status, and record the final decision.
+The application provides real XGBoost TreeSHAP in raw-margin log-odds space. Online ANN SHAP remains explicitly unsupported. Historical offline ANN SHAP plots do not imply equivalent application support. Explanations show model associations, not causation.
 
----
+## Application
 
-## Objectives
+Ten screen families: authentication, dashboard, guided claim submission, assessment, investigations, claim details/SHAP, prediction history, model comparison, model information and profile. The gold/white/ivory interface includes an original simplified procedural 3D automobile, shield, scanning, motion, responsive charts and WebGL fallback. It is not a photorealistic licensed vehicle asset.
 
-The main objectives of the project are:
+![Actual application dashboard](docs/screenshots/desktop.png)
 
-- To develop an AI-based insurance claim fraud detection platform.
-- To analyze insurance claim and policy-related information.
-- To detect potentially fraudulent insurance claims.
-- To generate fraud probability for submitted claims.
-- To calculate a risk score for each claim.
-- To classify claims into Low, Medium, High, and Critical risk levels.
-- To compare Machine Learning and Deep Learning models.
-- To provide prediction explanations using SHAP.
-- To prioritize high-risk claims for further investigation.
-- To provide investigators with claim review and investigation management functionality.
-- To provide dashboards and analytics for monitoring claims.
-- To implement secure authentication and role-based access control.
-- To maintain audit records of important system activities.
+The backend supplies authenticated role-aware claims, persistent predictions, risk records, investigations/history, analytics and audit logs. Phase 3's commit-before-response fix and optional PostgreSQL-backed idempotency keys are preserved. The Next.js BFF keeps tokens in HttpOnly cookies and enforces exact Origin validation. Runtime data comes from the API, not fixtures.
 
----
+**Stack:** Python 3.12, FastAPI, SQLAlchemy, Alembic, PostgreSQL, XGBoost, TensorFlow/Keras, scikit-learn **1.6.1**; Next.js, strict TypeScript, React, Tailwind, React Three Fiber/Three.js, Framer Motion, Recharts, React Hook Form and Zod. Exact application versions remain pinned in the existing manifests.
 
-#  Key Features
+## Architecture
 
-## User Authentication and Authorization
+```mermaid
+flowchart LR
+  Browser[Next.js UI and 3D] --> BFF[Same-origin BFF / HttpOnly cookies]
+  BFF --> API[FastAPI / authorization / validation]
+  API --> DB[(PostgreSQL)]
+  API --> Wrapper[ValidatedFraudInference]
+  Wrapper --> XGB[Standard XGBoost]
+  Wrapper --> ANN[Cost-Sensitive ANN / Platt]
+  API --> SHAP[XGBoost TreeSHAP]
+  API --> Human[Risk signals for human investigation]
+```
 
-The platform provides secure user authentication and authorization. Different users can access different system functions based on their assigned roles.
+[Detailed diagrams](docs/architecture/README.md), [API contracts](docs/api/README.md), [database](database/README.md), [security](SECURITY.md).
 
-The system can support roles such as:
-
-- Admin
-- Investigator
-- Analyst
-- Other authorized users
-
-Role-based access control ensures that users can access only the functions permitted to their roles.
-
----
-
-## Customer Management
-
-The customer management module maintains information related to insurance customers.
-
-Users can:
-
-- Add customer information
-- View customer details
-- Update customer information
-- Search customers
-- View associated policies and claims
-
----
-
-##  Policy Management
-
-The policy management module stores and manages insurance policy information.
-
-The system maintains relevant information such as:
-
-- Policy details
-- Policy type
-- Policy dates
-- Policy status
-- Customer information
-- Claim association
-
----
-
-##  Insurance Claim Management
-
-The claim management module allows authorized users to manage insurance claims.
-
-Users can:
-
-- Submit claims
-- View claims
-- Update claim information
-- Search claims
-- View claim status
-- View fraud prediction results
-- View risk information
-
----
-
-##  AI-Based Fraud Detection
-
-The system uses Machine Learning and Deep Learning models to analyze insurance claim information and identify potentially fraudulent claims.
-
-The implemented models include:
-
-- Logistic Regression
-- Random Forest
-- XGBoost
-- Artificial Neural Network (ANN)
-
-The models are evaluated using suitable performance metrics before selecting the model for the final prediction workflow.
-
----
-
-## Fraud Probability Prediction
-
-For every submitted claim, the selected AI model generates a fraud probability.
-
-The probability represents the model's estimated likelihood that the claim belongs to the fraudulent class.
-
-The probability is then used as an input for the risk assessment process.
-
----
-
-##  Risk Assessment
-
-The system converts the predicted fraud probability into a risk score.
-
-The claim is then classified into:
-
-- Low
-- Medium
-- High
-- Critical
-
-This allows claims to be prioritized according to their predicted risk.
-
----
-
-##  Explainable AI using SHAP
-
-The system uses **SHAP (SHapley Additive exPlanations)** to explain individual predictions.
-
-SHAP identifies the important features that contributed to the prediction and helps authorized users understand the factors associated with a particular fraud prediction.
-
-The explanation can show:
-
-- Important contributing features
-- Features increasing fraud probability
-- Features decreasing fraud probability
-- Contribution of individual features
-
----
-
-##  High-Risk Claim Prioritization
-
-Claims classified as High or Critical risk can be prioritized for further investigation.
-
-This allows investigators to focus their attention on claims that require additional review.
-
----
-
-##  Investigation Management
-
-The investigation module provides a structured process for reviewing suspicious claims.
-
-Authorized investigators can:
-
-- View high-risk claims
-- Review claim details
-- View fraud probability
-- View risk score
-- View risk level
-- View SHAP explanations
-- Add investigation notes
-- Update investigation status
-- Record investigation decisions
-
----
-
-##  Dashboard and Analytics
-
-The dashboard provides a centralized view of important system information.
-
-It can display:
-
-- Total customers
-- Total policies
-- Total claims
-- Fraud-related statistics
-- Risk-level distribution
-- Investigation statistics
-- Recent activities
-- Model performance information
-- Analytics charts
-
----
-
-##  Notifications
-
-The notification module provides updates about important system activities.
-
-Notifications can include:
-
-- New claim submission
-- High-risk claim identification
-- Investigation assignment
-- Investigation status changes
-- Comments or updates
-- Important system activities
-
----
-
-##  Report Generation
-
-The system provides report-generation functionality for relevant information such as:
-
-- Claim reports
-- Fraud detection reports
-- Risk assessment reports
-- Investigation reports
-- Model evaluation reports
-- Analytics reports
-
----
-
-##  Audit Logging
-
-The audit logging module records important activities performed within the system.
-
-Audit information can include:
-
-- User activity
-- Login activity
-- Claim updates
-- Policy updates
-- Investigation updates
-- Administrative actions
-
----
-
-# System Architecture
-
-The overall system architecture is represented below:
+## Repository layout
 
 ```text
-                         ┌─────────────────────┐
-                         │        Users        │
-                         │ Admin / Investigator│
-                         │ Analyst / Others    │
-                         └──────────┬──────────┘
-                                    │
-                                    ▼
-                         ┌─────────────────────┐
-                         │     Frontend        │
-                         │      React.js       │
-                         └──────────┬──────────┘
-                                    │
-                              REST API
-                                    │
-                                    ▼
-                         ┌─────────────────────┐
-                         │      Backend        │
-                         │       FastAPI       │
-                         │ Authentication      │
-                         │ Claim Management    │
-                         │ Investigation       │
-                         │ AI/ML Services      │
-                         └──────────┬──────────┘
-                                    │
-                  ┌─────────────────┼─────────────────┐
-                  │                 │                 │
-                  ▼                 ▼                 ▼
-          ┌──────────────┐  ┌──────────────┐  ┌───────────────┐
-          │   Database   │  │ AI/ML Engine │  │  SHAP Engine  │
-          │              │  │              │  │               │
-          │ Users        │  │ Preprocessing│  │ Explanations  │
-          │ Customers    │  │ ML Models    │  │ Feature       │
-          │ Policies     │  │ DL Model     │  │ Contributions │
-          │ Claims       │  │ Evaluation   │  │               │
-          │ Investigation│  │ Prediction   │  │               │
-          └──────────────┘  └──────┬───────┘  └───────────────┘
-                                   │
-                                   ▼
-                         ┌─────────────────────┐
-                         │ Fraud Probability   │
-                         │ Risk Score           │
-                         │ Risk Level           │
-                         │ SHAP Explanation     │
-                         └──────────┬──────────┘
-                                    │
-                                    ▼
-                         ┌─────────────────────┐
-                         │ Investigation Module│
-                         │ Review / Notes      │
-                         │ Status / Decision   │
-                         └─────────────────────┘
+research/       notebooks, original evidence, verified figures, model packages, report
+training/       historical environment and reproducibility/packaging scripts
+backend/        FastAPI services, PostgreSQL migrations, tests
+frontend/       complete Next.js application and tests
+src/            verified shared inference-validation wrapper
+tests/          original model validation tests
+database/      database setup and schema documentation
+deployment/    production options and local Docker configuration
+docs/          architecture, API, installation, evidence and handover
+scripts/       validation, packaging and temporary preview utilities
+.github/       CI and contribution templates
+```
+
+## Run locally
+
+Follow [installation](docs/installation/README.md) for PostgreSQL, private environment values and migrations. No production credentials are shipped. From backend/, install `requirements.txt`, set MODEL_ROOT to the repository's research/model_packages directory and run `alembic upgrade head`, then `uvicorn app.main:create_app --factory --host 127.0.0.1 --port 3000`. From frontend/, run `npm ci`, configure BACKEND_API_URL and APP_ORIGIN, then `npm run dev` (port 3100). Never use real customer records for development.
+
+## Training and testing
+
+[Training instructions](training/README.md) preserve the eight original notebook names and Colab execution order. The public workspace reconstruction script restores expected paths; lawful dataset acquisition remains required. The original training ZIP is preserved privately and not republished with restricted rows. A sanitized training-source archive can be generated from this repository.
+
+[Current testing guide and Phase 4 results](docs/testing/README.md) distinguish rerun verification from historical Phase 1–3 counts. CI checks repository quality, frontend lint/types/unit/build and PostgreSQL-backed backend/model tests. Browser tests require a disposable running full stack and a synthetic investigator account. No coverage/deployment badges or unexecuted CI success claims are made.
+
+## Limitations and deployment
+
+Historical data, repeated experimental exposure, selection uncertainty, incomplete dataset provenance, potential group disparities and prevalence drift limit real-world generalization. There is no live accuracy measurement without adjudicated labels. General history/queue filters are page-scoped. ANN online SHAP is unavailable. Multi-instance production requires shared refresh/rate-limit coordination. Local functional 3D checks are not a physical-device performance certification.
+
+[Deployment documentation](deployment/README.md) covers Vercel, Render and Supabase as **future options**. Production deployment has not been executed. Temporary owner-only Cloud previews are not advertised as permanent public websites. User approval of a prior preview is separate from externally verified production acceptance.
+
+## Citation and licence
+
+Use [CITATION.cff](CITATION.cff) for software citation and cite the [original methods](research/documentation/references.md). There is no claimed published research paper. The existing [MIT licence](LICENSE) and original attribution are preserved for project software. Dataset rights are separate and remain unverified; project-generated model artifacts are provided for research with provenance/limitations documented in their cards. [Contributing](CONTRIBUTING.md), [conduct](CODE_OF_CONDUCT.md), [security reporting](SECURITY.md).

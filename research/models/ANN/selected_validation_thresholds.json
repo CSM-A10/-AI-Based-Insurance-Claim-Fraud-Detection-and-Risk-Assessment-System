@@ -1,0 +1,26 @@
+{
+  "ann_baseline": {
+    "threshold": 0.10666708648204803,
+    "validation_f2": 0.47877591312931883,
+    "validation_true_positive": 97,
+    "validation_false_positive": 360,
+    "validation_claims_flagged": 457,
+    "rule": "Maximum validation F2 with <=20% claims flagged; ties favour more true positives, fewer false positives, then a higher threshold."
+  },
+  "ann_smotenc": {
+    "threshold": 0.1709420382976532,
+    "validation_f2": 0.4261645193260654,
+    "validation_true_positive": 86,
+    "validation_false_positive": 367,
+    "validation_claims_flagged": 453,
+    "rule": "Maximum validation F2 with <=20% claims flagged; ties favour more true positives, fewer false positives, then a higher threshold."
+  },
+  "ann_cost_sensitive": {
+    "threshold": 0.1600496619939804,
+    "validation_f2": 0.45767716535433073,
+    "validation_true_positive": 93,
+    "validation_false_positive": 367,
+    "validation_claims_flagged": 460,
+    "rule": "Maximum validation F2 with <=20% claims flagged; ties favour more true positives, fewer false positives, then a higher threshold."
+  }
+}

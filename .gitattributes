@@ -1,0 +1,11 @@
+* text=auto
+*.png binary
+*.pdf binary
+*.joblib binary
+*.keras binary
+*.zip binary
+
+# Preserve original research bytes and manifest hashes across platforms.
+research/** -text
+# Original pandas text export intentionally retains aligned trailing spaces.
+research/results/original/01_Dataset_Audit_EDA/dataset_info.txt -whitespace

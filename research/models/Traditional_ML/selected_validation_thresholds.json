@@ -1,0 +1,34 @@
+{
+  "logistic_regression": {
+    "threshold": 0.6894700375753449,
+    "validation_f2": 0.39643211100099107,
+    "validation_true_positive": 80,
+    "validation_false_positive": 373,
+    "validation_claims_flagged": 453,
+    "selection_rule": "Maximum validation F2 with <=20% claims flagged; ties favour more true positives, fewer false positives, then the higher threshold."
+  },
+  "random_forest": {
+    "threshold": 0.5506620635437356,
+    "validation_f2": 0.4492600422832981,
+    "validation_true_positive": 85,
+    "validation_false_positive": 305,
+    "validation_claims_flagged": 390,
+    "selection_rule": "Maximum validation F2 with <=20% claims flagged; ties favour more true positives, fewer false positives, then the higher threshold."
+  },
+  "xgboost_standard": {
+    "threshold": 0.1256677359342575,
+    "validation_f2": 0.4927385892116183,
+    "validation_true_positive": 95,
+    "validation_false_positive": 313,
+    "validation_claims_flagged": 408,
+    "selection_rule": "Maximum validation F2 with <=20% claims flagged; ties favour more true positives, fewer false positives, then the higher threshold."
+  },
+  "xgboost_class_weighted": {
+    "threshold": 0.5912781357765198,
+    "validation_f2": 0.4916420845624385,
+    "validation_true_positive": 100,
+    "validation_false_positive": 361,
+    "validation_claims_flagged": 461,
+    "selection_rule": "Maximum validation F2 with <=20% claims flagged; ties favour more true positives, fewer false positives, then the higher threshold."
+  }
+}

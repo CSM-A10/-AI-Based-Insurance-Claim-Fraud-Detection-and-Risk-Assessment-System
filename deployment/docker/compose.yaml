@@ -1,0 +1,18 @@
+services:
+  postgres:
+    image: postgres:17.12
+    environment:
+      POSTGRES_USER: claims
+      POSTGRES_DB: claims
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set a private local database password}
+    ports:
+      - "127.0.0.1:55432:5432"
+    volumes:
+      - claims_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U claims -d claims"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+volumes:
+  claims_data:

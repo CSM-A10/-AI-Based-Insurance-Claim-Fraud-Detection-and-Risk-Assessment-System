@@ -1,0 +1,158 @@
+model_feature_name,model_feature_position
+numeric__Age,0
+numeric__Deductible,1
+categorical__Month_Apr,2
+categorical__Month_Aug,3
+categorical__Month_Dec,4
+categorical__Month_Feb,5
+categorical__Month_Jan,6
+categorical__Month_Jul,7
+categorical__Month_Jun,8
+categorical__Month_Mar,9
+categorical__Month_May,10
+categorical__Month_Nov,11
+categorical__Month_Oct,12
+categorical__Month_Sep,13
+categorical__WeekOfMonth_1,14
+categorical__WeekOfMonth_2,15
+categorical__WeekOfMonth_3,16
+categorical__WeekOfMonth_4,17
+categorical__WeekOfMonth_5,18
+categorical__DayOfWeek_Friday,19
+categorical__DayOfWeek_Monday,20
+categorical__DayOfWeek_Saturday,21
+categorical__DayOfWeek_Sunday,22
+categorical__DayOfWeek_Thursday,23
+categorical__DayOfWeek_Tuesday,24
+categorical__DayOfWeek_Wednesday,25
+categorical__Make_Accura,26
+categorical__Make_BMW,27
+categorical__Make_Chevrolet,28
+categorical__Make_Dodge,29
+categorical__Make_Ferrari,30
+categorical__Make_Ford,31
+categorical__Make_Honda,32
+categorical__Make_Jaguar,33
+categorical__Make_Lexus,34
+categorical__Make_Mazda,35
+categorical__Make_Mecedes,36
+categorical__Make_Mercury,37
+categorical__Make_Nisson,38
+categorical__Make_Pontiac,39
+categorical__Make_Porche,40
+categorical__Make_Saab,41
+categorical__Make_Saturn,42
+categorical__Make_Toyota,43
+categorical__Make_VW,44
+categorical__AccidentArea_Rural,45
+categorical__AccidentArea_Urban,46
+categorical__DayOfWeekClaimed_0,47
+categorical__DayOfWeekClaimed_Friday,48
+categorical__DayOfWeekClaimed_Monday,49
+categorical__DayOfWeekClaimed_Saturday,50
+categorical__DayOfWeekClaimed_Sunday,51
+categorical__DayOfWeekClaimed_Thursday,52
+categorical__DayOfWeekClaimed_Tuesday,53
+categorical__DayOfWeekClaimed_Wednesday,54
+categorical__MonthClaimed_0,55
+categorical__MonthClaimed_Apr,56
+categorical__MonthClaimed_Aug,57
+categorical__MonthClaimed_Dec,58
+categorical__MonthClaimed_Feb,59
+categorical__MonthClaimed_Jan,60
+categorical__MonthClaimed_Jul,61
+categorical__MonthClaimed_Jun,62
+categorical__MonthClaimed_Mar,63
+categorical__MonthClaimed_May,64
+categorical__MonthClaimed_Nov,65
+categorical__MonthClaimed_Oct,66
+categorical__MonthClaimed_Sep,67
+categorical__WeekOfMonthClaimed_1,68
+categorical__WeekOfMonthClaimed_2,69
+categorical__WeekOfMonthClaimed_3,70
+categorical__WeekOfMonthClaimed_4,71
+categorical__WeekOfMonthClaimed_5,72
+categorical__Sex_Female,73
+categorical__Sex_Male,74
+categorical__MaritalStatus_Divorced,75
+categorical__MaritalStatus_Married,76
+categorical__MaritalStatus_Single,77
+categorical__MaritalStatus_Widow,78
+categorical__Fault_Policy Holder,79
+categorical__Fault_Third Party,80
+categorical__PolicyType_Sedan - All Perils,81
+categorical__PolicyType_Sedan - Collision,82
+categorical__PolicyType_Sedan - Liability,83
+categorical__PolicyType_Sport - All Perils,84
+categorical__PolicyType_Sport - Collision,85
+categorical__PolicyType_Sport - Liability,86
+categorical__PolicyType_Utility - All Perils,87
+categorical__PolicyType_Utility - Collision,88
+categorical__PolicyType_Utility - Liability,89
+categorical__VehicleCategory_Sedan,90
+categorical__VehicleCategory_Sport,91
+categorical__VehicleCategory_Utility,92
+categorical__VehiclePrice_20000 to 29000,93
+categorical__VehiclePrice_30000 to 39000,94
+categorical__VehiclePrice_40000 to 59000,95
+categorical__VehiclePrice_60000 to 69000,96
+categorical__VehiclePrice_less than 20000,97
+categorical__VehiclePrice_more than 69000,98
+categorical__DriverRating_1,99
+categorical__DriverRating_2,100
+categorical__DriverRating_3,101
+categorical__DriverRating_4,102
+categorical__Days_Policy_Accident_1 to 7,103
+categorical__Days_Policy_Accident_15 to 30,104
+categorical__Days_Policy_Accident_8 to 15,105
+categorical__Days_Policy_Accident_more than 30,106
+categorical__Days_Policy_Accident_none,107
+categorical__Days_Policy_Claim_15 to 30,108
+categorical__Days_Policy_Claim_8 to 15,109
+categorical__Days_Policy_Claim_more than 30,110
+categorical__Days_Policy_Claim_none,111
+categorical__PastNumberOfClaims_1,112
+categorical__PastNumberOfClaims_2 to 4,113
+categorical__PastNumberOfClaims_more than 4,114
+categorical__PastNumberOfClaims_none,115
+categorical__AgeOfVehicle_2 years,116
+categorical__AgeOfVehicle_3 years,117
+categorical__AgeOfVehicle_4 years,118
+categorical__AgeOfVehicle_5 years,119
+categorical__AgeOfVehicle_6 years,120
+categorical__AgeOfVehicle_7 years,121
+categorical__AgeOfVehicle_more than 7,122
+categorical__AgeOfVehicle_new,123
+categorical__AgeOfPolicyHolder_16 to 17,124
+categorical__AgeOfPolicyHolder_18 to 20,125
+categorical__AgeOfPolicyHolder_21 to 25,126
+categorical__AgeOfPolicyHolder_26 to 30,127
+categorical__AgeOfPolicyHolder_31 to 35,128
+categorical__AgeOfPolicyHolder_36 to 40,129
+categorical__AgeOfPolicyHolder_41 to 50,130
+categorical__AgeOfPolicyHolder_51 to 65,131
+categorical__AgeOfPolicyHolder_over 65,132
+categorical__PoliceReportFiled_No,133
+categorical__PoliceReportFiled_Yes,134
+categorical__WitnessPresent_No,135
+categorical__WitnessPresent_Yes,136
+categorical__AgentType_External,137
+categorical__AgentType_Internal,138
+categorical__AddressChange_Claim_1 year,139
+categorical__AddressChange_Claim_2 to 3 years,140
+categorical__AddressChange_Claim_4 to 8 years,141
+categorical__AddressChange_Claim_no change,142
+categorical__AddressChange_Claim_under 6 months,143
+categorical__NumberOfCars_1 vehicle,144
+categorical__NumberOfCars_2 vehicles,145
+categorical__NumberOfCars_3 to 4,146
+categorical__NumberOfCars_5 to 8,147
+categorical__NumberOfCars_more than 8,148
+categorical__Year_1994,149
+categorical__Year_1995,150
+categorical__Year_1996,151
+categorical__BasePolicy_All Perils,152
+categorical__BasePolicy_Collision,153
+categorical__BasePolicy_Liability,154
+categorical__ClaimReportedSameNamedMonth_No,155
+categorical__ClaimReportedSameNamedMonth_Yes,156

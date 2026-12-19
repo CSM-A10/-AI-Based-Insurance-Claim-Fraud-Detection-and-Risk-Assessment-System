@@ -1,0 +1,8 @@
+{
+  "selected_model": "xgboost_standard",
+  "selection_split": "validation",
+  "primary_criterion": "highest validation average precision",
+  "tie_breaker": "lowest validation Brier score",
+  "threshold_selection_is_separate": true,
+  "test_metrics_used_for_selection": false
+}

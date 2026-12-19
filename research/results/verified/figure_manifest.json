@@ -1,0 +1,154 @@
+[
+  {
+    "number": 1,
+    "file": "01_class_distribution.png",
+    "title": "Historical target distribution",
+    "source": "01_Dataset/fraud_oracle.csv",
+    "caption": "All 15,420 historical records; aggregate counts independently checked.",
+    "interpretation": "Fraud prevalence is 5.99%; an always-genuine prediction attains about 94% accuracy but zero fraud recall."
+  },
+  {
+    "number": 2,
+    "file": "02_missing_values.png",
+    "title": "CSV missing-value audit",
+    "source": "01_Dataset/fraud_oracle.csv",
+    "caption": "Pandas-recognized missing cells, before semantic data-quality corrections.",
+    "interpretation": "Zero missing cells does not establish that sentinel or ambiguous category values are meaningful."
+  },
+  {
+    "number": 3,
+    "file": "03_age_distribution.png",
+    "title": "Recorded driver age distribution",
+    "source": "01_Dataset/fraud_oracle.csv",
+    "caption": "Aggregate histogram of original Age values.",
+    "interpretation": "The low end includes potentially ambiguous zero ages; domain review remains necessary."
+  },
+  {
+    "number": 4,
+    "file": "comparison_accuracy.png",
+    "title": "Accuracy on held-out test data",
+    "source": "07_Results_Reports/06_Final_Evaluation/selected_method_seven_model_comparison.csv",
+    "caption": "2,313 test records; each model uses its validation-selected calibration method and threshold. AP is not trapezoidal PR-AUC.",
+    "interpretation": "Operating thresholds differ by model; accuracy alone does not measure useful fraud capture."
+  },
+  {
+    "number": 5,
+    "file": "comparison_precision.png",
+    "title": "Fraud precision on held-out test data",
+    "source": "07_Results_Reports/06_Final_Evaluation/selected_method_seven_model_comparison.csv",
+    "caption": "2,313 test records; each model uses its validation-selected calibration method and threshold. AP is not trapezoidal PR-AUC.",
+    "interpretation": "Operating thresholds differ by model; accuracy alone does not measure useful fraud capture."
+  },
+  {
+    "number": 6,
+    "file": "comparison_recall.png",
+    "title": "Fraud recall on held-out test data",
+    "source": "07_Results_Reports/06_Final_Evaluation/selected_method_seven_model_comparison.csv",
+    "caption": "2,313 test records; each model uses its validation-selected calibration method and threshold. AP is not trapezoidal PR-AUC.",
+    "interpretation": "Operating thresholds differ by model; accuracy alone does not measure useful fraud capture."
+  },
+  {
+    "number": 7,
+    "file": "comparison_f1.png",
+    "title": "Fraud F1 on held-out test data",
+    "source": "07_Results_Reports/06_Final_Evaluation/selected_method_seven_model_comparison.csv",
+    "caption": "2,313 test records; each model uses its validation-selected calibration method and threshold. AP is not trapezoidal PR-AUC.",
+    "interpretation": "Operating thresholds differ by model; accuracy alone does not measure useful fraud capture."
+  },
+  {
+    "number": 8,
+    "file": "comparison_average_precision.png",
+    "title": "Average precision (AP) on held-out test data",
+    "source": "07_Results_Reports/06_Final_Evaluation/selected_method_seven_model_comparison.csv",
+    "caption": "2,313 test records; each model uses its validation-selected calibration method and threshold. AP is not trapezoidal PR-AUC.",
+    "interpretation": "Operating thresholds differ by model; accuracy alone does not measure useful fraud capture."
+  },
+  {
+    "number": 9,
+    "file": "comparison_roc_auc.png",
+    "title": "ROC-AUC on held-out test data",
+    "source": "07_Results_Reports/06_Final_Evaluation/selected_method_seven_model_comparison.csv",
+    "caption": "2,313 test records; each model uses its validation-selected calibration method and threshold. AP is not trapezoidal PR-AUC.",
+    "interpretation": "Operating thresholds differ by model; accuracy alone does not measure useful fraud capture."
+  },
+  {
+    "number": 10,
+    "file": "confusion_matrices.png",
+    "title": "Test confusion matrices at selected thresholds",
+    "source": "05_Calibration_Risk/all_test_probabilities.csv + saved selected thresholds",
+    "caption": "Counts are recomputed from saved probabilities without retraining; TN/FP/FN/TP also appear in final_test_metrics.csv.",
+    "interpretation": "False positives create investigation burden; false negatives represent missed reported fraud."
+  },
+  {
+    "number": 11,
+    "file": "curve_ROC.png",
+    "title": "ROC curves on held-out test data",
+    "source": "05_Calibration_Risk/all_test_probabilities.csv",
+    "caption": "Saved probability curves; no model refit. Aggregate curve coordinates are provided.",
+    "interpretation": "PR behavior directly reflects minority-class precision/recall tradeoffs; the selected operating point is only one point on a curve."
+  },
+  {
+    "number": 12,
+    "file": "curve_PR.png",
+    "title": "PR curves on held-out test data",
+    "source": "05_Calibration_Risk/all_test_probabilities.csv",
+    "caption": "Saved probability curves; no model refit. Aggregate curve coordinates are provided.",
+    "interpretation": "PR behavior directly reflects minority-class precision/recall tradeoffs; the selected operating point is only one point on a curve."
+  },
+  {
+    "number": 13,
+    "file": "ann_histories.png",
+    "title": "Recorded ANN training and validation histories",
+    "source": "07_Results_Reports/04_ANN/ann_training_histories.csv",
+    "caption": "Historical candidate-run logs, not a claim that every curve corresponds to the final packaged ANN.",
+    "interpretation": "Training/validation divergence motivates early stopping; candidate history must be matched to its architecture and run."
+  },
+  {
+    "number": 14,
+    "file": "calibration_brier_score.png",
+    "title": "XGBoost validation-selection Brier score",
+    "source": "07_Results_Reports/05_Calibration_Risk/calibration_selection_comparison.csv",
+    "caption": "1,157 validation-selection records; lower is better, each metric assesses a different aspect.",
+    "interpretation": "Original minimizes Brier, Platt minimizes log loss, and isotonic minimizes ECE; no method is universally best."
+  },
+  {
+    "number": 15,
+    "file": "calibration_log_loss.png",
+    "title": "XGBoost validation-selection Log loss",
+    "source": "07_Results_Reports/05_Calibration_Risk/calibration_selection_comparison.csv",
+    "caption": "1,157 validation-selection records; lower is better, each metric assesses a different aspect.",
+    "interpretation": "Original minimizes Brier, Platt minimizes log loss, and isotonic minimizes ECE; no method is universally best."
+  },
+  {
+    "number": 16,
+    "file": "calibration_ece_10_equal_width.png",
+    "title": "XGBoost validation-selection ECE (10 equal-width bins)",
+    "source": "07_Results_Reports/05_Calibration_Risk/calibration_selection_comparison.csv",
+    "caption": "1,157 validation-selection records; lower is better, each metric assesses a different aspect.",
+    "interpretation": "Original minimizes Brier, Platt minimizes log loss, and isotonic minimizes ECE; no method is universally best."
+  },
+  {
+    "number": 17,
+    "file": "reliability.png",
+    "title": "XGBoost test reliability diagram",
+    "source": "07_Results_Reports/05_Calibration_Risk/reliability_bins.csv",
+    "caption": "Notebook 05 constructs these bins from y_test; this figure is test evidence, not calibration-selection validation.",
+    "interpretation": "Sparse high-probability bins can be unstable; compare probability quality across several metrics."
+  },
+  {
+    "number": 18,
+    "file": "shap_global.png",
+    "title": "Original XGBoost global SHAP importance",
+    "source": "06_SHAP_Explainability/all_model_shap_importance.csv",
+    "caption": "Original saved research explanation sample; consult explainer metadata for output space.",
+    "interpretation": "Importance describes model associations, not causal effects or proof of fraud."
+  },
+  {
+    "number": 19,
+    "file": "risk_distribution.png",
+    "title": "Saved selected-model risk distribution",
+    "source": "07_Results_Reports/05_Calibration_Risk/risk_category_distribution.csv",
+    "caption": "Historical test-set operational categories, not live application counts.",
+    "interpretation": "Risk bands differ from the model-specific Review threshold; low category does not imply genuine status."
+  }
+]

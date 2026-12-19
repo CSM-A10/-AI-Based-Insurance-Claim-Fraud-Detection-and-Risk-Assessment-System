@@ -1,0 +1,90 @@
+{
+  "saved_at_utc": "2026-12-17T10:54:32.008368+00:00",
+  "experiment_ids": [
+    "logistic_regression",
+    "random_forest",
+    "xgboost_standard",
+    "xgboost_class_weighted"
+  ],
+  "model_paths": {
+    "logistic_regression": "/content/drive/MyDrive/Insurance_Fraud_Detection/04_Models/Traditional_ML/logistic_regression.joblib",
+    "random_forest": "/content/drive/MyDrive/Insurance_Fraud_Detection/04_Models/Traditional_ML/random_forest.joblib",
+    "xgboost_standard": "/content/drive/MyDrive/Insurance_Fraud_Detection/04_Models/Traditional_ML/xgboost_standard.joblib",
+    "xgboost_class_weighted": "/content/drive/MyDrive/Insurance_Fraud_Detection/04_Models/Traditional_ML/xgboost_class_weighted.joblib"
+  },
+  "feature_names_path": "/content/drive/MyDrive/Insurance_Fraud_Detection/03_Preprocessing/model_feature_names.json",
+  "preprocessing_pipeline_reference": "/content/drive/MyDrive/Insurance_Fraud_Detection/03_Preprocessing/preprocessor.joblib",
+  "model_ready_split_reference": "/content/drive/MyDrive/Insurance_Fraud_Detection/03_Preprocessing/model_ready_splits.npz",
+  "selected_validation_thresholds_path": "/content/drive/MyDrive/Insurance_Fraud_Detection/04_Models/Traditional_ML/selected_validation_thresholds.json",
+  "training_configurations": [
+    {
+      "experiment": "logistic_regression",
+      "configuration": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "max_iter": 2000,
+        "solver": "lbfgs",
+        "random_state": 42
+      }
+    },
+    {
+      "experiment": "random_forest",
+      "selected_class_weight": "balanced",
+      "configuration": {
+        "n_estimators": 300,
+        "max_depth": 12,
+        "min_samples_leaf": 5,
+        "max_features": "sqrt",
+        "n_jobs": -1,
+        "random_state": 42,
+        "class_weight": "balanced"
+      }
+    },
+    {
+      "experiment": "xgboost_standard",
+      "configuration": {
+        "n_estimators": 350,
+        "max_depth": 4,
+        "learning_rate": 0.05,
+        "subsample": 0.85,
+        "colsample_bytree": 0.85,
+        "min_child_weight": 5,
+        "reg_lambda": 2.0,
+        "objective": "binary:logistic",
+        "eval_metric": "logloss",
+        "tree_method": "hist",
+        "scale_pos_weight": 1.0,
+        "random_state": 42,
+        "n_jobs": -1
+      }
+    },
+    {
+      "experiment": "xgboost_class_weighted",
+      "configuration": {
+        "n_estimators": 350,
+        "max_depth": 4,
+        "learning_rate": 0.05,
+        "subsample": 0.85,
+        "colsample_bytree": 0.85,
+        "min_child_weight": 5,
+        "reg_lambda": 2.0,
+        "objective": "binary:logistic",
+        "eval_metric": "logloss",
+        "tree_method": "hist",
+        "scale_pos_weight": 15.708978328173375,
+        "random_state": 42,
+        "n_jobs": -1
+      }
+    }
+  ],
+  "selection_report": {
+    "selected_model": "xgboost_standard",
+    "selection_split": "validation",
+    "primary_criterion": "highest validation average precision",
+    "tie_breaker": "lowest validation Brier score",
+    "threshold_selection_is_separate": true,
+    "test_metrics_used_for_selection": false
+  },
+  "dataset_sha256": "8b6aa59764ef4f8b058598d3e8f325ef3623f52f4b1cd4ef946baebb5ccfa9a6",
+  "random_seed": 42
+}

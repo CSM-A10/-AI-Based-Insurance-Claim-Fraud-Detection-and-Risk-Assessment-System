@@ -1,0 +1,11 @@
+{
+  "recorded_at_utc": "2026-12-17T10:37:15.768361+00:00",
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scikit_learn": "1.6.1",
+  "imbalanced_learn": "0.14.2",
+  "joblib": "1.6.0",
+  "random_seed": 42
+}

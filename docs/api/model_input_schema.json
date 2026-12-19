@@ -1,0 +1,782 @@
+{
+  "overall_selected": {
+    "source": "research/model_packages/Overall_Selected_Model/preprocessor.joblib",
+    "ordered_fields": [
+      {
+        "name": "Age",
+        "type": "number",
+        "required": true,
+        "nullable": true,
+        "allowed_values": null
+      },
+      {
+        "name": "Deductible",
+        "type": "number",
+        "required": true,
+        "nullable": true,
+        "allowed_values": null
+      },
+      {
+        "name": "Month",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "Apr",
+          "Aug",
+          "Dec",
+          "Feb",
+          "Jan",
+          "Jul",
+          "Jun",
+          "Mar",
+          "May",
+          "Nov",
+          "Oct",
+          "Sep"
+        ]
+      },
+      {
+        "name": "WeekOfMonth",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      {
+        "name": "DayOfWeek",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "Friday",
+          "Monday",
+          "Saturday",
+          "Sunday",
+          "Thursday",
+          "Tuesday",
+          "Wednesday"
+        ]
+      },
+      {
+        "name": "Make",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "Accura",
+          "BMW",
+          "Chevrolet",
+          "Dodge",
+          "Ferrari",
+          "Ford",
+          "Honda",
+          "Jaguar",
+          "Lexus",
+          "Mazda",
+          "Mecedes",
+          "Mercury",
+          "Nisson",
+          "Pontiac",
+          "Porche",
+          "Saab",
+          "Saturn",
+          "Toyota",
+          "VW"
+        ]
+      },
+      {
+        "name": "AccidentArea",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "Rural",
+          "Urban"
+        ]
+      },
+      {
+        "name": "DayOfWeekClaimed",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "0",
+          "Friday",
+          "Monday",
+          "Saturday",
+          "Sunday",
+          "Thursday",
+          "Tuesday",
+          "Wednesday"
+        ]
+      },
+      {
+        "name": "MonthClaimed",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "0",
+          "Apr",
+          "Aug",
+          "Dec",
+          "Feb",
+          "Jan",
+          "Jul",
+          "Jun",
+          "Mar",
+          "May",
+          "Nov",
+          "Oct",
+          "Sep"
+        ]
+      },
+      {
+        "name": "WeekOfMonthClaimed",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      {
+        "name": "Sex",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "Female",
+          "Male"
+        ]
+      },
+      {
+        "name": "MaritalStatus",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "Divorced",
+          "Married",
+          "Single",
+          "Widow"
+        ]
+      },
+      {
+        "name": "Fault",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "Policy Holder",
+          "Third Party"
+        ]
+      },
+      {
+        "name": "PolicyType",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "Sedan - All Perils",
+          "Sedan - Collision",
+          "Sedan - Liability",
+          "Sport - All Perils",
+          "Sport - Collision",
+          "Sport - Liability",
+          "Utility - All Perils",
+          "Utility - Collision",
+          "Utility - Liability"
+        ]
+      },
+      {
+        "name": "VehicleCategory",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "Sedan",
+          "Sport",
+          "Utility"
+        ]
+      },
+      {
+        "name": "VehiclePrice",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "20000 to 29000",
+          "30000 to 39000",
+          "40000 to 59000",
+          "60000 to 69000",
+          "less than 20000",
+          "more than 69000"
+        ]
+      },
+      {
+        "name": "DriverRating",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "name": "Days_Policy_Accident",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "1 to 7",
+          "15 to 30",
+          "8 to 15",
+          "more than 30",
+          "none"
+        ]
+      },
+      {
+        "name": "Days_Policy_Claim",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "15 to 30",
+          "8 to 15",
+          "more than 30",
+          "none"
+        ]
+      },
+      {
+        "name": "PastNumberOfClaims",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "1",
+          "2 to 4",
+          "more than 4",
+          "none"
+        ]
+      },
+      {
+        "name": "AgeOfVehicle",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "2 years",
+          "3 years",
+          "4 years",
+          "5 years",
+          "6 years",
+          "7 years",
+          "more than 7",
+          "new"
+        ]
+      },
+      {
+        "name": "AgeOfPolicyHolder",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "16 to 17",
+          "18 to 20",
+          "21 to 25",
+          "26 to 30",
+          "31 to 35",
+          "36 to 40",
+          "41 to 50",
+          "51 to 65",
+          "over 65"
+        ]
+      },
+      {
+        "name": "PoliceReportFiled",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "No",
+          "Yes"
+        ]
+      },
+      {
+        "name": "WitnessPresent",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "No",
+          "Yes"
+        ]
+      },
+      {
+        "name": "AgentType",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "External",
+          "Internal"
+        ]
+      },
+      {
+        "name": "AddressChange_Claim",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "1 year",
+          "2 to 3 years",
+          "4 to 8 years",
+          "no change",
+          "under 6 months"
+        ]
+      },
+      {
+        "name": "NumberOfCars",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "1 vehicle",
+          "2 vehicles",
+          "3 to 4",
+          "5 to 8",
+          "more than 8"
+        ]
+      },
+      {
+        "name": "Year",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "1994",
+          "1995",
+          "1996"
+        ]
+      },
+      {
+        "name": "BasePolicy",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "All Perils",
+          "Collision",
+          "Liability"
+        ]
+      }
+    ],
+    "derived_field": "ClaimReportedSameNamedMonth",
+    "transformed_feature_count": 157
+  },
+  "research_ann": {
+    "source": "research/model_packages/Research_Cost_Sensitive_ANN/preprocessor.joblib",
+    "ordered_fields": [
+      {
+        "name": "Age",
+        "type": "number",
+        "required": true,
+        "nullable": true,
+        "allowed_values": null
+      },
+      {
+        "name": "Deductible",
+        "type": "number",
+        "required": true,
+        "nullable": true,
+        "allowed_values": null
+      },
+      {
+        "name": "Month",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "Apr",
+          "Aug",
+          "Dec",
+          "Feb",
+          "Jan",
+          "Jul",
+          "Jun",
+          "Mar",
+          "May",
+          "Nov",
+          "Oct",
+          "Sep"
+        ]
+      },
+      {
+        "name": "WeekOfMonth",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      {
+        "name": "DayOfWeek",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "Friday",
+          "Monday",
+          "Saturday",
+          "Sunday",
+          "Thursday",
+          "Tuesday",
+          "Wednesday"
+        ]
+      },
+      {
+        "name": "Make",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "Accura",
+          "BMW",
+          "Chevrolet",
+          "Dodge",
+          "Ferrari",
+          "Ford",
+          "Honda",
+          "Jaguar",
+          "Lexus",
+          "Mazda",
+          "Mecedes",
+          "Mercury",
+          "Nisson",
+          "Pontiac",
+          "Porche",
+          "Saab",
+          "Saturn",
+          "Toyota",
+          "VW"
+        ]
+      },
+      {
+        "name": "AccidentArea",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "Rural",
+          "Urban"
+        ]
+      },
+      {
+        "name": "DayOfWeekClaimed",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "0",
+          "Friday",
+          "Monday",
+          "Saturday",
+          "Sunday",
+          "Thursday",
+          "Tuesday",
+          "Wednesday"
+        ]
+      },
+      {
+        "name": "MonthClaimed",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "0",
+          "Apr",
+          "Aug",
+          "Dec",
+          "Feb",
+          "Jan",
+          "Jul",
+          "Jun",
+          "Mar",
+          "May",
+          "Nov",
+          "Oct",
+          "Sep"
+        ]
+      },
+      {
+        "name": "WeekOfMonthClaimed",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      {
+        "name": "Sex",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "Female",
+          "Male"
+        ]
+      },
+      {
+        "name": "MaritalStatus",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "Divorced",
+          "Married",
+          "Single",
+          "Widow"
+        ]
+      },
+      {
+        "name": "Fault",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "Policy Holder",
+          "Third Party"
+        ]
+      },
+      {
+        "name": "PolicyType",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "Sedan - All Perils",
+          "Sedan - Collision",
+          "Sedan - Liability",
+          "Sport - All Perils",
+          "Sport - Collision",
+          "Sport - Liability",
+          "Utility - All Perils",
+          "Utility - Collision",
+          "Utility - Liability"
+        ]
+      },
+      {
+        "name": "VehicleCategory",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "Sedan",
+          "Sport",
+          "Utility"
+        ]
+      },
+      {
+        "name": "VehiclePrice",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "20000 to 29000",
+          "30000 to 39000",
+          "40000 to 59000",
+          "60000 to 69000",
+          "less than 20000",
+          "more than 69000"
+        ]
+      },
+      {
+        "name": "DriverRating",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "name": "Days_Policy_Accident",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "1 to 7",
+          "15 to 30",
+          "8 to 15",
+          "more than 30",
+          "none"
+        ]
+      },
+      {
+        "name": "Days_Policy_Claim",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "15 to 30",
+          "8 to 15",
+          "more than 30",
+          "none"
+        ]
+      },
+      {
+        "name": "PastNumberOfClaims",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "1",
+          "2 to 4",
+          "more than 4",
+          "none"
+        ]
+      },
+      {
+        "name": "AgeOfVehicle",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "2 years",
+          "3 years",
+          "4 years",
+          "5 years",
+          "6 years",
+          "7 years",
+          "more than 7",
+          "new"
+        ]
+      },
+      {
+        "name": "AgeOfPolicyHolder",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "16 to 17",
+          "18 to 20",
+          "21 to 25",
+          "26 to 30",
+          "31 to 35",
+          "36 to 40",
+          "41 to 50",
+          "51 to 65",
+          "over 65"
+        ]
+      },
+      {
+        "name": "PoliceReportFiled",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "No",
+          "Yes"
+        ]
+      },
+      {
+        "name": "WitnessPresent",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "No",
+          "Yes"
+        ]
+      },
+      {
+        "name": "AgentType",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "External",
+          "Internal"
+        ]
+      },
+      {
+        "name": "AddressChange_Claim",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "1 year",
+          "2 to 3 years",
+          "4 to 8 years",
+          "no change",
+          "under 6 months"
+        ]
+      },
+      {
+        "name": "NumberOfCars",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "1 vehicle",
+          "2 vehicles",
+          "3 to 4",
+          "5 to 8",
+          "more than 8"
+        ]
+      },
+      {
+        "name": "Year",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "1994",
+          "1995",
+          "1996"
+        ]
+      },
+      {
+        "name": "BasePolicy",
+        "type": "string",
+        "required": true,
+        "nullable": true,
+        "allowed_values": [
+          "All Perils",
+          "Collision",
+          "Liability"
+        ]
+      }
+    ],
+    "derived_field": "ClaimReportedSameNamedMonth",
+    "transformed_feature_count": 157
+  }
+}

@@ -1,0 +1,10 @@
+left_experiment,right_experiment,left_missed_fraud,right_missed_fraud,missed_fraud_overlap
+ann_baseline,ann_baseline,42,42,42
+ann_baseline,ann_smotenc,42,53,28
+ann_baseline,ann_cost_sensitive,42,46,34
+ann_smotenc,ann_baseline,53,42,28
+ann_smotenc,ann_smotenc,53,53,53
+ann_smotenc,ann_cost_sensitive,53,46,30
+ann_cost_sensitive,ann_baseline,46,42,34
+ann_cost_sensitive,ann_smotenc,46,53,30
+ann_cost_sensitive,ann_cost_sensitive,46,46,46

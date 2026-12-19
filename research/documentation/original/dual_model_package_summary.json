@@ -1,0 +1,25 @@
+{
+  "generated_utc": "2026-12-17T16:21:59.689722+00:00",
+  "overall_selected_model": "xgboost_standard",
+  "research_model": "ann_cost_sensitive",
+  "overall_selection_source": "Highest calibration-selection validation average precision; lower Brier breaks a tie.",
+  "package_validation": [
+    {
+      "role": "overall_selected",
+      "model_id": "xgboost_standard",
+      "status": "PASSED",
+      "error": null
+    },
+    {
+      "role": "research_cost_sensitive_ann",
+      "model_id": "ann_cost_sensitive",
+      "status": "PASSED",
+      "error": null
+    }
+  ],
+  "package_paths": {
+    "overall_selected": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/Overall_Selected_Model",
+    "research_cost_sensitive_ann": "/content/drive/MyDrive/Insurance_Fraud_Detection/08_Final_Model_Package/Research_Cost_Sensitive_ANN"
+  },
+  "interpretation": "The cost-sensitive ANN remains the central research contribution. The overall selected model follows saved validation evidence. Risk scores support human investigation."
+}

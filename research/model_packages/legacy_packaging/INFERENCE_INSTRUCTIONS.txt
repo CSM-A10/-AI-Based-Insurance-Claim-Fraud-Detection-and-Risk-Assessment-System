@@ -1,0 +1,13 @@
+Final model inference instructions
+
+Selected model: xgboost_standard
+Calibration method: original
+Decision threshold: 0.11645477
+
+Install packages from requirements.txt.
+Import FraudInference from inference_pipeline.py.
+Initialize it with the final package folder.
+Call predict(record_dict_or_dataframe).
+Supply the raw input columns listed in package_metadata.json.
+The trained preprocessor must not be refitted.
+Risk scores prioritize human review and do not prove fraud.

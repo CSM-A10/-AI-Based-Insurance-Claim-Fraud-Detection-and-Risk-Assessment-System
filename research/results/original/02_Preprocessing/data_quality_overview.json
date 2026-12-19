@@ -1,0 +1,10 @@
+{
+  "row_count": 15420,
+  "column_count": 33,
+  "exact_duplicate_rows_after_first": 0,
+  "duplicate_policy_numbers_after_first": 0,
+  "columns_with_missing_values": 0,
+  "genuine_count": 14497,
+  "fraud_count": 923,
+  "fraud_percent": 5.985732814526589
+}

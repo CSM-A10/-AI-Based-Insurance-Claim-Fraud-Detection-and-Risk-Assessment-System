@@ -1,0 +1,31 @@
+{
+  "recorded_at_utc": "2026-12-17T10:40:30.749306+00:00",
+  "status": "PASSED",
+  "checks": {
+    "target_excluded_from_raw_features": true,
+    "policy_number_excluded_from_raw_features": true,
+    "rep_number_excluded_when_present": true,
+    "split_indices_disjoint": true,
+    "all_source_rows_accounted_for": true,
+    "both_classes_in_every_original_split": true,
+    "model_feature_dimensions_align": true,
+    "model_features_finite": true,
+    "saved_baseline_arrays_match": true,
+    "saved_smote_training_matches": true,
+    "validation_and_test_not_oversampled": true,
+    "preprocessor_fitted_on_training_only": true,
+    "original_csv_unchanged": true,
+    "random_seed_recorded": true,
+    "required_artifacts_saved": true,
+    "required_reports_saved": true
+  },
+  "missing_artifacts": [],
+  "missing_reports": [],
+  "source_sha256_before": "8b6aa59764ef4f8b058598d3e8f325ef3623f52f4b1cd4ef946baebb5ccfa9a6",
+  "source_sha256_after": "8b6aa59764ef4f8b058598d3e8f325ef3623f52f4b1cd4ef946baebb5ccfa9a6",
+  "fit_scope": "Preprocessing and SMOTENC fitted on training split only.",
+  "unresolved_methodology_review": [
+    "Confirm availability of provisionally retained claim-related fields at initial claim submission.",
+    "Confirm domain meanings of categorical codes and any unknown or special values."
+  ]
+}

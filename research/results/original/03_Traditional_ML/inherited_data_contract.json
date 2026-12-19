@@ -1,0 +1,18 @@
+{
+  "dataset_path": "/content/drive/MyDrive/Insurance_Fraud_Detection/01_Dataset/fraud_oracle.csv",
+  "dataset_sha256": "8b6aa59764ef4f8b058598d3e8f325ef3623f52f4b1cd4ef946baebb5ccfa9a6",
+  "preprocessing_reference": "/content/drive/MyDrive/Insurance_Fraud_Detection/03_Preprocessing/preprocessor.joblib",
+  "split_archive": "/content/drive/MyDrive/Insurance_Fraud_Detection/03_Preprocessing/model_ready_splits.npz",
+  "split_manifest": "/content/drive/MyDrive/Insurance_Fraud_Detection/03_Preprocessing/split_manifest.csv",
+  "feature_count": 157,
+  "split_sizes": {
+    "train": 10794,
+    "validation": 2313,
+    "test": 2313
+  },
+  "notebook_02_status": "PREPROCESSING_VALIDATED_WITH_DOMAIN_REVIEW_PENDING",
+  "train_class_counts": {
+    "0": 10148,
+    "1": 646
+  }
+}

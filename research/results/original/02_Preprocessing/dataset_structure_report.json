@@ -1,0 +1,26 @@
+{
+  "observed_shape": [
+    15420,
+    33
+  ],
+  "reference_shape": [
+    15420,
+    33
+  ],
+  "shape_matches_reference": true,
+  "missing_reference_columns": [],
+  "extra_columns": [],
+  "column_order_matches_reference": true,
+  "source_sha256": "8b6aa59764ef4f8b058598d3e8f325ef3623f52f4b1cd4ef946baebb5ccfa9a6",
+  "notebook_01_review": {
+    "report_path": "/content/drive/MyDrive/Insurance_Fraud_Detection/07_Results_Reports/01_Dataset_Audit_EDA/notebook_completion_report.json",
+    "report_available": true,
+    "reported_status": "COMPLETED_AND_VALIDATED",
+    "reported_shape": [
+      15420,
+      33
+    ],
+    "shape_matches_current_csv": true,
+    "source_hash_matches_current_csv": true
+  }
+}

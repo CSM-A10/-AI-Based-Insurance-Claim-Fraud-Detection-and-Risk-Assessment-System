@@ -1,0 +1,36 @@
+{
+  "features": {
+    "Age": null,
+    "Deductible": null,
+    "Month": null,
+    "WeekOfMonth": null,
+    "DayOfWeek": null,
+    "Make": null,
+    "AccidentArea": null,
+    "DayOfWeekClaimed": null,
+    "MonthClaimed": null,
+    "WeekOfMonthClaimed": null,
+    "Sex": null,
+    "MaritalStatus": null,
+    "Fault": null,
+    "PolicyType": null,
+    "VehicleCategory": null,
+    "VehiclePrice": null,
+    "DriverRating": null,
+    "Days_Policy_Accident": null,
+    "Days_Policy_Claim": null,
+    "PastNumberOfClaims": null,
+    "AgeOfVehicle": null,
+    "AgeOfPolicyHolder": null,
+    "PoliceReportFiled": null,
+    "WitnessPresent": null,
+    "AgentType": null,
+    "AddressChange_Claim": null,
+    "NumberOfCars": null,
+    "Year": null,
+    "BasePolicy": null
+  },
+  "details": {
+    "description": "Synthetic software test only"
+  }
+}

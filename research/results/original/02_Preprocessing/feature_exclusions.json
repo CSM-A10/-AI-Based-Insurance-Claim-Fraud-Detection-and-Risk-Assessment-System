@@ -1,0 +1,6 @@
+{
+  "FraudFound_P": "Outcome label; never a predictor.",
+  "PolicyNumber": "Policy identifier; never a predictor.",
+  "RepNumber": "Representative identifier/code; excluded to avoid identity-based shortcuts.",
+  "NumberOfSuppliments": "Potentially accumulated after initial claim submission; excluded pending timing verification."
+}

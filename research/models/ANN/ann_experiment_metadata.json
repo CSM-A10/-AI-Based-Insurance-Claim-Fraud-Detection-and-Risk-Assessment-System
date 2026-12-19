@@ -1,0 +1,128 @@
+{
+  "saved_at_utc": "2026-12-17T15:52:17.903855+00:00",
+  "model_paths": {
+    "ann_baseline": "/content/drive/MyDrive/Insurance_Fraud_Detection/04_Models/ANN/ann_baseline.keras",
+    "ann_smotenc": "/content/drive/MyDrive/Insurance_Fraud_Detection/04_Models/ANN/ann_smotenc.keras",
+    "ann_cost_sensitive": "/content/drive/MyDrive/Insurance_Fraud_Detection/04_Models/ANN/ann_cost_sensitive.keras"
+  },
+  "selected_configurations": {
+    "ann_baseline": {
+      "architecture_name": "regularized",
+      "architecture": {
+        "hidden_units": [
+          48,
+          24
+        ],
+        "dropout": 0.35,
+        "l2": 0.0005,
+        "learning_rate": 0.0005,
+        "batch_size": 256,
+        "max_epochs": 60
+      },
+      "run_seed": 43,
+      "validation_average_precision": 0.2530824838411848,
+      "validation_brier_score": 0.05003434628285025,
+      "treatment": "Original imbalanced training data; unweighted BCE"
+    },
+    "ann_smotenc": {
+      "architecture_name": "compact",
+      "architecture": {
+        "hidden_units": [
+          64,
+          32
+        ],
+        "dropout": 0.2,
+        "l2": 0.0001,
+        "learning_rate": 0.001,
+        "batch_size": 256,
+        "max_epochs": 60
+      },
+      "run_seed": 142,
+      "validation_average_precision": 0.22975780382008035,
+      "validation_brier_score": 0.08183872369467052,
+      "treatment": "SMOTENC training-only data; unweighted BCE"
+    },
+    "ann_cost_sensitive": {
+      "architecture_name": "compact",
+      "architecture": {
+        "hidden_units": [
+          64,
+          32
+        ],
+        "dropout": 0.2,
+        "l2": 0.0001,
+        "learning_rate": 0.001,
+        "batch_size": 256,
+        "max_epochs": 45
+      },
+      "positive_class_penalty": 2,
+      "negative_class_penalty": 1.0,
+      "best_epoch": 15,
+      "duration_seconds": 6.972933516000012,
+      "validation_average_precision": 0.25483315891734193,
+      "validation_brier_score": 0.05226841811566958
+    }
+  },
+  "selected_validation_thresholds": {
+    "ann_baseline": {
+      "threshold": 0.10666708648204803,
+      "validation_f2": 0.47877591312931883,
+      "validation_true_positive": 97,
+      "validation_false_positive": 360,
+      "validation_claims_flagged": 457,
+      "rule": "Maximum validation F2 with <=20% claims flagged; ties favour more true positives, fewer false positives, then a higher threshold."
+    },
+    "ann_smotenc": {
+      "threshold": 0.1709420382976532,
+      "validation_f2": 0.4261645193260654,
+      "validation_true_positive": 86,
+      "validation_false_positive": 367,
+      "validation_claims_flagged": 453,
+      "rule": "Maximum validation F2 with <=20% claims flagged; ties favour more true positives, fewer false positives, then a higher threshold."
+    },
+    "ann_cost_sensitive": {
+      "threshold": 0.1600496619939804,
+      "validation_f2": 0.45767716535433073,
+      "validation_true_positive": 93,
+      "validation_false_positive": 367,
+      "validation_claims_flagged": 460,
+      "rule": "Maximum validation F2 with <=20% claims flagged; ties favour more true positives, fewer false positives, then a higher threshold."
+    }
+  },
+  "class_weighting": {
+    "training_class_counts": [
+      10148,
+      646
+    ],
+    "class_weights": {
+      "0": 0.5318289318092235,
+      "1": 8.354489164086687
+    },
+    "weight_calculation": "n_train / (2 × training_count_of_class)",
+    "applied_only_to": "ann_cost_sensitive",
+    "smotenc_and_class_weighting_combined": false,
+    "selected_positive_class_penalty": 2,
+    "negative_class_penalty": 1.0
+  },
+  "smotenc_provenance": {
+    "source": "validated Notebook 02 training-only artifact",
+    "applied_to": "training split only",
+    "original_training_class_counts": [
+      10148,
+      646
+    ],
+    "resampled_training_class_counts": [
+      10148,
+      10148
+    ],
+    "validation_rows_unchanged": 2313,
+    "test_rows_unchanged": 2313,
+    "feature_count": 157
+  },
+  "dataset_path": "/content/drive/MyDrive/Insurance_Fraud_Detection/01_Dataset/fraud_oracle.csv",
+  "dataset_sha256": "8b6aa59764ef4f8b058598d3e8f325ef3623f52f4b1cd4ef946baebb5ccfa9a6",
+  "feature_names_reference": "/content/drive/MyDrive/Insurance_Fraud_Detection/03_Preprocessing/model_feature_names.json",
+  "preprocessor_reference": "/content/drive/MyDrive/Insurance_Fraud_Detection/03_Preprocessing/preprocessor.joblib",
+  "split_reference": "/content/drive/MyDrive/Insurance_Fraud_Detection/03_Preprocessing/model_ready_splits.npz",
+  "random_seed": 42
+}

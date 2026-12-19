@@ -1,0 +1,100 @@
+{
+  "Overall_Selected_Model": {
+    "path": "/workspace/claims-artifacts-verified/Overall_Selected_Model",
+    "version": "2.0.0",
+    "threshold": 0.11645477,
+    "calibration_method": "original",
+    "raw_features": 29,
+    "transformed_features": 157,
+    "files": [
+      {
+        "file": "xgboost_standard.joblib",
+        "bytes": 479605,
+        "sha256": "6eeff89596b4f3528235525a60a2121c4ba720b3a8a26087695c775e340b66ac",
+        "matches_manifest": true
+      },
+      {
+        "file": "preprocessor.joblib",
+        "bytes": 11769,
+        "sha256": "8f7f2b7f0b682af013ec8adafc480e27e3a0d0fb6203141ee2ec925dfbf72ba5",
+        "matches_manifest": true
+      },
+      {
+        "file": "inference_pipeline.py",
+        "bytes": 6741,
+        "sha256": "62a7bd2490e0233316b5a06940040abcfdd72b49944029037337cb3b16d38732",
+        "matches_manifest": true
+      },
+      {
+        "file": "package_metadata.json",
+        "bytes": 8024,
+        "sha256": "bdd531c4a109e2796580a0f6287230df47ec93f9d742927357842535e4e1d347",
+        "matches_manifest": true
+      },
+      {
+        "file": "requirements.txt",
+        "bytes": 41,
+        "sha256": "f31e9108c7d93c98cca8dc47937481763873e4faae551311a2f0f3d49175b601",
+        "matches_manifest": true
+      },
+      {
+        "file": "INFERENCE_INSTRUCTIONS.txt",
+        "bytes": 406,
+        "sha256": "d82701a2233dacc5ad4ce30a3c756630e146987ea8e0c013af17c02c0ce1d55a",
+        "matches_manifest": true
+      }
+    ]
+  },
+  "Research_Cost_Sensitive_ANN": {
+    "path": "/workspace/claims-artifacts-verified/Research_Cost_Sensitive_ANN",
+    "version": "2.0.0",
+    "threshold": 0.12340949170261721,
+    "calibration_method": "platt",
+    "raw_features": 29,
+    "transformed_features": 157,
+    "files": [
+      {
+        "file": "ann_cost_sensitive.keras",
+        "bytes": 177325,
+        "sha256": "bd45d48aee41d9356de225afd7574bda62d566a4d5a3e858e0390173ebb21ca6",
+        "matches_manifest": true
+      },
+      {
+        "file": "preprocessor.joblib",
+        "bytes": 11769,
+        "sha256": "8f7f2b7f0b682af013ec8adafc480e27e3a0d0fb6203141ee2ec925dfbf72ba5",
+        "matches_manifest": true
+      },
+      {
+        "file": "calibrators.joblib",
+        "bytes": 1521,
+        "sha256": "2f2279ab51a92e9ace989ee54c9b062f36944b6d3e26505c8a3fbc744e254ac2",
+        "matches_manifest": true
+      },
+      {
+        "file": "inference_pipeline.py",
+        "bytes": 6741,
+        "sha256": "62a7bd2490e0233316b5a06940040abcfdd72b49944029037337cb3b16d38732",
+        "matches_manifest": true
+      },
+      {
+        "file": "package_metadata.json",
+        "bytes": 8043,
+        "sha256": "32ac2fb21d423f2e57fdf9055a5d0e6d8061d70751f2f8697f4edb9f2dbaa4e9",
+        "matches_manifest": true
+      },
+      {
+        "file": "requirements.txt",
+        "bytes": 44,
+        "sha256": "324f56de1839d95ea5fc284f271674b5ce2b7bcc90ef2b1e0b28909556e79371",
+        "matches_manifest": true
+      },
+      {
+        "file": "INFERENCE_INSTRUCTIONS.txt",
+        "bytes": 419,
+        "sha256": "81bf2ecd579f1badc243952a6431d3ca656ee802c34312014e8090bcfc90ad6e",
+        "matches_manifest": true
+      }
+    ]
+  }
+}

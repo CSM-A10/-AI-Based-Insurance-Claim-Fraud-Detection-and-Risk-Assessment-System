@@ -1,0 +1,58 @@
+{
+  "ann_baseline": {
+    "architecture_name": "regularized",
+    "architecture": {
+      "hidden_units": [
+        48,
+        24
+      ],
+      "dropout": 0.35,
+      "l2": 0.0005,
+      "learning_rate": 0.0005,
+      "batch_size": 256,
+      "max_epochs": 60
+    },
+    "run_seed": 43,
+    "validation_average_precision": 0.2530824838411848,
+    "validation_brier_score": 0.05003434628285025,
+    "treatment": "Original imbalanced training data; unweighted BCE"
+  },
+  "ann_smotenc": {
+    "architecture_name": "compact",
+    "architecture": {
+      "hidden_units": [
+        64,
+        32
+      ],
+      "dropout": 0.2,
+      "l2": 0.0001,
+      "learning_rate": 0.001,
+      "batch_size": 256,
+      "max_epochs": 60
+    },
+    "run_seed": 142,
+    "validation_average_precision": 0.22975780382008035,
+    "validation_brier_score": 0.08183872369467052,
+    "treatment": "SMOTENC training-only data; unweighted BCE"
+  },
+  "ann_cost_sensitive": {
+    "architecture_name": "compact",
+    "architecture": {
+      "hidden_units": [
+        64,
+        32
+      ],
+      "dropout": 0.2,
+      "l2": 0.0001,
+      "learning_rate": 0.001,
+      "batch_size": 256,
+      "max_epochs": 45
+    },
+    "positive_class_penalty": 2,
+    "negative_class_penalty": 1.0,
+    "best_epoch": 15,
+    "duration_seconds": 6.972933516000012,
+    "validation_average_precision": 0.25483315891734193,
+    "validation_brier_score": 0.05226841811566958
+  }
+}

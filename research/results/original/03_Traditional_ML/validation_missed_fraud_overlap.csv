@@ -1,0 +1,17 @@
+left_experiment,right_experiment,left_missed_fraud,right_missed_fraud,missed_fraud_overlap
+logistic_regression,logistic_regression,59,59,59
+logistic_regression,random_forest,59,54,36
+logistic_regression,xgboost_standard,59,44,40
+logistic_regression,xgboost_class_weighted,59,39,32
+random_forest,logistic_regression,54,59,36
+random_forest,random_forest,54,54,54
+random_forest,xgboost_standard,54,44,33
+random_forest,xgboost_class_weighted,54,39,29
+xgboost_standard,logistic_regression,44,59,40
+xgboost_standard,random_forest,44,54,33
+xgboost_standard,xgboost_standard,44,44,44
+xgboost_standard,xgboost_class_weighted,44,39,31
+xgboost_class_weighted,logistic_regression,39,59,32
+xgboost_class_weighted,random_forest,39,54,29
+xgboost_class_weighted,xgboost_standard,39,44,31
+xgboost_class_weighted,xgboost_class_weighted,39,39,39

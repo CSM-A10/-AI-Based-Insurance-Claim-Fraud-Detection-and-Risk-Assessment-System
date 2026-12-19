@@ -1,0 +1,5 @@
+experiment,architecture,run_seed,epochs_run,best_validation_loss,validation_average_precision,validation_brier_score,checkpoint_path
+ann_baseline,compact,42,26,0.18962471187114716,0.24819206767728338,0.050674572846376706,/content/drive/MyDrive/Insurance_Fraud_Detection/04_Models/ANN/ann_baseline_compact_checkpoint.keras
+ann_baseline,regularized,43,60,0.1968493014574051,0.2530824838411848,0.05003434628285025,/content/drive/MyDrive/Insurance_Fraud_Detection/04_Models/ANN/ann_baseline_regularized_checkpoint.keras
+ann_smotenc,compact,142,20,0.29202359914779663,0.22975780382008035,0.08183872369467052,/content/drive/MyDrive/Insurance_Fraud_Detection/04_Models/ANN/ann_smotenc_compact_checkpoint.keras
+ann_smotenc,regularized,143,32,0.32796311378479004,0.20943093880823507,0.09164859274302842,/content/drive/MyDrive/Insurance_Fraud_Detection/04_Models/ANN/ann_smotenc_regularized_checkpoint.keras

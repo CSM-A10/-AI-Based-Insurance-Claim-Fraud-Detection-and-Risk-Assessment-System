@@ -1,0 +1,16 @@
+{
+  "selected_risk_model": "xgboost_standard",
+  "calibration_method": "original",
+  "selection_partition": "validation_selection",
+  "primary_criterion": "highest average precision",
+  "tie_breaker": "lower Brier score",
+  "test_labels_used": false,
+  "risk_score_formula": "calibrated probability \u00d7 100",
+  "risk_categories": {
+    "Low": "[0,30)",
+    "Medium": "[30,60)",
+    "High": "[60,80)",
+    "Critical": "[80,100]"
+  },
+  "interpretation": "Priority for human investigation; not proof of fraud."
+}

@@ -1,0 +1,9 @@
+{
+  "logistic_regression": "platt",
+  "random_forest": "platt",
+  "xgboost_standard": "original",
+  "xgboost_class_weighted": "platt",
+  "ann_baseline": "original",
+  "ann_smotenc": "platt",
+  "ann_cost_sensitive": "platt"
+}

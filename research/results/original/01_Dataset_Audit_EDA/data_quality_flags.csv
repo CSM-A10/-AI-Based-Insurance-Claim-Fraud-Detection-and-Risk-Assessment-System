@@ -1,0 +1,57 @@
+feature,check,flagged_count,detail
+Month,leading_or_trailing_whitespace,0,Original string differs from stripped string
+Month,case_variant_groups,0,Distinct spellings differ only by case after trimming
+DayOfWeek,leading_or_trailing_whitespace,0,Original string differs from stripped string
+DayOfWeek,case_variant_groups,0,Distinct spellings differ only by case after trimming
+Make,leading_or_trailing_whitespace,0,Original string differs from stripped string
+Make,case_variant_groups,0,Distinct spellings differ only by case after trimming
+AccidentArea,leading_or_trailing_whitespace,0,Original string differs from stripped string
+AccidentArea,case_variant_groups,0,Distinct spellings differ only by case after trimming
+DayOfWeekClaimed,leading_or_trailing_whitespace,0,Original string differs from stripped string
+DayOfWeekClaimed,case_variant_groups,0,Distinct spellings differ only by case after trimming
+MonthClaimed,leading_or_trailing_whitespace,0,Original string differs from stripped string
+MonthClaimed,case_variant_groups,0,Distinct spellings differ only by case after trimming
+Sex,leading_or_trailing_whitespace,0,Original string differs from stripped string
+Sex,case_variant_groups,0,Distinct spellings differ only by case after trimming
+MaritalStatus,leading_or_trailing_whitespace,0,Original string differs from stripped string
+MaritalStatus,case_variant_groups,0,Distinct spellings differ only by case after trimming
+Fault,leading_or_trailing_whitespace,0,Original string differs from stripped string
+Fault,case_variant_groups,0,Distinct spellings differ only by case after trimming
+PolicyType,leading_or_trailing_whitespace,0,Original string differs from stripped string
+PolicyType,case_variant_groups,0,Distinct spellings differ only by case after trimming
+VehicleCategory,leading_or_trailing_whitespace,0,Original string differs from stripped string
+VehicleCategory,case_variant_groups,0,Distinct spellings differ only by case after trimming
+VehiclePrice,leading_or_trailing_whitespace,0,Original string differs from stripped string
+VehiclePrice,case_variant_groups,0,Distinct spellings differ only by case after trimming
+Days_Policy_Accident,leading_or_trailing_whitespace,0,Original string differs from stripped string
+Days_Policy_Accident,case_variant_groups,0,Distinct spellings differ only by case after trimming
+Days_Policy_Claim,leading_or_trailing_whitespace,0,Original string differs from stripped string
+Days_Policy_Claim,case_variant_groups,0,Distinct spellings differ only by case after trimming
+PastNumberOfClaims,leading_or_trailing_whitespace,0,Original string differs from stripped string
+PastNumberOfClaims,case_variant_groups,0,Distinct spellings differ only by case after trimming
+AgeOfVehicle,leading_or_trailing_whitespace,0,Original string differs from stripped string
+AgeOfVehicle,case_variant_groups,0,Distinct spellings differ only by case after trimming
+AgeOfPolicyHolder,leading_or_trailing_whitespace,0,Original string differs from stripped string
+AgeOfPolicyHolder,case_variant_groups,0,Distinct spellings differ only by case after trimming
+PoliceReportFiled,leading_or_trailing_whitespace,0,Original string differs from stripped string
+PoliceReportFiled,case_variant_groups,0,Distinct spellings differ only by case after trimming
+WitnessPresent,leading_or_trailing_whitespace,0,Original string differs from stripped string
+WitnessPresent,case_variant_groups,0,Distinct spellings differ only by case after trimming
+AgentType,leading_or_trailing_whitespace,0,Original string differs from stripped string
+AgentType,case_variant_groups,0,Distinct spellings differ only by case after trimming
+NumberOfSuppliments,leading_or_trailing_whitespace,0,Original string differs from stripped string
+NumberOfSuppliments,case_variant_groups,0,Distinct spellings differ only by case after trimming
+AddressChange_Claim,leading_or_trailing_whitespace,0,Original string differs from stripped string
+AddressChange_Claim,case_variant_groups,0,Distinct spellings differ only by case after trimming
+NumberOfCars,leading_or_trailing_whitespace,0,Original string differs from stripped string
+NumberOfCars,case_variant_groups,0,Distinct spellings differ only by case after trimming
+BasePolicy,leading_or_trailing_whitespace,0,Original string differs from stripped string
+BasePolicy,case_variant_groups,0,Distinct spellings differ only by case after trimming
+Age,outside_review_range,0,"Outside provisional review range [0, 120]; verify domain definition"
+WeekOfMonth,outside_review_range,0,"Outside provisional review range [1, 5]; verify domain definition"
+WeekOfMonthClaimed,outside_review_range,0,"Outside provisional review range [1, 5]; verify domain definition"
+DriverRating,outside_review_range,0,"Outside provisional review range [1, 4]; verify domain definition"
+Month,unrecognized_month_label,0,Month abbreviation not recognized; inspect full values before deciding validity
+MonthClaimed,unrecognized_month_label,1,Month abbreviation not recognized; inspect full values before deciding validity
+DayOfWeek,unrecognized_weekday_label,0,Weekday label not recognized
+DayOfWeekClaimed,unrecognized_weekday_label,1,Weekday label not recognized

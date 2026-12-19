@@ -1,0 +1,29 @@
+feature,unique_non_missing,missing_count,most_frequent_category,most_frequent_count,most_frequent_percent
+Month,12,0,Jan,1411,9.150453955901426
+DayOfWeek,7,0,Monday,2616,16.964980544747082
+Make,19,0,Pontiac,3837,24.883268482490273
+AccidentArea,2,0,Urban,13822,89.63683527885863
+DayOfWeekClaimed,8,0,Monday,3757,24.364461738002593
+MonthClaimed,13,0,Jan,1446,9.377431906614786
+Sex,2,0,Male,13000,84.30609597924773
+MaritalStatus,4,0,Married,10625,68.90402075226977
+Fault,2,0,Policy Holder,11230,72.82749675745785
+PolicyType,9,0,Sedan - Collision,5584,36.21271076523995
+VehicleCategory,3,0,Sedan,9671,62.717250324254216
+VehiclePrice,6,0,20000 to 29000,8079,52.39299610894942
+Days_Policy_Accident,5,0,more than 30,15247,98.87808041504539
+Days_Policy_Claim,4,0,more than 30,15342,99.49416342412451
+PastNumberOfClaims,4,0,2 to 4,5485,35.570687418936444
+AgeOfVehicle,8,0,7 years,5807,37.65888456549935
+AgeOfPolicyHolder,9,0,31 to 35,5593,36.271076523994815
+PoliceReportFiled,2,0,No,14992,97.22438391699092
+WitnessPresent,2,0,No,15333,99.43579766536965
+AgentType,2,0,External,15179,98.43709468223086
+NumberOfSuppliments,4,0,none,7047,45.70038910505836
+AddressChange_Claim,5,0,no change,14324,92.8923476005188
+NumberOfCars,5,0,1 vehicle,14316,92.84046692607004
+BasePolicy,3,0,Collision,5962,38.664072632944226
+WeekOfMonth,5,0,3,3640,23.605706874189366
+WeekOfMonthClaimed,5,0,2,3720,24.124513618677042
+Deductible,4,0,400,14838,96.22568093385215
+DriverRating,4,0,1,3944,25.577172503242544

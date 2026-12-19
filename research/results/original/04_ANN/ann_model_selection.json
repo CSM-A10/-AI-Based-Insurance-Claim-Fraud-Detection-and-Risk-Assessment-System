@@ -1,0 +1,7 @@
+{
+  "selected_ann": "ann_cost_sensitive",
+  "selection_split": "validation",
+  "primary_criterion": "highest average precision",
+  "tie_breaker": "lowest Brier score",
+  "test_results_used_for_selection": false
+}

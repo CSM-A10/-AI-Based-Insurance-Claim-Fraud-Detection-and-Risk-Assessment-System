@@ -1,0 +1,11 @@
+{
+  "observed_rows": 15420,
+  "observed_columns": 33,
+  "expected_rows": 15420,
+  "expected_columns": 33,
+  "shape_matches_reference": true,
+  "missing_expected_columns": [],
+  "extra_columns": [],
+  "column_order_matches_reference": true,
+  "source_sha256_before": "8b6aa59764ef4f8b058598d3e8f325ef3623f52f4b1cd4ef946baebb5ccfa9a6"
+}

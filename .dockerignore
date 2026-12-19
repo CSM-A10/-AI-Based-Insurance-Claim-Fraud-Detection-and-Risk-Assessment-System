@@ -1,0 +1,11 @@
+**/node_modules
+**/.next
+**/.env
+**/.env.*
+!**/.env.example
+**/__pycache__
+.git
+.venv
+frontend
+private
+release-build

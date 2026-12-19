@@ -1,0 +1,11 @@
+feature,preliminary_role,notebook_02_review_action,reason,dtype,unique_count,missing_count,duplicate_values_after_first
+PolicyNumber,Identifier,Exclude from predictive features,Record number can encode row identity or collection order.,int64,15420,0,0
+RepNumber,Possible identifier/code,Verify meaning and timing in Notebook 02,May identify a representative; assess whether it carries unstable identity information.,int64,16,0,15404
+Year,Time/context field,Verify collection and deployment period,Year can reflect temporal drift or collection artefacts.,int64,3,0,15417
+DayOfWeekClaimed,Claim timing,Verify available at prediction time,May be known only once a claim has been submitted.,object,8,0,15412
+MonthClaimed,Claim timing,Verify available at prediction time,May be known only once a claim has been submitted.,object,13,0,15407
+WeekOfMonthClaimed,Claim timing,Verify available at prediction time,May be known only once a claim has been submitted.,int64,5,0,15415
+PoliceReportFiled,Investigation-related,Verify available at prediction time,Report status may be updated after claim submission.,object,2,0,15418
+WitnessPresent,Claim-related,Verify available at prediction time,Availability depends on the operational scoring point.,object,2,0,15418
+NumberOfSuppliments,Possible post-claim field,Verify definition and timing,Supplement count may accumulate during claim handling.,object,4,0,15416
+AddressChange_Claim,Claim-related,Verify definition and timing,Dataset label alone does not establish when this information is known.,object,5,0,15415

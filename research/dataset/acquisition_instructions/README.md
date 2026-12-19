@@ -1,0 +1,5 @@
+# Lawful dataset acquisition
+
+The original repository's Week1 README and docs/data_card.md identify [Kaggle / shivamb / vehicle-claim-fraud-detection](https://www.kaggle.com/datasets/shivamb/vehicle-claim-fraud-detection) as an acquisition lead. This is a source pointer found in the existing repository, not independent verification of upstream provenance or redistribution rights. The research ZIP contains no verified dataset licence. Check the current dataset page, uploader authority and applicable terms before downloading or redistributing; obtain owner permission when necessary.
+
+Use your own authorized account and keep any Kaggle credentials outside this repository. Download fraud_oracle.csv privately, then compare SHA256 with 8b6aa59764ef4f8b058598d3e8f325ef3623f52f4b1cd4ef946baebb5ccfa9a6. A different hash is a different data version: audit it before attempting reproduction, without replacing published metrics. The original training workspace expects01_Dataset/fraud_oracle.csv. No raw CSV or row-level derived file is provided publicly.

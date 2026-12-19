@@ -1,0 +1,15 @@
+{
+  "selected_model": "xgboost_standard",
+  "selection_source": "Notebook 05 validation-selection partition",
+  "selection_criteria": "Highest validation average precision among chosen calibration methods; lower Brier score breaks a tie.",
+  "final_test_role": "Performance reporting only; no model reselection.",
+  "considerations": [
+    "Fraud recall and false-negative burden",
+    "Precision and genuine-claim investigation burden",
+    "Average precision under class imbalance",
+    "Brier score and calibration error",
+    "Operational investigation capacity",
+    "SHAP explanation stability and model complexity"
+  ],
+  "interpretation": "Different models may suit different investigation budgets. No test-set result is used to retune thresholds or select a model."
+}

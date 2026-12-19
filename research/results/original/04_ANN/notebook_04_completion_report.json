@@ -1,0 +1,272 @@
+{
+  "status": "COMPLETED_AND_VALIDATED",
+  "generated_at_utc": "2026-12-17T15:52:18.128415+00:00",
+  "project": "AI-Based Insurance Claim Fraud Detection and Risk Assessment System",
+  "experiment_ids": [
+    "ann_baseline",
+    "ann_smotenc",
+    "ann_cost_sensitive"
+  ],
+  "selected_ann_by_validation_average_precision": "ann_cost_sensitive",
+  "selection_tie_breaker": "lower validation Brier score",
+  "selected_configurations": {
+    "ann_baseline": {
+      "architecture_name": "regularized",
+      "architecture": {
+        "hidden_units": [
+          48,
+          24
+        ],
+        "dropout": 0.35,
+        "l2": 0.0005,
+        "learning_rate": 0.0005,
+        "batch_size": 256,
+        "max_epochs": 60
+      },
+      "run_seed": 43,
+      "validation_average_precision": 0.2530824838411848,
+      "validation_brier_score": 0.05003434628285025,
+      "treatment": "Original imbalanced training data; unweighted BCE"
+    },
+    "ann_smotenc": {
+      "architecture_name": "compact",
+      "architecture": {
+        "hidden_units": [
+          64,
+          32
+        ],
+        "dropout": 0.2,
+        "l2": 0.0001,
+        "learning_rate": 0.001,
+        "batch_size": 256,
+        "max_epochs": 60
+      },
+      "run_seed": 142,
+      "validation_average_precision": 0.22975780382008035,
+      "validation_brier_score": 0.08183872369467052,
+      "treatment": "SMOTENC training-only data; unweighted BCE"
+    },
+    "ann_cost_sensitive": {
+      "architecture_name": "compact",
+      "architecture": {
+        "hidden_units": [
+          64,
+          32
+        ],
+        "dropout": 0.2,
+        "l2": 0.0001,
+        "learning_rate": 0.001,
+        "batch_size": 256,
+        "max_epochs": 45
+      },
+      "positive_class_penalty": 2,
+      "negative_class_penalty": 1.0,
+      "best_epoch": 15,
+      "duration_seconds": 6.972933516000012,
+      "validation_average_precision": 0.25483315891734193,
+      "validation_brier_score": 0.05226841811566958
+    }
+  },
+  "selected_thresholds": {
+    "ann_baseline": {
+      "threshold": 0.10666708648204803,
+      "validation_f2": 0.47877591312931883,
+      "validation_true_positive": 97,
+      "validation_false_positive": 360,
+      "validation_claims_flagged": 457,
+      "rule": "Maximum validation F2 with <=20% claims flagged; ties favour more true positives, fewer false positives, then a higher threshold."
+    },
+    "ann_smotenc": {
+      "threshold": 0.1709420382976532,
+      "validation_f2": 0.4261645193260654,
+      "validation_true_positive": 86,
+      "validation_false_positive": 367,
+      "validation_claims_flagged": 453,
+      "rule": "Maximum validation F2 with <=20% claims flagged; ties favour more true positives, fewer false positives, then a higher threshold."
+    },
+    "ann_cost_sensitive": {
+      "threshold": 0.1600496619939804,
+      "validation_f2": 0.45767716535433073,
+      "validation_true_positive": 93,
+      "validation_false_positive": 367,
+      "validation_claims_flagged": 460,
+      "rule": "Maximum validation F2 with <=20% claims flagged; ties favour more true positives, fewer false positives, then a higher threshold."
+    }
+  },
+  "validation_default_metrics": [
+    {
+      "experiment": "ann_baseline",
+      "evaluation_split": "validation",
+      "threshold_kind": "default_0_5",
+      "threshold": 0.5,
+      "accuracy": 0.9399048854301773,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.8501518932048474,
+      "average_precision": 0.2530824838411848,
+      "mcc": 0.0,
+      "brier_score": 0.05003434628285025,
+      "log_loss": 0.17721937481277306,
+      "true_negative": 2174,
+      "false_positive": 0,
+      "false_negative": 139,
+      "true_positive": 0,
+      "fraud_detection_rate": 0.0,
+      "false_positive_rate": 0.0,
+      "genuine_claims_incorrectly_flagged": 0,
+      "missed_fraud_cases": 139,
+      "claims_requiring_investigation": 0,
+      "investigation_workload_fraction": 0.0
+    },
+    {
+      "experiment": "ann_smotenc",
+      "evaluation_split": "validation",
+      "threshold_kind": "default_0_5",
+      "threshold": 0.5,
+      "accuracy": 0.8910505836575876,
+      "precision": 0.2372093023255814,
+      "recall": 0.3669064748201439,
+      "f1": 0.288135593220339,
+      "roc_auc": 0.8298398999291826,
+      "average_precision": 0.22975780382008035,
+      "mcc": 0.23856586471811175,
+      "brier_score": 0.08183872369467052,
+      "log_loss": 0.27460501382746993,
+      "true_negative": 2010,
+      "false_positive": 164,
+      "false_negative": 88,
+      "true_positive": 51,
+      "fraud_detection_rate": 0.3669064748201439,
+      "false_positive_rate": 0.07543698252069918,
+      "genuine_claims_incorrectly_flagged": 164,
+      "missed_fraud_cases": 88,
+      "claims_requiring_investigation": 215,
+      "investigation_workload_fraction": 0.09295287505404237
+    },
+    {
+      "experiment": "ann_cost_sensitive",
+      "evaluation_split": "validation",
+      "threshold_kind": "default_0_5",
+      "threshold": 0.5,
+      "accuracy": 0.9386078685689581,
+      "precision": 0.43478260869565216,
+      "recall": 0.07194244604316546,
+      "f1": 0.12345679012345678,
+      "roc_auc": 0.8454991296751008,
+      "average_precision": 0.25483315891734193,
+      "mcc": 0.15799881785368303,
+      "brier_score": 0.05226841811566958,
+      "log_loss": 0.1833082767428433,
+      "true_negative": 2161,
+      "false_positive": 13,
+      "false_negative": 129,
+      "true_positive": 10,
+      "fraud_detection_rate": 0.07194244604316546,
+      "false_positive_rate": 0.005979760809567618,
+      "genuine_claims_incorrectly_flagged": 13,
+      "missed_fraud_cases": 129,
+      "claims_requiring_investigation": 23,
+      "investigation_workload_fraction": 0.009943795936013834
+    }
+  ],
+  "final_test_default_metrics": [
+    {
+      "experiment": "ann_baseline",
+      "evaluation_split": "test",
+      "threshold_kind": "default_0_5",
+      "threshold": 0.5,
+      "accuracy": 0.9412019022913964,
+      "precision": 1.0,
+      "recall": 0.014492753623188406,
+      "f1": 0.02857142857142857,
+      "roc_auc": 0.8179743461602533,
+      "average_precision": 0.21228836934986792,
+      "mcc": 0.11678985319707515,
+      "brier_score": 0.051643034080286025,
+      "log_loss": 0.18965732151959844,
+      "true_negative": 2175,
+      "false_positive": 0,
+      "false_negative": 136,
+      "true_positive": 2,
+      "fraud_detection_rate": 0.014492753623188406,
+      "false_positive_rate": 0.0,
+      "genuine_claims_incorrectly_flagged": 0,
+      "missed_fraud_cases": 136,
+      "claims_requiring_investigation": 2,
+      "investigation_workload_fraction": 0.0008646779074794639
+    },
+    {
+      "experiment": "ann_smotenc",
+      "evaluation_split": "test",
+      "threshold_kind": "default_0_5",
+      "threshold": 0.5,
+      "accuracy": 0.8858625162127107,
+      "precision": 0.2,
+      "recall": 0.30434782608695654,
+      "f1": 0.2413793103448276,
+      "roc_auc": 0.7998534066300182,
+      "average_precision": 0.2041896778789148,
+      "mcc": 0.1872273768541712,
+      "brier_score": 0.08654083225720563,
+      "log_loss": 0.3026930718527756,
+      "true_negative": 2007,
+      "false_positive": 168,
+      "false_negative": 96,
+      "true_positive": 42,
+      "fraud_detection_rate": 0.30434782608695654,
+      "false_positive_rate": 0.07724137931034483,
+      "genuine_claims_incorrectly_flagged": 168,
+      "missed_fraud_cases": 96,
+      "claims_requiring_investigation": 210,
+      "investigation_workload_fraction": 0.0907911802853437
+    },
+    {
+      "experiment": "ann_cost_sensitive",
+      "evaluation_split": "test",
+      "threshold_kind": "default_0_5",
+      "threshold": 0.5,
+      "accuracy": 0.9342844790315608,
+      "precision": 0.18181818181818182,
+      "recall": 0.028985507246376812,
+      "f1": 0.05,
+      "roc_auc": 0.8050108279193737,
+      "average_precision": 0.17289392898503433,
+      "mcc": 0.050537987882123055,
+      "brier_score": 0.05544839022796922,
+      "log_loss": 0.19949417701686661,
+      "true_negative": 2157,
+      "false_positive": 18,
+      "false_negative": 134,
+      "true_positive": 4,
+      "fraud_detection_rate": 0.028985507246376812,
+      "false_positive_rate": 0.008275862068965517,
+      "genuine_claims_incorrectly_flagged": 18,
+      "missed_fraud_cases": 134,
+      "claims_requiring_investigation": 22,
+      "investigation_workload_fraction": 0.009511456982274102
+    }
+  ],
+  "model_paths": {
+    "ann_baseline": "/content/drive/MyDrive/Insurance_Fraud_Detection/04_Models/ANN/ann_baseline.keras",
+    "ann_smotenc": "/content/drive/MyDrive/Insurance_Fraud_Detection/04_Models/ANN/ann_smotenc.keras",
+    "ann_cost_sensitive": "/content/drive/MyDrive/Insurance_Fraud_Detection/04_Models/ANN/ann_cost_sensitive.keras"
+  },
+  "traditional_comparison_path": "/content/drive/MyDrive/Insurance_Fraud_Detection/07_Results_Reports/04_ANN/ann_vs_traditional_ml_final_test.csv",
+  "checks": {
+    "exactly_three_primary_ann_experiments": true,
+    "same_inherited_feature_schema": true,
+    "validation_and_test_not_oversampled": true,
+    "three_validation_thresholds_fixed": true,
+    "all_three_test_results_present": true,
+    "four_traditional_results_loaded": true,
+    "canonical_dataset_contents_unchanged": true,
+    "model_files_saved": true,
+    "reports_saved": true,
+    "figures_saved": true
+  },
+  "missing_models": [],
+  "missing_reports": [],
+  "interpretation": "The validation AP leader is the selected ANN. Final test results report held-out performance and were not used to revise model or threshold choices. Predicted risk supports human review, not automatic denial.",
+  "notebook_05_readiness": "Saved models, probabilities, thresholds and split references are available for calibration and risk assessment."
+}

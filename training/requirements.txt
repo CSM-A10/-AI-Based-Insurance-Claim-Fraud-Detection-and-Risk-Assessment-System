@@ -1,0 +1,9 @@
+# Historical Notebook 04 environment; not the backend inference lock.
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+imbalanced-learn==0.14.2
+tensorflow==2.21.0
+matplotlib==3.10.0
+seaborn==0.13.2
+# Additional notebook-specific versions are recorded in research/results/original/**/environment*.json.

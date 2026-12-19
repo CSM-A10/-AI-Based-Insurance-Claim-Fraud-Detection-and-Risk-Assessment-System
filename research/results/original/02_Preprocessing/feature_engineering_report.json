@@ -1,0 +1,31 @@
+{
+  "engineered_features": [
+    {
+      "feature": "ClaimReportedSameNamedMonth",
+      "source_columns": [
+        "Month",
+        "MonthClaimed"
+      ],
+      "definition": "Yes when normalized accident and claimed month names match; No otherwise; missing when either source is missing.",
+      "reason": "A limited claim-timing indicator available at claim submission.",
+      "limitation": "Same named month is not an elapsed-time measure and may span different years."
+    }
+  ],
+  "considered_but_not_created": [
+    {
+      "idea": "Exact accident-to-claim delay",
+      "reason": "Month labels alone do not identify dates or years reliably."
+    },
+    {
+      "idea": "Vehicle age arithmetic",
+      "reason": "AgeOfVehicle appears as categories; exact numerical age is not established."
+    },
+    {
+      "idea": "Historical-claims count",
+      "reason": "PastNumberOfClaims coding must be verified before deriving a numeric count."
+    }
+  ],
+  "original_predictor_count": 29,
+  "predictor_count_after_engineering": 30,
+  "prediction_time_assumption": "Initial claim submission"
+}

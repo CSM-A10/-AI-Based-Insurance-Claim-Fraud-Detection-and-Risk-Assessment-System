@@ -1,0 +1,15 @@
+{
+  "name": "Automobile insurance fraud dataset",
+  "canonical_file": "/content/drive/MyDrive/Insurance_Fraud_Detection/01_Dataset/fraud_oracle.csv",
+  "rows": 15420,
+  "columns": 33,
+  "target_counts": {
+    "0": 14497,
+    "1": 923
+  },
+  "sha256": "8b6aa59764ef4f8b058598d3e8f325ef3623f52f4b1cd4ef946baebb5ccfa9a6",
+  "historical_period": "Approximately 1994\u20131996 per project context; verify against original dataset provenance.",
+  "target": "FraudFound_P: 0 genuine, 1 reported fraud",
+  "identifier_exclusion": "PolicyNumber",
+  "limitation": "Historical claims may not represent current insurance practice or fraud patterns."
+}

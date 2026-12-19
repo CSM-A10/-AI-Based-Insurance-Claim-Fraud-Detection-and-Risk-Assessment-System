@@ -1,0 +1,17 @@
+experiment,evaluation_split,budget_fraction,claims_to_investigate,fraud_captured,fraud_capture_fraction,genuine_claims_investigated
+logistic_regression,validation,0.01,24,5,0.03597122302158273,19
+logistic_regression,validation,0.05,116,20,0.14388489208633093,96
+logistic_regression,validation,0.1,232,46,0.33093525179856115,186
+logistic_regression,validation,0.2,463,80,0.5755395683453237,383
+random_forest,validation,0.01,24,7,0.050359712230215826,17
+random_forest,validation,0.05,116,34,0.2446043165467626,82
+random_forest,validation,0.1,232,57,0.41007194244604317,175
+random_forest,validation,0.2,463,91,0.6546762589928058,372
+xgboost_standard,validation,0.01,24,15,0.1079136690647482,9
+xgboost_standard,validation,0.05,116,31,0.22302158273381295,85
+xgboost_standard,validation,0.1,232,66,0.4748201438848921,166
+xgboost_standard,validation,0.2,463,97,0.697841726618705,366
+xgboost_class_weighted,validation,0.01,24,14,0.10071942446043165,10
+xgboost_class_weighted,validation,0.05,116,36,0.2589928057553957,80
+xgboost_class_weighted,validation,0.1,232,66,0.4748201438848921,166
+xgboost_class_weighted,validation,0.2,463,101,0.7266187050359713,362

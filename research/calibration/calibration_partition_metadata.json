@@ -1,0 +1,14 @@
+{
+  "seed": 42,
+  "fit_rows": 1156,
+  "selection_rows": 1157,
+  "probability_sources": {
+    "logistic_regression": "saved aligned validation predictions",
+    "random_forest": "saved aligned validation predictions",
+    "xgboost_standard": "saved aligned validation predictions",
+    "xgboost_class_weighted": "saved aligned validation predictions",
+    "ann_baseline": "loaded model prediction",
+    "ann_smotenc": "loaded model prediction",
+    "ann_cost_sensitive": "loaded model prediction"
+  }
+}

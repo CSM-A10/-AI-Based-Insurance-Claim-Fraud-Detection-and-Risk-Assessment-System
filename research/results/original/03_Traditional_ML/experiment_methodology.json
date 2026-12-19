@@ -1,0 +1,16 @@
+{
+  "primary_selection_metric": "validation average precision",
+  "selection_tie_breaker": "lower validation Brier score",
+  "default_threshold": 0.5,
+  "validation_threshold_rule": "Maximum validation F2 subject to <=20% investigation workload",
+  "investigation_budget_fractions": [
+    0.01,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "training_data": "Original, unresampled Notebook 02 training split",
+  "validation_data": "Unchanged Notebook 02 validation split",
+  "test_data": "Held out until the final evaluation cell",
+  "random_seed": 42
+}

@@ -1,0 +1,38 @@
+{
+  "architecture_candidates": {
+    "compact": {
+      "hidden_units": [
+        64,
+        32
+      ],
+      "dropout": 0.2,
+      "l2": 0.0001,
+      "learning_rate": 0.001,
+      "batch_size": 256,
+      "max_epochs": 60
+    },
+    "regularized": {
+      "hidden_units": [
+        48,
+        24
+      ],
+      "dropout": 0.35,
+      "l2": 0.0005,
+      "learning_rate": 0.0005,
+      "batch_size": 256,
+      "max_epochs": 60
+    }
+  },
+  "candidate_selection": "Highest validation average precision after restoring the lowest validation-loss epoch; lower validation Brier score breaks an exact tie.",
+  "early_stopping_monitor": "validation loss",
+  "early_stopping_patience": 8,
+  "learning_rate_reduction_patience": 4,
+  "learning_rate_reduction_factor": 0.5,
+  "checkpoint_monitor": "validation loss",
+  "random_seed": 42,
+  "primary_experiments": [
+    "ann_baseline",
+    "ann_smotenc",
+    "ann_cost_sensitive"
+  ]
+}

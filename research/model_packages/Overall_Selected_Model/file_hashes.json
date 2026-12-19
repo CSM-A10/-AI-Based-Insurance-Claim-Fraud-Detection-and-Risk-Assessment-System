@@ -1,0 +1,8 @@
+{
+  "xgboost_standard.joblib": "6eeff89596b4f3528235525a60a2121c4ba720b3a8a26087695c775e340b66ac",
+  "preprocessor.joblib": "8f7f2b7f0b682af013ec8adafc480e27e3a0d0fb6203141ee2ec925dfbf72ba5",
+  "inference_pipeline.py": "62a7bd2490e0233316b5a06940040abcfdd72b49944029037337cb3b16d38732",
+  "package_metadata.json": "bdd531c4a109e2796580a0f6287230df47ec93f9d742927357842535e4e1d347",
+  "requirements.txt": "f31e9108c7d93c98cca8dc47937481763873e4faae551311a2f0f3d49175b601",
+  "INFERENCE_INSTRUCTIONS.txt": "d82701a2233dacc5ad4ce30a3c756630e146987ea8e0c013af17c02c0ce1d55a"
+}

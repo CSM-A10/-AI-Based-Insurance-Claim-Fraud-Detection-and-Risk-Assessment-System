@@ -1,0 +1,10 @@
+{
+  "created_utc": "2026-12-17T15:59:06.400047+00:00",
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scikit_learn": "1.6.1",
+  "tensorflow": "2.21.0",
+  "seed": 42,
+  "dataset": "/content/drive/MyDrive/Insurance_Fraud_Detection/01_Dataset/fraud_oracle.csv"
+}

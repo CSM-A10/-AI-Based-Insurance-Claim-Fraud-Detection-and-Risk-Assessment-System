@@ -1,0 +1,58 @@
+{
+  "numeric_columns": [
+    "Age",
+    "Deductible"
+  ],
+  "categorical_columns": [
+    "Month",
+    "WeekOfMonth",
+    "DayOfWeek",
+    "Make",
+    "AccidentArea",
+    "DayOfWeekClaimed",
+    "MonthClaimed",
+    "WeekOfMonthClaimed",
+    "Sex",
+    "MaritalStatus",
+    "Fault",
+    "PolicyType",
+    "VehicleCategory",
+    "VehiclePrice",
+    "DriverRating",
+    "Days_Policy_Accident",
+    "Days_Policy_Claim",
+    "PastNumberOfClaims",
+    "AgeOfVehicle",
+    "AgeOfPolicyHolder",
+    "PoliceReportFiled",
+    "WitnessPresent",
+    "AgentType",
+    "AddressChange_Claim",
+    "NumberOfCars",
+    "Year",
+    "BasePolicy"
+  ],
+  "binary_observed_columns": [
+    "AccidentArea",
+    "Sex",
+    "Fault",
+    "PoliceReportFiled",
+    "WitnessPresent",
+    "AgentType"
+  ],
+  "ordinal_columns": [],
+  "identifier_exclusions": [
+    "PolicyNumber",
+    "RepNumber"
+  ],
+  "potential_timing_review_fields": [
+    "DayOfWeekClaimed",
+    "MonthClaimed",
+    "WeekOfMonthClaimed",
+    "Days_Policy_Claim",
+    "PoliceReportFiled",
+    "WitnessPresent",
+    "AddressChange_Claim",
+    "Year"
+  ]
+}

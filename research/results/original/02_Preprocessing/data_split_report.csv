@@ -1,0 +1,4 @@
+split,records,fraction_of_dataset,genuine_count,fraud_count,fraud_percent
+train,10794,0.7,10148,646,5.984806373911432
+validation,2313,0.15,2174,139,6.009511456982274
+test,2313,0.15,2175,138,5.966277561608301

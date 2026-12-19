@@ -1,0 +1,13 @@
+{
+  "default_threshold": 0.5,
+  "selected_threshold_source": "validation labels only",
+  "selected_threshold_rule": "Maximum F2 with at most 20% claims flagged",
+  "investigation_budgets": [
+    0.01,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "model_selection_metric": "validation average precision",
+  "test_set_used_for_selection": false
+}

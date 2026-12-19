@@ -1,0 +1,11 @@
+# Interactive 3D experience
+
+The automobile, shield, wheels, lamps, glass cabin, trim and scan plane are original procedural geometry authored in `Vehicle.tsx`. This is a stylized premium vehicle representation rather than a downloaded photorealistic GLB. It uses no external asset URL, training image or proprietary car design asset. The procedural work and original shield logo fall under the repository's existing MIT license. Three.js, React Three Fiber and Drei are dependency-provided rendering tools; Lucide provides interface icons. No third-party model attribution is required.
+
+The scene uses metallic materials, clearcoat, glass-like cabin/shield surfaces, studio Lightformers, directional light and a cached contact shadow. OrbitControls supports dragging and bounded zoom with a constrained camera angle. Slow rotation stops for reduced-motion preference, when the scene is outside the viewport, when the tab is hidden, or when the user pauses it. A Static view control replaces the WebGL scene with the local illustration for lower-powered devices. A clickable mesh marker and an accessible external information control explain the scene's role.
+
+A translucent scan plane moves across the vehicle during real pending inference. The login scene also uses the scan as a decorative introduction. It never generates a risk score. The assessment screen animates the actual backend result and retains the exact probability and threshold in its record.
+
+The WebGL bundle is dynamically loaded. Pixel ratio is capped at 1.5, geometry is modest, no textures are downloaded, and no post-processing stack runs. Only one vehicle scene is mounted per active screen. If WebGL is unavailable or the scene throws a render error, a local SVG vehicle/shield illustration preserves the layout and workflow. The non-WebGL path is covered by browser tests. Software WebGL is used only for automated test environments when needed.
+
+This phase includes mouse/touch orbit and zoom, scene pause, scanning, object materials and interactive assessment information. It does not claim physical vehicle simulation or a licensed photorealistic production vehicle asset. Cross-device GPU capacity remains a Phase 3 validation item.

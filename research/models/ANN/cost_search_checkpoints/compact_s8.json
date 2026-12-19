@@ -1,0 +1,17 @@
+{
+  "seed": 42,
+  "penalty": 8,
+  "configuration": {
+    "hidden_units": [
+      64,
+      32
+    ],
+    "dropout": 0.2,
+    "l2": 0.0001,
+    "learning_rate": 0.001,
+    "batch_size": 256,
+    "max_epochs": 45
+  },
+  "duration_seconds": 6.398377114999903,
+  "best_epoch": 15
+}

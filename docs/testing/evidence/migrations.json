@@ -1,0 +1,22 @@
+{
+  "fresh_upgrade": "pass",
+  "disposable_downgrade": "pass",
+  "reupgrade": "pass",
+  "revision": "002",
+  "tables": [
+    "alembic_version",
+    "predictions",
+    "model_metadata",
+    "explanations",
+    "investigation_history",
+    "risk_assessments",
+    "roles",
+    "users",
+    "audit_logs",
+    "claims",
+    "sessions",
+    "investigations",
+    "idempotency_keys"
+  ],
+  "roles": 3
+}

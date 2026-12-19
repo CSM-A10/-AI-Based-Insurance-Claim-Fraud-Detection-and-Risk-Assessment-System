@@ -1,0 +1,217 @@
+{
+  "status": "PREPROCESSING_VALIDATED_WITH_DOMAIN_REVIEW_PENDING",
+  "generated_at_utc": "2026-12-17T10:40:45.039495+00:00",
+  "original_dataset_shape": [
+    15420,
+    33
+  ],
+  "raw_predictor_count": 29,
+  "predictor_count_after_engineering": 30,
+  "model_feature_count_after_encoding": 157,
+  "numeric_feature_count": 2,
+  "categorical_feature_count": 28,
+  "excluded_columns": {
+    "FraudFound_P": "Outcome label; never a predictor.",
+    "PolicyNumber": "Policy identifier; never a predictor.",
+    "RepNumber": "Representative identifier/code; excluded to avoid identity-based shortcuts.",
+    "NumberOfSuppliments": "Potentially accumulated after initial claim submission; excluded pending timing verification."
+  },
+  "engineered_features": [
+    {
+      "feature": "ClaimReportedSameNamedMonth",
+      "source_columns": [
+        "Month",
+        "MonthClaimed"
+      ],
+      "definition": "Yes when normalized accident and claimed month names match; No otherwise; missing when either source is missing.",
+      "reason": "A limited claim-timing indicator available at claim submission.",
+      "limitation": "Same named month is not an elapsed-time measure and may span different years."
+    }
+  ],
+  "split_report": [
+    {
+      "split": "train",
+      "records": 10794,
+      "fraction_of_dataset": 0.7,
+      "genuine_count": 10148,
+      "fraud_count": 646,
+      "fraud_percent": 5.984806373911432
+    },
+    {
+      "split": "validation",
+      "records": 2313,
+      "fraction_of_dataset": 0.15,
+      "genuine_count": 2174,
+      "fraud_count": 139,
+      "fraud_percent": 6.009511456982274
+    },
+    {
+      "split": "test",
+      "records": 2313,
+      "fraction_of_dataset": 0.15,
+      "genuine_count": 2175,
+      "fraud_count": 138,
+      "fraud_percent": 5.966277561608301
+    }
+  ],
+  "preprocessing_configuration": {
+    "fit_split": "train only",
+    "numeric_columns": [
+      "Age",
+      "Deductible"
+    ],
+    "numeric_imputation": "training median",
+    "numeric_scaling": "StandardScaler fitted on training data",
+    "categorical_columns": [
+      "Month",
+      "WeekOfMonth",
+      "DayOfWeek",
+      "Make",
+      "AccidentArea",
+      "DayOfWeekClaimed",
+      "MonthClaimed",
+      "WeekOfMonthClaimed",
+      "Sex",
+      "MaritalStatus",
+      "Fault",
+      "PolicyType",
+      "VehicleCategory",
+      "VehiclePrice",
+      "DriverRating",
+      "Days_Policy_Accident",
+      "Days_Policy_Claim",
+      "PastNumberOfClaims",
+      "AgeOfVehicle",
+      "AgeOfPolicyHolder",
+      "PoliceReportFiled",
+      "WitnessPresent",
+      "AgentType",
+      "AddressChange_Claim",
+      "NumberOfCars",
+      "Year",
+      "BasePolicy",
+      "ClaimReportedSameNamedMonth"
+    ],
+    "categorical_imputation": "training most frequent",
+    "categorical_encoding": "OneHotEncoder(handle_unknown='ignore')",
+    "ordinal_columns": [],
+    "input_feature_count": 30,
+    "output_feature_count": 157
+  },
+  "smotenc_configuration_and_distribution": {
+    "applied_to": "training split only",
+    "baseline_train_rows": 10794,
+    "resampled_train_rows": 20296,
+    "class_counts_before": {
+      "0": 10148,
+      "1": 646
+    },
+    "class_counts_after": {
+      "0": 10148,
+      "1": 10148
+    },
+    "categorical_feature_indices": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "numeric_columns": [
+      "Age",
+      "Deductible"
+    ],
+    "categorical_columns": [
+      "Month",
+      "WeekOfMonth",
+      "DayOfWeek",
+      "Make",
+      "AccidentArea",
+      "DayOfWeekClaimed",
+      "MonthClaimed",
+      "WeekOfMonthClaimed",
+      "Sex",
+      "MaritalStatus",
+      "Fault",
+      "PolicyType",
+      "VehicleCategory",
+      "VehiclePrice",
+      "DriverRating",
+      "Days_Policy_Accident",
+      "Days_Policy_Claim",
+      "PastNumberOfClaims",
+      "AgeOfVehicle",
+      "AgeOfPolicyHolder",
+      "PoliceReportFiled",
+      "WitnessPresent",
+      "AgentType",
+      "AddressChange_Claim",
+      "NumberOfCars",
+      "Year",
+      "BasePolicy",
+      "ClaimReportedSameNamedMonth"
+    ],
+    "k_neighbors": 5,
+    "random_seed": 42,
+    "separate_from_cost_sensitive_experiment": true
+  },
+  "validation_status": "PASSED",
+  "unresolved_methodology_review": [
+    "Confirm availability of provisionally retained claim-related fields at initial claim submission.",
+    "Confirm domain meanings of categorical codes and any unknown or special values."
+  ],
+  "artifact_directory": "/content/drive/MyDrive/Insurance_Fraud_Detection/03_Preprocessing",
+  "report_directory": "/content/drive/MyDrive/Insurance_Fraud_Detection/07_Results_Reports/02_Preprocessing",
+  "saved_artifacts": [
+    "/content/drive/MyDrive/Insurance_Fraud_Detection/03_Preprocessing/feature_groups.json",
+    "/content/drive/MyDrive/Insurance_Fraud_Detection/03_Preprocessing/model_feature_metadata.csv",
+    "/content/drive/MyDrive/Insurance_Fraud_Detection/03_Preprocessing/model_feature_names.json",
+    "/content/drive/MyDrive/Insurance_Fraud_Detection/03_Preprocessing/model_ready_splits.npz",
+    "/content/drive/MyDrive/Insurance_Fraud_Detection/03_Preprocessing/preprocessor.joblib",
+    "/content/drive/MyDrive/Insurance_Fraud_Detection/03_Preprocessing/smotenc_training_artifacts.joblib",
+    "/content/drive/MyDrive/Insurance_Fraud_Detection/03_Preprocessing/smotenc_training_only.npz",
+    "/content/drive/MyDrive/Insurance_Fraud_Detection/03_Preprocessing/split_manifest.csv",
+    "/content/drive/MyDrive/Insurance_Fraud_Detection/03_Preprocessing/split_metadata.json",
+    "/content/drive/MyDrive/Insurance_Fraud_Detection/03_Preprocessing/test_raw_split.csv",
+    "/content/drive/MyDrive/Insurance_Fraud_Detection/03_Preprocessing/train_raw_split.csv",
+    "/content/drive/MyDrive/Insurance_Fraud_Detection/03_Preprocessing/validation_raw_split.csv"
+  ],
+  "saved_reports": [
+    "/content/drive/MyDrive/Insurance_Fraud_Detection/07_Results_Reports/02_Preprocessing/data_quality_overview.json",
+    "/content/drive/MyDrive/Insurance_Fraud_Detection/07_Results_Reports/02_Preprocessing/data_split_report.csv",
+    "/content/drive/MyDrive/Insurance_Fraud_Detection/07_Results_Reports/02_Preprocessing/dataset_structure_report.json",
+    "/content/drive/MyDrive/Insurance_Fraud_Detection/07_Results_Reports/02_Preprocessing/encoding_scaling_report.json",
+    "/content/drive/MyDrive/Insurance_Fraud_Detection/07_Results_Reports/02_Preprocessing/environment_versions.json",
+    "/content/drive/MyDrive/Insurance_Fraud_Detection/07_Results_Reports/02_Preprocessing/feature_classification_report.csv",
+    "/content/drive/MyDrive/Insurance_Fraud_Detection/07_Results_Reports/02_Preprocessing/feature_decisions.csv",
+    "/content/drive/MyDrive/Insurance_Fraud_Detection/07_Results_Reports/02_Preprocessing/feature_engineering_report.json",
+    "/content/drive/MyDrive/Insurance_Fraud_Detection/07_Results_Reports/02_Preprocessing/feature_exclusions.json",
+    "/content/drive/MyDrive/Insurance_Fraud_Detection/07_Results_Reports/02_Preprocessing/missing_value_and_type_report.csv",
+    "/content/drive/MyDrive/Insurance_Fraud_Detection/07_Results_Reports/02_Preprocessing/missing_value_report.csv",
+    "/content/drive/MyDrive/Insurance_Fraud_Detection/07_Results_Reports/02_Preprocessing/smotenc_report.json"
+  ],
+  "research_boundary": "The test split was transformed and saved but was not used to fit preprocessing, perform oversampling, select models or tune thresholds."
+}

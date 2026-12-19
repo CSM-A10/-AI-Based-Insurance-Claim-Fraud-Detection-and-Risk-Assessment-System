@@ -1,0 +1,12 @@
+{
+  "status": "validation_selected",
+  "model_id": "xgboost_standard",
+  "calibration_method": "original",
+  "threshold_strategy": "recall_with_20pct_workload_cap",
+  "threshold": 0.11645477,
+  "validation_average_precision": 0.3603324892611989,
+  "validation_brier_score": 0.047080201922412,
+  "criterion": "Highest calibration-selection validation average precision; lower Brier breaks a tie.",
+  "test_metrics_used_for_selection": false,
+  "trade_off": "A 20% investigation workload cap bounds the recall-oriented decision rule."
+}

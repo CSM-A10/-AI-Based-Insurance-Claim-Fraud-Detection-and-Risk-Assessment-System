@@ -1,0 +1,358 @@
+{
+  "status": "COMPLETED_AND_VALIDATED",
+  "created_utc": "2026-12-17T16:03:02.429983+00:00",
+  "models": [
+    "logistic_regression",
+    "random_forest",
+    "xgboost_standard",
+    "xgboost_class_weighted",
+    "ann_baseline",
+    "ann_smotenc",
+    "ann_cost_sensitive"
+  ],
+  "selected_calibration_methods": {
+    "logistic_regression": "platt",
+    "random_forest": "platt",
+    "xgboost_standard": "original",
+    "xgboost_class_weighted": "platt",
+    "ann_baseline": "original",
+    "ann_smotenc": "platt",
+    "ann_cost_sensitive": "platt"
+  },
+  "risk_model": "xgboost_standard",
+  "risk_score": "Calibrated_Fraud_Probability \u00d7 100",
+  "risk_categories": [
+    {
+      "category": "Low",
+      "claims": 2272
+    },
+    {
+      "category": "Medium",
+      "claims": 36
+    },
+    {
+      "category": "High",
+      "claims": 5
+    },
+    {
+      "category": "Critical",
+      "claims": 0
+    }
+  ],
+  "selected_thresholds": {
+    "logistic_regression": {
+      "default_0_5": 0.5,
+      "f1_max": 0.11023473867138273,
+      "recall_with_20pct_workload_cap": 0.11167780040322774,
+      "precision_with_10pct_recall_floor": 0.18125665198999347,
+      "top_10pct_budget": 0.13961936092986876
+    },
+    "random_forest": {
+      "default_0_5": 0.5,
+      "f1_max": 0.13991599817130235,
+      "recall_with_20pct_workload_cap": 0.13771504216514868,
+      "precision_with_10pct_recall_floor": 0.2886817198104516,
+      "top_10pct_budget": 0.16773624224804148
+    },
+    "xgboost_standard": {
+      "default_0_5": 0.5,
+      "f1_max": 0.16478243,
+      "recall_with_20pct_workload_cap": 0.11645477,
+      "precision_with_10pct_recall_floor": 0.38168508,
+      "top_10pct_budget": 0.1783624
+    },
+    "xgboost_class_weighted": {
+      "default_0_5": 0.5,
+      "f1_max": 0.19792561300604514,
+      "recall_with_20pct_workload_cap": 0.1337736810669284,
+      "precision_with_10pct_recall_floor": 0.39690245575700517,
+      "top_10pct_budget": 0.19542220023949383
+    },
+    "ann_baseline": {
+      "default_0_5": 0.5,
+      "f1_max": 0.10666708648204803,
+      "recall_with_20pct_workload_cap": 0.11145204305648804,
+      "precision_with_10pct_recall_floor": 0.3684203028678894,
+      "top_10pct_budget": 0.1828843355178833
+    },
+    "ann_smotenc": {
+      "default_0_5": 0.5,
+      "f1_max": 0.1771122601688424,
+      "recall_with_20pct_workload_cap": 0.10627641660940343,
+      "precision_with_10pct_recall_floor": 0.3149491815830018,
+      "top_10pct_budget": 0.16604765562890458
+    },
+    "ann_cost_sensitive": {
+      "default_0_5": 0.5,
+      "f1_max": 0.11951283899891867,
+      "recall_with_20pct_workload_cap": 0.12340949170261721,
+      "precision_with_10pct_recall_floor": 0.3187491858837421,
+      "top_10pct_budget": 0.17661979389966642
+    }
+  },
+  "calibration_comparison": [
+    {
+      "model": "logistic_regression",
+      "method": "original",
+      "split": "test",
+      "brier_score": 0.19277779954459698,
+      "log_loss": 0.5506538903327871,
+      "ece_10_equal_width": 0.27860051954490006,
+      "mean_predicted_probability": 0.33826329516098314,
+      "observed_fraud_frequency": 0.05966277561608301,
+      "roc_auc": 0.7729068798933867,
+      "average_precision": 0.12888085208046476
+    },
+    {
+      "model": "logistic_regression",
+      "method": "platt",
+      "split": "test",
+      "brier_score": 0.05574399637571582,
+      "log_loss": 0.2007053527369758,
+      "ece_10_equal_width": 0.01033744654216657,
+      "mean_predicted_probability": 0.06079484588943951,
+      "observed_fraud_frequency": 0.05966277561608301,
+      "roc_auc": 0.7729068798933867,
+      "average_precision": 0.12888085208046476
+    },
+    {
+      "model": "logistic_regression",
+      "method": "isotonic",
+      "split": "test",
+      "brier_score": 0.055041546654184405,
+      "log_loss": 0.25252292457021014,
+      "ece_10_equal_width": 0.015843163283150996,
+      "mean_predicted_probability": 0.06183100267847704,
+      "observed_fraud_frequency": 0.05966277561608301,
+      "roc_auc": 0.7681892387139764,
+      "average_precision": 0.127733457093637
+    },
+    {
+      "model": "random_forest",
+      "method": "original",
+      "split": "test",
+      "brier_score": 0.12870307025311986,
+      "log_loss": 0.3852864956662211,
+      "ece_10_equal_width": 0.2213835682613341,
+      "mean_predicted_probability": 0.280725596049344,
+      "observed_fraud_frequency": 0.05966277561608301,
+      "roc_auc": 0.8079227053140096,
+      "average_precision": 0.21989241345048105
+    },
+    {
+      "model": "random_forest",
+      "method": "platt",
+      "split": "test",
+      "brier_score": 0.05118048173115217,
+      "log_loss": 0.18706620919395645,
+      "ece_10_equal_width": 0.005313064171081919,
+      "mean_predicted_probability": 0.06198261936190086,
+      "observed_fraud_frequency": 0.05966277561608301,
+      "roc_auc": 0.8079227053140096,
+      "average_precision": 0.21989241345048105
+    },
+    {
+      "model": "random_forest",
+      "method": "isotonic",
+      "split": "test",
+      "brier_score": 0.05155353800450726,
+      "log_loss": 0.21770502967594418,
+      "ece_10_equal_width": 0.012003108900804622,
+      "mean_predicted_probability": 0.06300416177923387,
+      "observed_fraud_frequency": 0.05966277561608301,
+      "roc_auc": 0.8090654672663669,
+      "average_precision": 0.20033198383635242
+    },
+    {
+      "model": "xgboost_standard",
+      "method": "original",
+      "split": "test",
+      "brier_score": 0.0494122853773174,
+      "log_loss": 0.17562715054392986,
+      "ece_10_equal_width": 0.005394286458799575,
+      "mean_predicted_probability": 0.05766166907510341,
+      "observed_fraud_frequency": 0.05966277561608301,
+      "roc_auc": 0.8490521405963686,
+      "average_precision": 0.2632234402430661
+    },
+    {
+      "model": "xgboost_standard",
+      "method": "platt",
+      "split": "test",
+      "brier_score": 0.049586699058491016,
+      "log_loss": 0.1762771524518831,
+      "ece_10_equal_width": 0.00789172519796422,
+      "mean_predicted_probability": 0.05941974094878956,
+      "observed_fraud_frequency": 0.05966277561608301,
+      "roc_auc": 0.8490521405963686,
+      "average_precision": 0.2632234402430661
+    },
+    {
+      "model": "xgboost_standard",
+      "method": "isotonic",
+      "split": "test",
+      "brier_score": 0.049824570808697365,
+      "log_loss": 0.19022152827498373,
+      "ece_10_equal_width": 0.01075734822843984,
+      "mean_predicted_probability": 0.06022547488732364,
+      "observed_fraud_frequency": 0.05966277561608301,
+      "roc_auc": 0.8436714975845411,
+      "average_precision": 0.24861786882268375
+    },
+    {
+      "model": "xgboost_class_weighted",
+      "method": "original",
+      "split": "test",
+      "brier_score": 0.12827501558023666,
+      "log_loss": 0.3668796606102162,
+      "ece_10_equal_width": 0.19381685269525878,
+      "mean_predicted_probability": 0.25324174176747416,
+      "observed_fraud_frequency": 0.05966277561608301,
+      "roc_auc": 0.8441412627019824,
+      "average_precision": 0.26231596098319854
+    },
+    {
+      "model": "xgboost_class_weighted",
+      "method": "platt",
+      "split": "test",
+      "brier_score": 0.049651049013585385,
+      "log_loss": 0.17711880723304135,
+      "ece_10_equal_width": 0.00939419783417779,
+      "mean_predicted_probability": 0.05943302600607759,
+      "observed_fraud_frequency": 0.05966277561608301,
+      "roc_auc": 0.8441412627019824,
+      "average_precision": 0.26231596098319854
+    },
+    {
+      "model": "xgboost_class_weighted",
+      "method": "isotonic",
+      "split": "test",
+      "brier_score": 0.04964465657650141,
+      "log_loss": 0.19091931335916176,
+      "ece_10_equal_width": 0.012985825082958662,
+      "mean_predicted_probability": 0.05842186700387019,
+      "observed_fraud_frequency": 0.05966277561608301,
+      "roc_auc": 0.8373080126603365,
+      "average_precision": 0.23251984194114536
+    },
+    {
+      "model": "ann_baseline",
+      "method": "original",
+      "split": "test",
+      "brier_score": 0.051643034080286025,
+      "log_loss": 0.18965732151959844,
+      "ece_10_equal_width": 0.014066447916340865,
+      "mean_predicted_probability": 0.052466133522679446,
+      "observed_fraud_frequency": 0.05966277561608301,
+      "roc_auc": 0.8179743461602533,
+      "average_precision": 0.21228836934986792
+    },
+    {
+      "model": "ann_baseline",
+      "method": "platt",
+      "split": "test",
+      "brier_score": 0.05140714321391581,
+      "log_loss": 0.18568310612341396,
+      "ece_10_equal_width": 0.011997695003652853,
+      "mean_predicted_probability": 0.06152637720361003,
+      "observed_fraud_frequency": 0.05966277561608301,
+      "roc_auc": 0.8179743461602533,
+      "average_precision": 0.21228836934986792
+    },
+    {
+      "model": "ann_baseline",
+      "method": "isotonic",
+      "split": "test",
+      "brier_score": 0.05144682751591026,
+      "log_loss": 0.19577760476988962,
+      "ece_10_equal_width": 0.013353452171955993,
+      "mean_predicted_probability": 0.060963785577210786,
+      "observed_fraud_frequency": 0.05966277561608301,
+      "roc_auc": 0.8144810927869399,
+      "average_precision": 0.1829479578996424
+    },
+    {
+      "model": "ann_smotenc",
+      "method": "original",
+      "split": "test",
+      "brier_score": 0.08654083225720563,
+      "log_loss": 0.3026930721759395,
+      "ece_10_equal_width": 0.08200951184891335,
+      "mean_predicted_probability": 0.11461921501852451,
+      "observed_fraud_frequency": 0.05966277561608301,
+      "roc_auc": 0.7998534066300182,
+      "average_precision": 0.2041896778789148
+    },
+    {
+      "model": "ann_smotenc",
+      "method": "platt",
+      "split": "test",
+      "brier_score": 0.052313343571032615,
+      "log_loss": 0.19286416546238042,
+      "ece_10_equal_width": 0.009328277207971108,
+      "mean_predicted_probability": 0.06077093743539059,
+      "observed_fraud_frequency": 0.05966277561608301,
+      "roc_auc": 0.7998534066300182,
+      "average_precision": 0.2041896778789148
+    },
+    {
+      "model": "ann_smotenc",
+      "method": "isotonic",
+      "split": "test",
+      "brier_score": 0.05335611279994443,
+      "log_loss": 0.21794171493690623,
+      "ece_10_equal_width": 0.016837109804009907,
+      "mean_predicted_probability": 0.06004315790498263,
+      "observed_fraud_frequency": 0.05966277561608301,
+      "roc_auc": 0.7936465100782941,
+      "average_precision": 0.1700576199694331
+    },
+    {
+      "model": "ann_cost_sensitive",
+      "method": "original",
+      "split": "test",
+      "brier_score": 0.05544839022796922,
+      "log_loss": 0.19949417701686661,
+      "ece_10_equal_width": 0.028506209546676174,
+      "mean_predicted_probability": 0.07725052772258849,
+      "observed_fraud_frequency": 0.05966277561608301,
+      "roc_auc": 0.8050108279193737,
+      "average_precision": 0.17289392898503433
+    },
+    {
+      "model": "ann_cost_sensitive",
+      "method": "platt",
+      "split": "test",
+      "brier_score": 0.05236357956402322,
+      "log_loss": 0.1908180438819326,
+      "ece_10_equal_width": 0.003359733713144321,
+      "mean_predicted_probability": 0.05957545456059142,
+      "observed_fraud_frequency": 0.05966277561608301,
+      "roc_auc": 0.8050108279193737,
+      "average_precision": 0.17289392898503433
+    },
+    {
+      "model": "ann_cost_sensitive",
+      "method": "isotonic",
+      "split": "test",
+      "brier_score": 0.05227078810983717,
+      "log_loss": 0.20725040670125575,
+      "ece_10_equal_width": 0.011793230352938009,
+      "mean_predicted_probability": 0.057808214650300255,
+      "observed_fraud_frequency": 0.05966277561608301,
+      "roc_auc": 0.8015858737298017,
+      "average_precision": 0.15938863834313535
+    }
+  ],
+  "checks": {
+    "seven_models": true,
+    "both_calibrators_per_model": true,
+    "calibration_fit_selection_disjoint": true,
+    "test_length_unchanged": true,
+    "risk_scores_in_range": true,
+    "source_unchanged": true,
+    "outputs_saved": true
+  },
+  "missing_outputs": [],
+  "interpretation": "Discrimination measures ranking; calibration measures agreement between predicted probabilities and observed frequency. Risk scores prioritize human investigation and do not confirm fraud."
+}

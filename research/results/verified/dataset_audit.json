@@ -1,0 +1,16 @@
+{
+  "rows": 15420,
+  "columns": 33,
+  "class_counts": {
+    "0": 14497,
+    "1": 923
+  },
+  "fraud_prevalence": 0.05985732814526589,
+  "years": [
+    1994,
+    1995,
+    1996
+  ],
+  "missing_cells": 0,
+  "dataset_sha256": "8b6aa59764ef4f8b058598d3e8f325ef3623f52f4b1cd4ef946baebb5ccfa9a6"
+}
