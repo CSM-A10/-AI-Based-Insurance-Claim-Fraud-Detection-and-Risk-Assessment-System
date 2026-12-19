@@ -14,6 +14,7 @@ A research-oriented automobile-insurance decision-support project with **two com
 - [Training and testing](#training-and-testing)
 - [Limitations and deployment](#limitations-and-deployment)
 - [Citation and licence](#citation-and-licence)
+- [Repository presentation guide](#repository-presentation-guide)
 
 ## Research
 
@@ -117,3 +118,7 @@ Historical data, repeated experimental exposure, selection uncertainty, incomple
 ## Citation and licence
 
 Use [CITATION.cff](CITATION.cff) for software citation and cite the [original methods](research/documentation/references.md). There is no claimed published research paper. The existing [MIT licence](LICENSE) and original attribution are preserved for project software. Dataset rights are separate and remain unverified; project-generated model artifacts are provided for research with provenance/limitations documented in their cards. [Contributing](CONTRIBUTING.md), [conduct](CODE_OF_CONDUCT.md), [security reporting](SECURITY.md).
+
+## Repository presentation guide
+
+The [repository presentation guide](docs/repository_presentation/README.md) provides focused explanations of the problem, architecture, experiments, deployment packages, installation paths and validation evidence. It is designed for reviewers who want a guided route through the project without replacing the authoritative research and application documentation.
