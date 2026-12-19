@@ -122,3 +122,9 @@ Use [CITATION.cff](CITATION.cff) for software citation and cite the [original me
 ## Repository presentation guide
 
 The [repository presentation guide](docs/repository_presentation/README.md) provides focused explanations of the problem, architecture, experiments, deployment packages, installation paths and validation evidence. It is designed for reviewers who want a guided route through the project without replacing the authoritative research and application documentation.
+
+### Project contributor
+
+![AI-Based Insurance Claim Fraud Detection and Risk Assessment System profile artwork](docs/assets/project-profile-4k.png)
+
+**Vishnuvardhan4238** — project contributor and maintainer for this repository presentation. This artwork is a repository profile asset; it does not replace the CSM-A10 organization avatar or any personal GitHub avatar.
